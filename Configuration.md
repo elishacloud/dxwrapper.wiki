@@ -1,4 +1,4 @@
-# Basic configuration for the DxWrapper
+# Basic Configuration for the DxWrapper
 
 The default `dgame.ini` file has limited configuration options to make it easy to use DxWrapper.  In most cases all of the things that are needed can be configured from here.  However in rare cases you may need to enable an advanced option.  Too see the advanced options you can open the `allsettings.ini` file.  More details on that later.
 
