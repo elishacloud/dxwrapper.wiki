@@ -1,4 +1,4 @@
-Welcome to the DxWrapper wiki!
+### Welcome to the DxWrapper wiki!
 
 This wiki discusses in more detail about DxWrapper.  DxWrapper is a dll file designed to fix compatibility issues in older games by wrapping or hooking DirectX (or other) libraries to fix Windows 10 compatibility issues in older games.
 
