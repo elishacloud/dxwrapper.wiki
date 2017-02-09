@@ -2,6 +2,8 @@
 
 The default `dgame.ini` file has limited configuration options to make it easy to use DxWrapper.  In most cases all of the things that are needed can be configured from here.  However in rare cases you may need to enable an advanced option.  Too see the advanced options you can open the `allsettings.ini` file.  More details on that later.
 
+When DxWrapper loads it tries to read the ini file.  It first looks for an ini file with the same name as the dll file.  For example if you are using the winmm.dll file then it will look for a file called winmm.ini.  If it cannot find that file it will look for a file called dgame.ini.  In most cases it is recommended to rename the ini file to match the dll name.  This way if you have more than one dll file you can associate each ini file with each dll file.
+
 Below are basic settings for DxWrapper:
 
 [General]
