@@ -65,4 +65,4 @@ Note: even though this is project is targeted at getting games to work on Window
  - War Wind
  - War Wind II Human Onslaught
  - WarGames
- - Warhammer 40,000 Chaos Gate
+ - [Warhammer 40,000 Chaos Gate](https://github.com/elishacloud/dxwrapper/wiki/Warhammer-40,000-Chaos-Gate)
