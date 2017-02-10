@@ -1,4 +1,3 @@
-# Warhammer 40,000 Chaos Gate
 ![Warhammer 40,000 Chaos Gate](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Warhammer%2040%2C000%20Chaos%20Gate/Screenshot.png)
 ### Status
 _Supported on Windows 10_
