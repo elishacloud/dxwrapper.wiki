@@ -64,5 +64,5 @@ Note: even though this is project is targeted at getting games to work on Window
  - Tomb Raider The Angel of Darkness
  - War Wind
  - War Wind II Human Onslaught
- - WarGames
+ - [WarGames](https://github.com/elishacloud/dxwrapper/wiki/WarGames)
  - [Warhammer 40,000 Chaos Gate](https://github.com/elishacloud/dxwrapper/wiki/Warhammer-40,000-Chaos-Gate)
