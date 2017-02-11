@@ -19,7 +19,7 @@ However I still had one issue.  WarGames required the CD in order to run.  Many 
 
 After some quick debugging I found out that if you force a jump (JMP vs. JNZ) at address 0052F74C and you overwrite the jump at address 0052FA35 with NOPs then you can bypass the CD verification check.
 
-Once I was able to bypass the CD check I ran the game and all of the movies disappeared.  So I copied the 'briefres', 'data' and 'video' folders from the CD to WarGames game folder and the game ran flawlessly.
+Once I was able to bypass the CD check I ran the game and all of the movies disappeared.  So I copied the 'briefres', 'data' and 'video' folders from the CD to the WarGames game folder.  After that the game ran flawlessly on Windows 10.
 
 Note: please only use this no CD patch if you own WarGames game legally.  I am against piracy of any form!
 
