@@ -25,7 +25,7 @@ If you run into issues check the compatibility settings.  I am running with all 
 ![Compatibility Settings](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Warhammer%2040%2C000%20Chaos%20Gate/Compatibility.png)
 
 ### Download
-Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Warhammer%2040%2C000%20Chaos%20Gate.zip) for the patch to fix Warhammer 40,000 Chaos Gate on Windows 10.  
+Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Warhammer%2040%2C000%20Chaos%20Gate/WH40K-fix.zip) for the patch to fix Warhammer 40,000 Chaos Gate on Windows 10.  
 
 This download contains 4 files:  
  - ddraw.dll
