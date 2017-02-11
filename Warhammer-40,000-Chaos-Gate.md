@@ -20,7 +20,7 @@ In order to install the Windows 10 patch for Warhammer 40,000 Chaos Gate you can
  2. Unzip the files to your Warhammer 40,000 Chaos Gate installation folder (where the `WH40K.exe` file exists).  
  3. Start the game and enjoy!  
 
-If you run into issues check the compatibility settings.  I am running with all the compatibility settings off.
+If you run into issues check the compatibility settings.  I am running with the Windows 7 compatibility mode enabled.  It seems to work better this way.
 
 ![Compatibility Settings](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Warhammer%2040%2C000%20Chaos%20Gate/Compatibility.png)
 
