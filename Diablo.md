@@ -12,7 +12,7 @@ The first problem I had with Diablo was that the colors looked messed up on Wind
 ### Solution
 There are other patches for Diablo like this one [here](http://khanduras.net/repo/diablopatchfinal-rar/).  However I found out that Diablo also worked fine with the DdrawCompat libraries.
 
-### No CD Patch
+### No-CD Patch
 I still had one issue.  Diablo required the CD in order to run.  Many modern computers (like my laptop) no longer have a CD drive.  The game will work if you create an ISO and mount the ISO but that requires extra space (to store the ISO) and it is a hassle to ensure that the ISO is mounted (even though DxWrapper can do this for you).  So I opened the game in OllyDbg and IDA Pro to debug it.
 
 After some debugging I found out that if you change the code from a PUSH 1 to a PUSH 0 at address 0041ACF0 and you change the code from a PUSH 0048E7B4 to a PUSH 0048E740 at address 0041ACF7 you could tell Diablo to look for the `DIABDAT.MPQ` file locally rather than off the CD.  All I needed to do was to copy the `DIABDAT.MPQ` file from the CD to the Diablo folder.  This would allow the game to run without the CD.
@@ -21,7 +21,7 @@ However after testing Diablo I quickly discovered that this patch prevented me f
 
 ![Diablo Multi-player](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Diablo-Multiplayer.png)
 
-Note: please only use this no CD patch if you own the Diablo game legally.  I am against piracy of any form!
+Note: please only use this no-CD patch if you own the Diablo game legally.  I am against piracy of any form!
 
 ### Installation
 In order to install the Windows 10 patch for Diablo you can follow these steps:  
