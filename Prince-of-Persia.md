@@ -10,10 +10,10 @@ The problem I had with Prince of Persia was that it would freeze (hang) each tim
 ![Prince of Persia Hang](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Prince%20of%20Persia/Prince%20of%20Persia-Hang.png)
 
 ### Solution
-After a bit of troubleshooting I found out that Prince of Persia required the 'optimize CPU' from DxWnd for it to work on Windows 10.
+After a bit of troubleshooting I found out that Prince of Persia required the `optimize CPU` from DxWnd for it to work on Windows 10.
 
 ### Installation
-In order to install the Windows 10 patch for Prince of Persia you can follow the following steps:  
+In order to install the Windows 10 patch for Prince of Persia you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your Prince of Persia installation folder (where the `Prince of Persia.exe` file exists).  
  4. Start the game and enjoy!  
