@@ -45,7 +45,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - Return of TIM
  - RollerCoaster Tycoon 3 Platinum
  - SimCity 4 Deluxe Edition
- - SimCity Classic
+ - [SimCity Classic](https://github.com/elishacloud/dxwrapper/wiki/SimCity-Classic)
  - Splinter Cell
  - Star Trek Armada
  - Star Trek Starfleet Command
