@@ -7,7 +7,7 @@ I am using the retail CD version of Diablo.
 ### Problem
 The first problem I had with Diablo was that the colors looked messed up on Windows 10.
 
-![Diablo Crash](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Diablo-Color.png)
+![Diablo Color](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Diablo-Color.png)
 
 ### Solution
 There are other patches for Diablo like this one [here](http://khanduras.net/repo/diablopatchfinal-rar/).  However I found out that Diablo also worked fine with the DdrawCompat libraries.
