@@ -5,7 +5,7 @@ _Supported on Windows 10_
 I am using the version of Prince of Persia from [GOG](https://www.gog.com/game/prince_of_persia).
 
 ### Problem
-The problem I had with Prince of Persia was that it froze (hung) each time I tried to start a new game on Windows 10.  
+The problem I had with Prince of Persia was that it would freeze (hang) each time I tried to start a new game on Windows 10.  
 
 ![Prince of Persia Hang](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Prince%20of%20Persia/Prince%20of%20Persia-Hang.png)
 
