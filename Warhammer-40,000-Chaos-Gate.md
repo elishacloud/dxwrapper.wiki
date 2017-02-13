@@ -15,7 +15,7 @@ The next problem I had was that I did not have a wrapper from `dplayx.dll` yet. 
 2. Use `dplayx.dll` to load `ddraw.dll`.  
 
 ### Installation
-In order to install the Windows 10 patch for Warhammer 40,000 Chaos Gate you can follow the following steps:  
+In order to install the Windows 10 patch for Warhammer 40,000 Chaos Gate you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your Warhammer 40,000 Chaos Gate installation folder (where the `WH40K.exe` file exists).  
  3. Start the game and enjoy!  
