@@ -15,8 +15,8 @@ Note: even though this is project is targeted at getting games to work on Window
  - Dark Reign
  - Deadlock II
  - Desperados Wanted Dead or Alive
- - Diablo
- - Diablo Hellfire
+ - [Diablo](https://github.com/elishacloud/dxwrapper/wiki/Diablo)
+ - [Diablo Hellfire](https://github.com/elishacloud/dxwrapper/wiki/Diablo-Hellfire)
  - Double Dragon Trilogy
  - Dungeons and Dragons Dragonshard
  - Freespace 2
