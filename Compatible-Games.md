@@ -39,7 +39,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - Patrician 3
  - Perimeter
  - Port Royale
- - Prince of Persia
+ - [Prince of Persia](https://github.com/elishacloud/dxwrapper/wiki/Prince-of-Persia)
  - Raiden Legacy
  - RavenShield
  - Return of TIM
