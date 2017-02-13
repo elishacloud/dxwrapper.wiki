@@ -12,7 +12,7 @@ The problem I had with WarGames was that it crashed each time I tried to run it 
 ![WarGames Crash](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames-crash.png)
 
 ### Solution
-After a bit of troubleshooting I found out that WarGames required three main settings: 1. it required primary buffer emulation from DxWnd to prevent glitches with the cursor, 2. it required the 'compensate Flip bit emulation' from DxWnd to prevent the game from crashing and 3. it required single CPU affinity to prevent the game from freezing (hanging).  Once I was able to get the game to play I also noticed that the game ran bit too fast so I set a 30 millisecond delay for each frame rate to limit the frame rate to ~30 frames a second.  This slowed down the game a little bit and made it run at a normal speed.
+After a bit of troubleshooting I found out that WarGames required three main settings: 1. it required `primary buffer emulation` from DxWnd to prevent glitches with the cursor, 2. it required the `compensate Flip bit emulation` from DxWnd to prevent the game from crashing and 3. it required `single CPU affinity` to prevent the game from freezing (hanging).  Once I was able to get the game to play I also noticed that the game ran bit too fast so I set a 30 millisecond delay for each frame rate to limit the frame rate to ~30 frames a second.  This slowed down the game a little bit and made it run at a normal speed.
 
 ### No-CD Patch
 However I still had one issue.  WarGames required the CD in order to run.  Many modern computers (like my laptop) no longer have a CD drive.  The game will work if you create an ISO and mount the ISO but that requires extra space (to store the ISO) and it is a hassle to ensure that the ISO is mounted (even though DxWrapper can do this for you).  So I opened the game in OllyDbg and IDA Pro to debug it.
@@ -24,10 +24,10 @@ Once I was able to bypass the CD check I ran the game and all of the movies disa
 Note: please only use this no-CD patch if you own the WarGames game legally.  I am against piracy of any form!
 
 ### Installation
-In order to install the Windows 10 patch for WarGames you can follow the following steps:  
+In order to install the Windows 10 patch for WarGames you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your WarGames installation folder (where the `wargames.exe` file exists).  
- 3. Copy 'briefres', 'Data' and 'video' folders from CD to WarGames game folder, overwrite the directories if they already exist.  
+ 3. Copy 'briefres', 'data' and 'video' folders from CD to WarGames game folder, overwrite the directories if they already exist.  
  4. Start the game and enjoy!  
 
 If you run into issues check the compatibility settings.  I am running with the all the compatibility settings disabled.
