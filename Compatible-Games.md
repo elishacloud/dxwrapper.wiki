@@ -1,7 +1,7 @@
 ### DxWrapper Compatible Games for Windows 10
 In theory this wrapper should work with virtually any game, though it may not be able to fix all compatibility issues.  Below is a list of some of the games I have tested so far.  Most work flawlessly, some still have issues I need to resolve.  I am planning to create a page for each game explaining how I got them working and include a simple download for anyone who wants to run these games on Windows 10.
 
-Note: even though this is project is targeted at getting games to work on Windows 10 this may also work for games on Windows 8 as well.  If anyone has Windows 8 and wants to try it drop me a line and let me know what your results are.
+Note: even though this is project is targeted at getting games to work on Windows 10 this may also work for games on Windows 8 as well.  If anyone has Windows 8 and wants to try it drop me a note and let me know what your results are.
 
  - Alien Nations
  - Atlantis The Lost Tales
