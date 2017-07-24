@@ -25,6 +25,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - Guilty Gear Isuka
  - Guilty Gear X2 Reload
  - Heretic Kingdoms
+ - [Hitman 2 Silent Assassin](https://github.com/elishacloud/dxwrapper/wiki/Hitman-2-Silent-Assassin)
  - InkBall
  - Interstate 82
  - Jagged Alliance 2
