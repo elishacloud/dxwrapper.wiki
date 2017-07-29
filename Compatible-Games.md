@@ -20,7 +20,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - Double Dragon Trilogy
  - Dungeons and Dragons Dragonshard
  - Freespace 2
- - Gangsters Organized Crime
+ - [Gangsters Organized Crime](https://github.com/elishacloud/dxwrapper/wiki/Gangsters-Organized-Crime)
  - Gothic
  - Guilty Gear Isuka
  - Guilty Gear X2 Reload
