@@ -15,7 +15,7 @@ After some troubleshooting I was able to figure out that `DDrawCompat` was able 
 
 The third problem was that all the other the text on the game (besides the button text) was black, which meant that it blended into the background and was almost undecipherable.  For this I had to make some changes in the `Fullscreen` option of DxWrapper to refreash the screen each time a new page was loaded (see this code change [here](https://github.com/elishacloud/dxwrapper/commit/a067a4beece4e6331cf129a378372382989623d2)).
 
-After applying these fixes the game works pretty good on Windows 10.  There is a couple of minor issues, such as the screen will flash briefly after switching pages and during the configuration of the game the scroll bars remain fixed in place and don't refresh after their value changes.  I may look into fixing these issues later.
+After applying these fixes the game works pretty good on Windows 10.  There are a couple of minor issues, such as the screen will flash briefly after switching pages and during the configuration of the game the scroll bars remain fixed in place and don't refresh after their value changes.  I may look into fixing these issues later.
 
 ### Installation
 In order to install the Windows 10 patch for _Gangsters Organized Crime_ you can follow these steps:
