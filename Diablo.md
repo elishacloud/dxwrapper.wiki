@@ -30,7 +30,7 @@ In order to install the Windows 10 patch for Diablo you can follow these steps:
  3. Copy `DIABDAT.MPQ` from the CD to Diablo installation folder.  
  4. Start the game and enjoy!  
 
-If you run into issues check the compatibility settings.  I am running with the all the compatibility settings disabled.
+If you run into issues check the compatibility settings.  I am running with the following compatibility settings:
 
 ![Compatibility Settings](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Compatibility.png)
 
