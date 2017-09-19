@@ -48,7 +48,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - SimCity 4 Deluxe Edition
  - [SimCity Classic](https://github.com/elishacloud/dxwrapper/wiki/SimCity-Classic)
  - Splinter Cell
- - Star Trek Armada
+ - [Star Trek Armada](https://github.com/elishacloud/dxwrapper/wiki/Start-Trek-Armada-1)
  - Star Trek Starfleet Command
  - Star Trek Voyager Elite Force
  - Star Wars Battlefront
