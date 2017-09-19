@@ -10,8 +10,8 @@ The first problem I had with Star Trek Armada 1 was that it crashed when I tried
 ### Solution
 I created a [DirectDraw wrapper](https://github.com/elishacloud/DirectX-Wrappers) that allows me to intercept DirectX7 APIs.  I found the issue was with SetCooperativeLevel API and exclusive mode.  I made two changes that fix this.
 
- 1. When SetCooperativeLevel was called very time DDSCL_EXCLUSIVE was set I added the DDSCL_ALLOWMODEX flag.
- 2. When SetDisplayMode was called if the color was 16-bit I changed it to 32-bit.
+ 1. When SetCooperativeLevel is called and the DDSCL_EXCLUSIVE flag is set I also set the DDSCL_ALLOWMODEX flag.
+ 2. When SetDisplayMode is called if the color is 16-bit I change it to 32-bit.
 
 This fix allows Star Trek Armada 1 to be fully playable on Windows 10.
 
