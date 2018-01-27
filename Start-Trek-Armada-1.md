@@ -28,7 +28,7 @@ If you run into issues check the compatibility settings.  I am running with the 
 ![Compatibility Settings](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Compatibility.png)
 
 ### Download
-Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada-fix.zip) for the patch to fix Star Trek Armada 1on Windows 10.
+Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada-fix.zip) for the patch to fix Star Trek Armada 1 on Windows 10.
 
 This download contains 1 file:
  - ddraw.dll
