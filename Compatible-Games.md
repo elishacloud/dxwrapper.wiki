@@ -30,7 +30,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - InkBall
  - Interstate 82
  - Jagged Alliance 2
- - Legacy of Kain Blood Omen 2
+ - [Legacy of Kain Blood Omen 2](https://github.com/elishacloud/dxwrapper/wiki/Legacy-of-Kain-Blood-Omen-2)
  - Majesty Gold HD
  - MechWarrior 4
  - Might and Magic IX
