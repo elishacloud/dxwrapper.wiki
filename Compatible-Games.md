@@ -7,6 +7,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - Atlantis The Lost Tales
  - Blitzkrieg
  - Blitzkrieg BHRT
+ - [BloodRayne 2](https://github.com/elishacloud/BloodRayne-2-Patch)
  - Close Combat IV
  - Codename Outbreak
  - Combat Mission Beyond Overlord
@@ -29,6 +30,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - InkBall
  - Interstate 82
  - Jagged Alliance 2
+ - Legacy of Kain Blood Omen 2
  - Majesty Gold HD
  - MechWarrior 4
  - Might and Magic IX
