@@ -40,3 +40,6 @@ Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/maste
 This download contains 2 files:  
  - ddraw.dll
  - ddraw.ini
+
+### Other Links
+Also check out the [Diablo DirectDraw Patch](http://www.strangebytes.com/index.php/projects/1-diablo-1-windows-7-vista-patch).
