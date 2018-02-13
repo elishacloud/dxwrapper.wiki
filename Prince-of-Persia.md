@@ -16,7 +16,7 @@ After a bit of troubleshooting I found out that Prince of Persia required the `o
 In order to install the Windows 10 patch for Prince of Persia you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your Prince of Persia installation folder (where the `Prince of Persia.exe` file exists).  
- 4. Start the game and enjoy!  
+ 3. Start the game and enjoy!  
 
 If you run into issues check the compatibility settings.  Below are the compatibility settings I am using:
 
