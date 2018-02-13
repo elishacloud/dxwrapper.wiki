@@ -21,8 +21,7 @@ In order to install the Windows 10 patch for _Blood 2 The Chosen_ you can follow
  1. Download the fix below.  
  2. Unzip the files to your _Blood 2 The Chosen_ installation folder (where the `blood2.exe` file exists). 
  3. Set `Windows XP (Service Pack 2)` compatibility mode on both `blood2.exe` and `client.exe`. 
- 4. (optional) If you are using the widescreen fix you can delete the "dxwnd" files to allow for higher resolution. 
- 5. Start the game and enjoy! 
+ 4. Start the game and enjoy! 
 
 If you run into issues check the compatibility settings.  Below are the compatibility settings I am using:
 
