@@ -11,14 +11,14 @@ The problem I had with SimCity Classic was that it would crash (or close without
 I tested the `handle exceptions` option from DxWnd and it solved the issue, however the Terrain Editor would still crash when saving or loading any file.  So I opened up Process Monitor to see which dlls it tried to loaded locally.  I found out that `CLASSIC.EXE` and `TERRAIN.EXE` both try and load the `winspool.drv` file locally.
 
 The solution was simple:
- 1. Add the `handle exceptions` option into DxWrapper.  
- 2. Create a `winspool.drv` wrapper.  
+ - Add the `handle exceptions` option into DxWrapper.  
+ - Create a `winspool.drv` wrapper.  
 
 ### Installation
 In order to install the Windows 10 patch for SimCity Classic you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your SimCity Classic installation folder (where the `CLASSIC.EXE` file exists).  
- 4. Start the game and enjoy!  
+ 3. Start the game and enjoy!  
 
 If you run into issues check the compatibility settings.  I am running with the all the compatibility settings disabled.
 
