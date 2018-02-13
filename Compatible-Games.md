@@ -8,6 +8,7 @@ Note: even though this is project is targeted at getting games to work on Window
  - Blitzkrieg
  - Blitzkrieg BHRT
  - [BloodRayne 2](https://github.com/elishacloud/BloodRayne-2-Patch)
+ - [Blood 2 The Chosen](https://github.com/elishacloud/dxwrapper/wiki/Blood-II-The-Chosen)
  - Close Combat IV
  - Codename Outbreak
  - Combat Mission Beyond Overlord
