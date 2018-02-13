@@ -14,7 +14,7 @@ There are other patches for Diablo Hellfire like this one [here](http://khandura
 In order to install the Windows 10 patch for Diablo Hellfire you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your Diablo Hellfire installation folder (where the `hellfire.exe` file exists).  
- 4. Start the game and enjoy!  
+ 3. Start the game and enjoy!  
 
 If you run into issues check the compatibility settings.  I am running with the all the compatibility settings disabled.
 
