@@ -22,7 +22,7 @@ In order to install the Windows 10 patch for _Gangsters Organized Crime_ you can
 
 1. Download the fix below.
 2. Unzip the files to your _Gangsters Organized Crime_ installation folder (where the 'gangsters.exe' file exists).
-3. If you are using Nvidia disable G-Sync for this game (see [here](https://www.gog.com/forum/gangsters_organized_crime/broken_on_windows_10_as_well/post25)).
+3. If you are using Nvidia disable G-Sync/Vsync for this game (see [here](https://www.gog.com/forum/gangsters_organized_crime/broken_on_windows_10_as_well/post25)).
 4. Start the game and enjoy!
 
 If you run into issues also check the compatibility settings. I am running with the following:
