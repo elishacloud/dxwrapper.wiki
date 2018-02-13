@@ -16,7 +16,7 @@ After a bit of troubleshooting I found out that _Legacy of Kain Blood Omen 2_ wo
 In order to install the Windows 10 patch for _Legacy of Kain Blood Omen 2_ you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your _Legacy of Kain Blood Omen 2_ installation folder (where the `bo2.exe` file exists).  
- 4. Start the game and enjoy!  
+ 3. Start the game and enjoy!  
 
 If you run into issues check the compatibility settings.  Below are the compatibility settings I am using:
 
