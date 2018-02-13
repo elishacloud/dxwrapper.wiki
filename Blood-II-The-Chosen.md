@@ -10,11 +10,9 @@ The problem I had with _Blood 2 The Chosen_ was that it would error out each tim
 ![Blood 2 The Chosen](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Blood%20II%20The%20Chosen/Blood%202%20Error.png)
 
 ### Solution
-There were several issues with _Blood 2 The Chosen_ on Windows 10.  After torubleshooting with `DDrawCompat` I found out that it would fail when using 16bit color mode.  So I had to update the code so that it would automatically fail over to 32bit mode if 16bit mode failed.  See check in [here](https://github.com/elishacloud/dxwrapper/commit/972eb1f50621b4b2e4a79022f9ed2b122d23e661).
+There were several issues with _Blood 2 The Chosen_ on Windows 10.  Using `DxWnd` I was able to force the game to use 16bit color mode to resolve the error.  However the game would still show a border and would not go into fullscreen with out `DDrawCompat`.  It also did not seem to run as smooth without `DDrawCompat`.  However `DDrawCompat` would fail when using 16bit color mode.  So I had to update the code so that it would automatically fail over to 32bit mode if 16bit mode failed.  See check in [here](https://github.com/elishacloud/dxwrapper/commit/972eb1f50621b4b2e4a79022f9ed2b122d23e661).
 
-Next I found out it would crash when using too high of resolution so added `DxWnd` to limit the resolution to 1280x960.
-
-Finally `blood2.exe` would crash when clicking the "Display..." button so I had to use the winmm.dll stub to load dxwrapper.dll.
+Next I found out it would crash when using too high of resolution so added `DxWnd` to limit the resolution to 1280x960.  Finally `blood2.exe` would crash when clicking the "Display..." button so I had to use the winmm.dll stub to load dxwrapper.dll.
 
 ### Installation
 In order to install the Windows 10 patch for _Blood 2 The Chosen_ you can follow these steps:  
