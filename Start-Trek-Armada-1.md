@@ -7,13 +7,15 @@ I am using the retail CD version of Star Trek Armada 1.
 ### Problem
 The first problem I had with Star Trek Armada 1 was that it crashed when I tried to run it on Windows 10.  Then once I got it to run I could not get it to run in high resolution.  The game was stuck at 640x480 resolution.
 
+![Star Trek Armada 1 crash](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada%20Error.png)
+
 ### Solution
 I created a [DirectDraw wrapper](https://github.com/elishacloud/DirectX-Wrappers) that allows me to intercept DirectX7 APIs.  I found the issue was with SetCooperativeLevel API and exclusive mode.  I made two changes that fix this.
 
  1. When SetCooperativeLevel is called and the DDSCL_EXCLUSIVE flag is set I also set the DDSCL_ALLOWMODEX flag.
  2. When SetDisplayMode is called if the color is 16-bit I change it to 32-bit.
 
-This fix allows Star Trek Armada 1 to be fully playable on Windows 10.
+This fix allows Star Trek Armada 1 to be fully playable on Windows 10 however there were still some missing animations in the menu screen.  Enabling `DDrawCompat` solved that problem.
 
 ![Star Trek Armada 1 1920x1080](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada1920x1080.png)
 
@@ -30,5 +32,6 @@ If you run into issues check the compatibility settings.  I am running with the 
 ### Download
 Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada-fix.zip) for the patch to fix Star Trek Armada 1 on Windows 10.
 
-This download contains 1 file:
+This download contains 2 files:
  - ddraw.dll
+ - ddraw.ini
