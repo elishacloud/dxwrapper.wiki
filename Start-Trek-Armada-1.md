@@ -10,10 +10,10 @@ The first problem I had with Star Trek Armada 1 was that it crashed when I tried
 ![Star Trek Armada 1 crash](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada%20Error.png)
 
 ### Solution
-I created a [DirectDraw wrapper](https://github.com/elishacloud/DirectX-Wrappers) that allows me to intercept DirectX7 APIs.  I found the issue was with SetCooperativeLevel API and exclusive mode.  I made two changes that fix this.
+I created a [DirectDraw wrapper](https://github.com/elishacloud/DirectX-Wrappers) that allows me to intercept DirectX7 APIs.  I found the issue was with `SetCooperativeLevel` API and exclusive mode.  I made two changes that fix this.
 
- 1. When SetCooperativeLevel is called and the DDSCL_EXCLUSIVE flag is set I also set the DDSCL_ALLOWMODEX flag.
- 2. When SetDisplayMode is called if the color is 16-bit I change it to 32-bit.
+ 1. When `SetCooperativeLevel` is called and the `DDSCL_EXCLUSIVE` flag is set I also set the `DDSCL_ALLOWMODEX` flag.
+ 2. When `SetDisplayMode` is called if the color is 16-bit I change it to 32-bit.
 
 However there were still some missing animations in the menu screen.  After running a few tests I found out that enabling `DDrawCompat` solved that problem.
 
