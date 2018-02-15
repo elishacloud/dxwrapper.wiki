@@ -3,6 +3,8 @@ In theory this wrapper should work with most games, though it may not be able to
 
 Note: even though this is project is targeted at getting games to work on Windows 10 this may also work for games on Windows 8 as well.  If anyone has Windows 8 and wants to try it drop me a note and let me know what your results are.
 
+A number of these games have been fixed in later updates of Windows 10 so [DxWrapper](https://github.com/elishacloud/dxwrapper/) may not be needed for all of these games.
+
  - Alien Nations
  - Atlantis The Lost Tales
  - Blitzkrieg
