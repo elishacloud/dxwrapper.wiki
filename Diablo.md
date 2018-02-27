@@ -2,7 +2,7 @@
 ### Status
 _Supported on Windows 10_
 
-I am using the retail CD version of Diablo.
+I am using the retail CD version of Diablo, with the latest update v1.09.
 
 ### Problem
 The first problem I had with Diablo was that the colors looked messed up on Windows 10.
