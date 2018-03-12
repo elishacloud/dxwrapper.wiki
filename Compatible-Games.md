@@ -64,7 +64,7 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - The Great Battles of Hannibal
  - The Longest Journey
  - The Nations Gold
- - The Settlers IV Gold
+ - [The Settlers IV Gold](https://github.com/elishacloud/dxwrapper/wiki/The-Settlers-IV)
  - The Summoner
  - TIM Even More Contraptions
  - Tomb Raider The Angel of Darkness
