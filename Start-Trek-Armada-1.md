@@ -2,7 +2,7 @@
 ### Status
 _Supported on Windows 10_
 
-I am using the retail CD version of Star Trek Armada 1.
+I am using the retail CD version of Star Trek Armada 1 (upgraded to version 1.3)
 
 ### Problem
 The first problem I had with Star Trek Armada 1 was that it crashed when I tried to run it on Windows 10.  Then once I got it to run I could not get it to run in high resolution.  The game was stuck at 640x480 resolution.
@@ -23,9 +23,10 @@ This fix allows Star Trek Armada 1 to be fully functional on Windows 10.
 
 ### Installation
 In order to install the Windows 10 patch for Star Trek Armada 1 you can follow these steps:  
- 1. Download the fix below.  
- 2. Unzip the files to your Star Trek Armada 1 installation folder (where the `Armada.exe` file exists).  
- 3. Start the game and enjoy!  
+ 1. Make sure you have installed _both_ Armada [patch 1.2](http://armadafiles.com/files/armada/official-releases/patches/star-trek-armada-12-patch/details) and Armada [patch 1.3](http://armadafiles.com/files/armada/mods/patches/star-trek-armada-patch-1-3-project/details).  Patch 1.2 needs to be installed first.
+ 2. Download the fix below.  
+ 3. Unzip the files to your Star Trek Armada 1 installation folder (where the `Armada.exe` file exists).  
+ 4. Start the game and enjoy!  
 
 If you run into issues check the compatibility settings.  I am running with the following compatibility settings:
 
@@ -34,6 +35,7 @@ If you run into issues check the compatibility settings.  I am running with the 
 ### Download
 Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada-fix.zip) for the patch to fix Star Trek Armada 1 on Windows 10.
 
-This download contains 2 files:
+This download contains 3 files:
  - ddraw.dll
- - ddraw.ini
+ - dxwrapper.dll
+ - dxwrapper.ini
