@@ -10,7 +10,7 @@ The problem I had with _Legacy of Kain Blood Omen 2_ was that it would freeze (h
 ![Legacy of Kain Blood Omen 2 hanging](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Legacy%20of%20Kain%20Blood%20Omen%202/Legacy%20of%20Kain%20Blood%20Omen%202%20-%20Hang.png)
 
 ### Solution
-After a bit of troubleshooting I found out that _Legacy of Kain Blood Omen 2_ worked fine on Windows 10 is `d3d8to9` was used.
+After a bit of troubleshooting I found out that _Legacy of Kain Blood Omen 2_ worked fine on Windows 10 if `d3d8to9` was used.
 
 ### Installation
 In order to install the Windows 10 patch for _Legacy of Kain Blood Omen 2_ you can follow these steps:  
