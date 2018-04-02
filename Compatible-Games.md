@@ -53,7 +53,7 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - SimCity 4 Deluxe Edition
  - [SimCity Classic](https://github.com/elishacloud/dxwrapper/wiki/SimCity-Classic)
  - Splinter Cell
- - [Star Trek Armada](https://github.com/elishacloud/dxwrapper/wiki/Start-Trek-Armada-1)
+ - [Star Trek Armada](https://github.com/elishacloud/dxwrapper/wiki/Star-Trek-Armada-1)
  - Star Trek Starfleet Command
  - Star Trek Voyager Elite Force
  - Star Wars Battlefront
