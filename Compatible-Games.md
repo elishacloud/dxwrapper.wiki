@@ -23,6 +23,7 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - [Diablo Hellfire](https://github.com/elishacloud/dxwrapper/wiki/Diablo-Hellfire)
  - Double Dragon Trilogy
  - Dungeons and Dragons Dragonshard
+ - [Far Cry](https://github.com/elishacloud/dxwrapper/wiki/Far-Cry)
  - Freespace 2
  - [Gangsters Organized Crime](https://github.com/elishacloud/dxwrapper/wiki/Gangsters-Organized-Crime)
  - Gothic
