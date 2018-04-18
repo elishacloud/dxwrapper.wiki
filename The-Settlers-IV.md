@@ -38,3 +38,10 @@ This download contains 3 files:
  - ddraw.dll
  - dxwrapper.dll
  - dxwrapper.ini
+
+### Editor Fix
+In order to install the patch for the Editor (S4Editor.exe) you can follow these steps:
+
+ 1. Download the fix here: [S4Editor-fix.zip](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/The%20Settlers%20IV/S4Editor-fix.zip)
+ 2. Unzip the files to your _The Settlers IV_ 'Editor' folder (where the `S4Editor.exe` file exists).
+ 3. Start the Editor, it should run fine after that.
