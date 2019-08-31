@@ -4,6 +4,19 @@ The default [`Settings.ini`](https://github.com/elishacloud/dxwrapper/blob/maste
 
 When DxWrapper loads it tries to read the ini file.  It looks for an ini file with the same name as the dll file.  For example if you are using the `winmm.dll` file then it will look for a file called `winmm.ini`.  Make sure to rename the ini file to match the dll name.
 
+**Table of Contents:**
+
+* [General](#general)
+* [Plugins](#plugins)
+* [Compatibility](#compatibility)
+* [DDrawCompat](#ddrawcompat)
+* [ddraw](#ddraw)
+* [Dd7to9](#dd7to9)
+* [d3d9](#d3d9)
+* [FullScreen](#fullscreen)
+* [DSoundCtrl](#dsoundctrl)
+* [Sample](#sample)
+
 Below are basic settings for DxWrapper:
 
 ## General
@@ -159,6 +172,8 @@ The following values are defined:
 | 7.1 | 7 |
 
 **`EnableStoppedDriverWorkaround`**: Enables/Disables the workaround for the stopping sound problem with Doom3 and e.g. Creative Audigy soundcard. If you play Doom3 and the sound stops after a while, set this value to 1 to workaround the problem.
+
+# Sample
 
 Below is a sample configuration for DxWrapper:
 
