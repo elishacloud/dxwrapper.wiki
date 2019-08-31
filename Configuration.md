@@ -21,144 +21,262 @@ Below are basic settings for DxWrapper:
 
 ## General
 
-**`RealDllPath`**: By default when DxWrapper is wrapping a dll it will load the Windows System dll.  However, if you need DxWrapper to load a different dll you can list that dll here.  A use case for this would be if you want to use DxWrapper along side some other wrapper like dgVoodoo or an existing game dll with the same name.  Note: this option only works if you either rename DxWrapper to match the name of the file you are wrapping (such as d3d8.dll or ddraw.dll) or if you are using this setting on the stub dll.  To use this setting on the stub dll you will need to create a new ini file that matches the name of the stub dll and add this setting into that ini file.
+**`RealDllPath`**
 
-**`WrapperMode`**: This tells DxWrapper which dll it is wrapping.  By default DxWrapper will detect the name of the wrapper and use the mode associated with the name.  So, if you are wrapping d3d8.dll then it will automatically choose the `d3d8` wrapper mode.  However, in some circumstances games will rename the dll file.  For example, if you are playing the [GOG](https://www.gog.com/) version of American Conquest, then it has a dll named `mdraw.dll` that is just ddraw.dll renamed.  In this case you would rename DxWrapper to `mdraw.dll` and you would need to set the `WrapperMode` to `ddraw` to tell DxWrapper that this is a ddraw dll.
+By default when DxWrapper is wrapping a dll it will load the Windows System dll.  However, if you need DxWrapper to load a different dll you can list that dll here.  A use case for this would be if you want to use DxWrapper along side some other wrapper like dgVoodoo or an existing game dll with the same name.  Note: this option only works if you either rename DxWrapper to match the name of the file you are wrapping (such as d3d8.dll or ddraw.dll) or if you are using this setting on the stub dll.  To use this setting on the stub dll you will need to create a new ini file that matches the name of the stub dll and add this setting into that ini file.
 
-**`LoadCustomDllPath`**: This will load additional dlls into the program.  This is useful if there are specific dlls that need to be loaded, for example the program keeps loading a system dll and you want the program to load a custom dll.  This technique comes in handy in a few games like Warhammer 40,000 Chaos Gate and Star Wars Battlefront.  To use this you can specify just the dll name or the full path and name.
+**`WrapperMode`**
 
-**`ExcludeProcess`**: By default DxWrapper will load into all games in a specified folder that load the wrapped dll.  However, in some circumstances you may not want to DxWrapper to load into a specific process.  You can use this option to exclude that process name.
+This tells DxWrapper which dll it is wrapping.  By default DxWrapper will detect the name of the wrapper and use the mode associated with the name.  So, if you are wrapping d3d8.dll then it will automatically choose the `d3d8` wrapper mode.  However, in some circumstances games will rename the dll file.  For example, if you are playing the [GOG](https://www.gog.com/) version of American Conquest, then it has a dll named `mdraw.dll` that is just ddraw.dll renamed.  In this case you would rename DxWrapper to `mdraw.dll` and you would need to set the `WrapperMode` to `ddraw` to tell DxWrapper that this is a ddraw dll.
 
-**`IncludeProcess`**: By default DxWrapper will load into all games in a specified folder that load the wrapped dll.  However, in some circumstances you may want to DxWrapper to load only into one specific process.  You can use this option to tell DxWrapper to only load into that one specific process name.
+**`LoadCustomDllPath`**
+
+This will load additional dlls into the program.  This is useful if there are specific dlls that need to be loaded, for example the program keeps loading a system dll and you want the program to load a custom dll.  This technique comes in handy in a few games like Warhammer 40,000 Chaos Gate and Star Wars Battlefront.  To use this you can specify just the dll name or the full path and name.
+
+**`ExcludeProcess`**
+
+By default DxWrapper will load into all games in a specified folder that load the wrapped dll.  However, in some circumstances you may not want to DxWrapper to load into a specific process.  You can use this option to exclude that process name.
+
+**`IncludeProcess`**
+
+By default DxWrapper will load into all games in a specified folder that load the wrapped dll.  However, in some circumstances you may want to DxWrapper to load only into one specific process.  You can use this option to tell DxWrapper to only load into that one specific process name.
 
 Note: Another way to do this is to rename the ini file.  If you add the process name to the ini file name only that process will load this ini file.  This can be useful if you have multiple processes in a single folder and you want different settings for each process.  If for example you have a process named `game.exe` then you can rename `dxwrapper.ini` to `dxwrapper-game.ini`.  This will tell dxwrapper that these settings should only work on the process `game.exe`.
 
-**`RunProcess`**: This will run a process when the application starts up.  This is useful if you want something to happen when the program starts up, for example if you want to mount an ISO or change a registry key.  To use this you just need to type the command that you want to run.
+**`RunProcess`**
 
-**`WaitForProcess`**: This will pause the loading of the game until the process finishes.  You can use this if the process needs to complete before the program will function.  For instance if you need to mount an ISO for the game to run.  This can be set to '0' for off or '1' for on.
+This will run a process when the application starts up.  This is useful if you want something to happen when the program starts up, for example if you want to mount an ISO or change a registry key.  To use this you just need to type the command that you want to run.
 
-**`DisableLogging`**: This will disable all logging for DxWrapper.  It is recommended to keep logging enabled while you are first installing and testing DxWrapper with a game.  Then, once the game is running correctly you can disable logging, if you like.  However, if you keep logging enabled it can help you find issues later if they arise.
+**`WaitForProcess`**
+
+This will pause the loading of the game until the process finishes.  You can use this if the process needs to complete before the program will function.  For instance if you need to mount an ISO for the game to run.  This can be set to '0' for off or '1' for on.
+
+**`DisableLogging`**
+
+This will disable all logging for DxWrapper.  It is recommended to keep logging enabled while you are first installing and testing DxWrapper with a game.  Then, once the game is running correctly you can disable logging, if you like.  However, if you keep logging enabled it can help you find issues later if they arise.
 
 ## Plugins
 
-**`LoadPlugins`**: Description to come.
+**`LoadPlugins`**
 
-**`LoadFromScriptsOnly`**: Description to come.
+Description to come.
+
+**`LoadFromScriptsOnly`**
+
+Description to come.
 
 ## Compatibility
 
-**`Dd7to9`**: Description to come.
+**`Dd7to9`**
 
-**`D3d8to9`**: This enables ReShade's [d3d8to9](https://github.com/crosire/d3d8to9) module that is intended to improve compatibility and stability in games using Direct3D 8 by converting all API calls to equivalent Direct3D 9 ones. It also opens those games up to the new possibilities from proven tools and wrappers written for Direct3D 9.  This can be set to '0' for off or '1' for on.
+Description to come.
 
-**`DDrawCompat`**: This enables the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  This can be enabled when wrapping any dll, however most of its functions will only work if the game uses `ddraw.dll`.  This can be set to '0' for off or '1' for on.
+**`D3d8to9`**
 
-**`Dinputto8`**: Description to come.
+This enables ReShade's [d3d8to9](https://github.com/crosire/d3d8to9) module that is intended to improve compatibility and stability in games using Direct3D 8 by converting all API calls to equivalent Direct3D 9 ones. It also opens those games up to the new possibilities from proven tools and wrappers written for Direct3D 9.  This can be set to '0' for off or '1' for on.
 
-**`DisableGameUX`**: Description to come.
+**`DDrawCompat`**
 
-**`DSoundCtrl`**: This enables [DSoundCtrl](http://www.bockholdt.com/dsc/) a wrapper which allows tweaking of some function calls of games to Microsoft DirectSound (part of DirectX).  It can "work around" some driver and application limitations and bugs.  It can also enhance the sound quality in many ways, for example by enabling 3D sound with games that disables this functionality by default.  This can be set to '0' for off or '1' for on.
+This enables the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  This can be enabled when wrapping any dll, however most of its functions will only work if the game uses `ddraw.dll`.  This can be set to '0' for off or '1' for on.
 
-**`DxWnd`**: Description to come.
+**`Dinputto8`**
 
-**`EnableDdrawWrapper`**: Description to come.
+Description to come.
 
-**`HandleExceptions`**: Description to come.
+**`DisableGameUX`**
 
-**`SingleProcAffinity`**: Description to come.
+Description to come.
+
+**`DSoundCtrl`**
+
+This enables [DSoundCtrl](http://www.bockholdt.com/dsc/) a wrapper which allows tweaking of some function calls of games to Microsoft DirectSound (part of DirectX).  It can "work around" some driver and application limitations and bugs.  It can also enhance the sound quality in many ways, for example by enabling 3D sound with games that disables this functionality by default.  This can be set to '0' for off or '1' for on.
+
+**`DxWnd`**
+
+Description to come.
+
+**`EnableDdrawWrapper`**
+
+Description to come.
+
+**`HandleExceptions`**
+
+Description to come.
+
+**`SingleProcAffinity`**
+
+Description to come.
 
 ## DDrawCompat
 
-**`DDrawCompat20`**: Description to come.
+**`DDrawCompat20`**
 
-**`DDrawCompat21`**: Description to come.
+Description to come.
 
-**`DDrawCompatExperimental`**: Description to come.
+**`DDrawCompat21`**
 
-**`DDrawCompatDisableGDIHook`**: Description to come.
+Description to come.
 
-**`DDrawCompatNoProcAffinity`**: Description to come.
+**`DDrawCompatExperimental`**
+
+Description to come.
+
+**`DDrawCompatDisableGDIHook`**
+
+Description to come.
+
+**`DDrawCompatNoProcAffinity`**
+
+Description to come.
 
 ## ddraw
 
-**`ConvertToDirectDraw7`**: Description to come.
+**`ConvertToDirectDraw7`**
 
-**`ConvertToDirect3D7`**: Description to come.
+Description to come.
 
-**`DdrawOverrideBitMode`**: Description to come.
+**`ConvertToDirect3D7`**
+
+Description to come.
+
+**`DdrawOverrideBitMode`**
+
+Description to come.
 
 
 ## Dd7to9
 
-**`AutoFrameSkip`**: Description to come.
+**`AutoFrameSkip`**
 
-**`DdrawLimitDisplayModeCount`**: Description to come.
+Description to come.
 
-**`DdrawMaintainAspectRatio`**: Description to come.
+**`DdrawLimitDisplayModeCount`**
 
-**`DdrawUseNativeResolution`**: Description to come.
+Description to come.
 
-**`DdrawOverrideWidth`**: Description to come.
+**`DdrawMaintainAspectRatio`**
 
-**`DdrawOverrideHeight`**: Description to come.
+Description to come.
 
-**`DdrawOverrideRefreshRate`**: Description to come.
+**`DdrawUseNativeResolution`**
+
+Description to come.
+
+**`DdrawOverrideWidth`**
+
+Description to come.
+
+**`DdrawOverrideHeight`**
+
+Description to come.
+
+**`DdrawOverrideRefreshRate`**
+
+Description to come.
 
 ## d3d9
 
-**`AntiAliasing`**: Description to come.
+**`AntiAliasing`**
 
-**`EnableVSync`**: Description to come.
+Description to come.
 
-**`EnableWindowMode`**: Description to come.
+**`EnableVSync`**
 
-**`FullscreenWindowMode`**: Description to come.
+Description to come.
 
-**`WindowModeBorder`**: Description to come.
+**`EnableWindowMode`**
+
+Description to come.
+
+**`FullscreenWindowMode`**
+
+Description to come.
+
+**`WindowModeBorder`**
+
+Description to come.
 
 ## FullScreen
 
-**`FullScreen`**: This will monitor the main window of the program and set that window to full screen.  It does this by updating the screen resolution to match the window resolution and then placing the window coordinates at the upper left and lower right to ensure that the window fills the screen.  This can be set to '0' for off or '1' for on.
+**`FullScreen`**
 
-**`ForceWindowResize`**: This is intended to be use along side the `FullScreen` setting.  It will allow DxWraper to change the resolution of Windows or stretch the game window to match the resolution size.  This can be set to '0' for off or '1' for on.
+This will monitor the main window of the program and set that window to full screen.  It does this by updating the screen resolution to match the window resolution and then placing the window coordinates at the upper left and lower right to ensure that the window fills the screen.  This can be set to '0' for off or '1' for on.
 
-**`WaitForWindowChanges`**: This is intended to be use along side the `FullScreen` setting.  In most cases DxWrapper will set the window to full screen immediately after detecting a window that needs to be set to full screen.  However in some cases the application has not yet finished setting the window.  In this case you can have DxWrapper wait until it detects that the window has finished before setting the window to `FullScreen`.  This can be set to '0' for off or '1' for on.
+**`ForceWindowResize`**
+
+This is intended to be use along side the `FullScreen` setting.  It will allow DxWraper to change the resolution of Windows or stretch the game window to match the resolution size.  This can be set to '0' for off or '1' for on.
+
+**`WaitForWindowChanges`**
+
+This is intended to be use along side the `FullScreen` setting.  In most cases DxWrapper will set the window to full screen immediately after detecting a window that needs to be set to full screen.  However in some cases the application has not yet finished setting the window.  In this case you can have DxWrapper wait until it detects that the window has finished before setting the window to `FullScreen`.  This can be set to '0' for off or '1' for on.
 
 ## DSoundCtrl
 
-Al of the settings in this section are taken from [DirectSound Control](https://www.bockholdt.com/dsc/).  I am no longer using the code from DirectSound Control, as I have completely re-written all the code.  However, I kept the options the same.
+Al of the settings in this section are taken from [DirectSound Control](https://www.bockholdt.com/dsc/).  I am no longer using the code from DirectSound Control, as I have completely re-written all the code, however, I kept the options the same.
 
-**`Num2DBuffers`**: Maximum number of hardware mixed 2d buffers reported to the application. MUST be lower or equal than the hardware default.
+**`Num2DBuffers`**
 
-**`Num3DBuffers`**: Maximum number of hardware mixed 3d buffers.  MUST be lower or equal than the hardware default.
+Maximum number of hardware mixed 2d buffers reported to the application. MUST be lower or equal than the hardware default.
 
-**`ForceCertification`**: Enables/Disables WHQL certification report
+**`Num3DBuffers`**
 
-**`ForceVoiceManagement`**: Enables/Disables forcing of voice management. This can't be used together with "ForceSoftwareMixing" and "ForceHardwareMixing". This is the first option you should change to 1 if you have problems with a game. This options enables the DirectX build-in voice managements and overrides the developers placement of the sound buffers. This options will enable 3D positional audio for many games that have this feature disabled for whatever reason. You should always set  ForceNonStaticBuffers to 1.
+Maximum number of hardware mixed 3d buffers.  MUST be lower or equal than the hardware default.
 
-**`ForceSoftwareMixing`**: Enables/Disables forcing creation of software mixed buffers
+**`ForceCertification`**
 
-**`ForceHardwareMixing`**: Enables/Disables forcing creation of hardware mixed buffers (caution !!). Set this to 1 if you have problems with games like DEUS EX : Invisible War ! Before you set this to 1 try to enable the Voice Management to see if this works. Enabling Voice Management is much safer than this option.
+Enables/Disables WHQL certification report
 
-**`ForceNonStaticBuffers`**: Enables/Disables forcing of using non-static buffers. Static buffers are obsolete with PCI-cards. This should always be enabled when "ForceVoiceManagement" is set to 1.
+**`ForceVoiceManagement`**
 
-**`PreventSpeakerSetup`**: Enables/Disables prevention changing the speaker setup configuration. Set this to 1 if you have problems with games like MAFIA etc.
+Enables/Disables forcing of voice management. This can't be used together with "ForceSoftwareMixing" and "ForceHardwareMixing". This is the first option you should change to 1 if you have problems with a game. This options enables the DirectX build-in voice managements and overrides the developers placement of the sound buffers. This options will enable 3D positional audio for many games that have this feature disabled for whatever reason. You should always set  ForceNonStaticBuffers to 1.
 
-**`ForceExclusiveMode`**: Enables/Disables forcing of exclusive cooperation level.
+**`ForceSoftwareMixing`**
 
-**`ForceHQ3DSoftMixing`**: Enables/Disables forcing of usage of the high quality HRTF algorithm (software mixing only). Set this to `1` to get better 3D sound quality for applications that uses software mixing.
+Enables/Disables forcing creation of software mixed buffers
 
-**`ForcePrimaryBufferFormat`**: Enables/Disables forcing of a specified primary buffer format. Set this to 1 to get better sound quality for applications that don't set this parameters and soundcards that defaults to 8 Bit primary buffer.  Note: If this option is set to `1` you can specify the output format with the following settings .
+**`ForceHardwareMixing`**
 
-**`PrimaryBufferBits`**: Number of bits per sample. 16 is default, some soundcards are capable of using 24 or 32 bits per sample.
+Enables/Disables forcing creation of hardware mixed buffers (caution !!). Set this to 1 if you have problems with games like DEUS EX : Invisible War ! Before you set this to 1 try to enable the Voice Management to see if this works. Enabling Voice Management is much safer than this option.
 
-**`PrimaryBufferSamples`**: Number of samples per second. 44100 is default, some soundcards are capable of using 48000, 96000 or 192000 samples per second.
+**`ForceNonStaticBuffers`**
 
-**`PrimaryBufferChannels`**: Number of channels. 2 (=Stereo) is default.
+Enables/Disables forcing of using non-static buffers. Static buffers are obsolete with PCI-cards. This should always be enabled when "ForceVoiceManagement" is set to 1.
 
-**`ForceSpeakerConfig`**: Enables/Disables forcing of a the report to the app of a certain speaker configuration. Some applications needs certain speaker configurations to enable 3D sound (e.g. Doom 3).
+**`PreventSpeakerSetup`**
 
-**`SpeakerConfig`**: Speaker configuration that will be returned with IDirectSound::GetSpeakerConfig() function when ForceSpeakerConfig is set to `1`.
+Enables/Disables prevention changing the speaker setup configuration. Set this to 1 if you have problems with games like MAFIA etc.
+
+**`ForceExclusiveMode`**
+
+Enables/Disables forcing of exclusive cooperation level.
+
+**`ForceHQ3DSoftMixing`**
+
+Enables/Disables forcing of usage of the high quality HRTF algorithm (software mixing only). Set this to `1` to get better 3D sound quality for applications that uses software mixing.
+
+**`ForcePrimaryBufferFormat`**
+
+Enables/Disables forcing of a specified primary buffer format. Set this to 1 to get better sound quality for applications that don't set this parameters and soundcards that defaults to 8 Bit primary buffer.  Note: If this option is set to `1` you can specify the output format with the following settings .
+
+**`PrimaryBufferBits`**
+
+Number of bits per sample. 16 is default, some soundcards are capable of using 24 or 32 bits per sample.
+
+**`PrimaryBufferSamples`**
+
+Number of samples per second. 44100 is default, some soundcards are capable of using 48000, 96000 or 192000 samples per second.
+
+**`PrimaryBufferChannels`**
+
+Number of channels. 2 (=Stereo) is default.
+
+**`ForceSpeakerConfig`**
+
+Enables/Disables forcing of a the report to the app of a certain speaker configuration. Some applications needs certain speaker configurations to enable 3D sound (e.g. Doom 3).
+
+**`SpeakerConfig`**
+
+Speaker configuration that will be returned with IDirectSound::GetSpeakerConfig() function when ForceSpeakerConfig is set to `1`.
 
 The following values are defined:
           
@@ -171,7 +289,9 @@ The following values are defined:
 | 5.1 | 6 |
 | 7.1 | 7 |
 
-**`EnableStoppedDriverWorkaround`**: Enables/Disables the workaround for the stopping sound problem with Doom3 and e.g. Creative Audigy soundcard. If you play Doom3 and the sound stops after a while, set this value to 1 to workaround the problem.
+**`EnableStoppedDriverWorkaround`**
+
+Enables/Disables the workaround for the stopping sound problem with Doom3 and e.g. Creative Audigy soundcard. If you play Doom3 and the sound stops after a while, set this value to 1 to workaround the problem.
 
 # Sample
 
