@@ -150,15 +150,15 @@ Description to come.
 
 Description to come.
 
+**`DdrawEmulateSurface`**
+
+By default Dd7to9 will only emulate surfaces that are not supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.
+
 **`DdrawLimitDisplayModeCount`**
 
 Description to come.
 
 **`DdrawMaintainAspectRatio`**
-
-Description to come.
-
-**`DdrawUseNativeResolution`**
 
 Description to come.
 
@@ -171,6 +171,10 @@ Description to come.
 Description to come.
 
 **`DdrawOverrideRefreshRate`**
+
+Description to come.
+
+**`DdrawUseNativeResolution`**
 
 Description to come.
 
