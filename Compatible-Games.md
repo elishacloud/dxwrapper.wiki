@@ -24,6 +24,7 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - Double Dragon Trilogy
  - Dungeons and Dragons Dragonshard
  - [Far Cry](https://github.com/elishacloud/dxwrapper/wiki/Far-Cry)
+ - [Final Liberation: Warhammer Epic 40,000](https://github.com/elishacloud/dxwrapper/wiki/Final-Liberation:-Warhammer-Epic-40,000)
  - Freespace 2
  - [Gangsters Organized Crime](https://github.com/elishacloud/dxwrapper/wiki/Gangsters-Organized-Crime)
  - Gothic
