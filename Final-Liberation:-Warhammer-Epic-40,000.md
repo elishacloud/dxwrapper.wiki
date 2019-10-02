@@ -6,13 +6,13 @@ _Supported on Windows 10_
 
 I am using the version of _Final Liberation: Warhammer Epic 40,000_ from [GOG](https://www.gog.com/game/final_liberation_warhammer_epic_40000).
 
+_Patch updated: October 1st, 2019_
+
 ### Problem
 
 The problem I had with _Final Liberation: Warhammer Epic 40,000_ was that it would crash on Windows 10 right after the first intro video.
 
 ![Final Liberation: Warhammer Epic 40,000](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Final%20Liberation%20Warhammer%20Epic%2040%2C000/Error.png)
-
-_Patch updated: October 1st, 2019_
 
 ### Investigation
 
