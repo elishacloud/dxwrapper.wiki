@@ -4,6 +4,8 @@ _Supported on Windows 10_
 
 I am using the retail CD version of Diablo, with the latest update v1.09.
 
+_Patch updated: October 1st, 2019_
+
 ### Problem
 The first problem I had with Diablo was that the colors looked messed up on Windows 10.
 
@@ -37,9 +39,10 @@ If you run into issues check the compatibility settings.  I am running with the 
 ### Download
 Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Diablo-fix.zip) for the patch to fix Diablo on Windows 10.  This also includes a hot fix to remove the CD check.  
 
-This download contains 2 files:  
+This download contains 3 files:  
  - ddraw.dll
- - ddraw.ini
+ - dxwrapper.dll
+ - dxwrapper.ini
 
 ### Other Links
 Also check out the [Diablo DirectDraw Patch](http://www.strangebytes.com/index.php/projects/1-diablo-1-windows-7-vista-patch).
