@@ -36,9 +36,9 @@ In order to install the Windows 10 patch for WarGames you can follow these steps
  1. Download the fix below.  
  2. Unzip the files to your WarGames installation folder (where the `wargames.exe` file exists).  
  3. Copy 'briefres', 'data' and 'video' folders from CD to WarGames game folder, overwrite the directories if they already exist.  
- 4. Start the game and enjoy!  
+ 4. Start the game, select the "Software Rasterizer" option and enjoy!  
 
-_Note: you need to select the "Software Rasterizer" option when playing the game._
+_Note: you need to select the "Software Rasterizer" option otherwise the game will crash._
 
 ![Rendering System](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/WarGames/WarGames-RenderingSystem.png)
 
