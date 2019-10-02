@@ -16,9 +16,13 @@ The problem I had with WarGames was that it crashed each time I tried to run it 
 
 ![WarGames Crash](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames-crash.png)
 
-### Solution
+### Initial Solution
 
 After a bit of troubleshooting I found out that WarGames required three main settings: 1. it required `primary buffer emulation` from DxWnd to prevent glitches with the cursor, 2. it required the `compensate flip bit emulation` from DxWnd to prevent the game from crashing and 3. it required `single CPU affinity` to prevent the game from freezing (hanging).  Once I was able to get the game to play I also noticed that the game ran bit too fast so I set a 30 millisecond delay for each frame rate to limit the frame rate to ~30 frames a second.  This slowed down the game a little bit and made it run at a normal speed.
+
+### Current Solution
+
+The current solution no longer requires DxWnd. Instead I am using [Dd7to9](https://github.com/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion), which is able to convert the ddraw APIs to Direct3D 9.  This still requires `SingleProcAffinity` to be set, since the game is not multi-core aware and will crash if you try and run it on more than one core.
 
 ### No-CD Patch
 
