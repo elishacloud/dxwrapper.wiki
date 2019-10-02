@@ -16,14 +16,15 @@ The first problem I had with Star Trek Armada 1 was that it crashed when I tried
 
 ### Solution
 
-I created a [DirectDraw wrapper](https://github.com/elishacloud/DirectX-Wrappers) that allows me to intercept DirectX7 APIs.  I found the issue was with `SetCooperativeLevel` API and exclusive mode.  I made two changes that fix this.
+I created a [DirectDraw wrapper](https://github.com/elishacloud/DirectX-Wrappers) that allows me to intercept DirectX7 APIs.  A while ago I was troubleshooting the issue I found a bug in Microsoft's implementation of ddraw.  Apparently it was introduced in Windows 8.0, and still exists in the latest version of Windows 10.
 
- 1. When `SetCooperativeLevel` is called and the `DDSCL_EXCLUSIVE` flag is set I also set the `DDSCL_ALLOWMODEX` flag.
- 2. When `SetDisplayMode` is called if the color is 16-bit I change it to 32-bit.
+The issue happens when an application calls `SetCooperativeLevel` and set the exclusive flag on a particular window and then later the window closes without releasing the exclusive flag.  In ddraw the exclusive flag remains set on the handle to window, even though the window does not exist.  At this point any call to make another window exclusive will fail, since ddraw still sees the first window as exclusive.  If you try to clear the exclusive flag on the first window ddraw will not let you since the window no longer exists.  Therefore there is no way to clear the exclusive flag or make any other window have exclusive access.  The result is that both games crash on launch.  Note: this issue happens with both Star Trek Armada 1 and 2.
+
+I put a fix for this in my code [see here](https://github.com/elishacloud/dxwrapper/commit/ce945be219ec31af6e8514a84c8572833a034476).  Basically I set a window hook callback when window is closing.  This way I can clear the exclusive flag before the window closes, since it does not make sense to have an exclusive flag set on a closed window.
 
 However there were still some missing animations in the menu screen.  After running a few tests I found out that enabling `DDrawCompat` solved that problem.
 
-This fix allows Star Trek Armada 1 to be fully functional on Windows 10.
+This fix allows Star Trek Armada 1 and 2 be fully functional on Windows 10.
 
 ![Star Trek Armada 1 1920x1080](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada1920x1080.png)
 
