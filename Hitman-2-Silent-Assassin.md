@@ -36,6 +36,6 @@ If you run into issues also check the compatibility settings. I am running with 
 Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Hitman%202%20Silent%20Assassin/hitman2-fix.zip) for the patch to fix _Hitman 2 Silent Assassin_ on Windows 10.
 
 This download contains 3 files:
-* dsound.dll
+* d3d8.dll
 * dxwrapper.dll
 * dxwrapper.ini
