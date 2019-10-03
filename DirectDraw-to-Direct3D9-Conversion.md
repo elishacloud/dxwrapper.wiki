@@ -1,5 +1,29 @@
 # Dd7to9 Introduction
-[dxwrapper](https://github.com/elishacloud/dxwrapper) has an option called `Dd7to9` to convert DirectDraw and Direct3D (ddraw) APIs to Direct3D9 (d3d9).  So far most of the DirectDraw APIs have been implemented, while almost none of the Direct3D APIs have been implemented.
+
+Over the past 12 to 18 months I have been working on creating a feature to be able to convert ddraw's DirectDraw/Direct3D to Direct3D 9 (d3d9).  The goal of this project is to fix compatibility issues with older games that use ddraw, as well allowing these games to use newer tools that require Direct3D 9 or higher.
+
+The feature is built in [dxwrapper](https://github.com/elishacloud/dxwrapper) and is called `Dd7to9`. So far most of the DirectDraw APIs have been implemented, while only a handfull of the Direct3D APIs have been implemented.
+
+## Installation
+
+To use this feature you can do the following:
+1. Download the latest dxwrapper [release](https://github.com/elishacloud/dxwrapper/releases).
+2. Extract `ddraw.dll`, `dxwrapper.dll` and `dxwrapper.ini` files from the release and copy it to the game folder.
+3. Open the `dxwrapper.ini` file and enable the `Dd7to9` feature.
+4. Disable all application compatibility setting in the application.
+5. Start the game and enjoy.
+
+## Troubleshooting
+
+If you run into issues try the following things:
+* If the movies/videos are not showing up or just displaying as black then try enabling `FullscreenWindowMode`.  Some older games use a mixture of GDI and ddraw.  With Direct3D 9 a surface can only be shared with GDI when using windowed mode.
+* If the game crashes, try:
+* * enabling the `DdrawEmulateSurface`.  This preserves the surface memory to fix bugs in some older games.
+* * enabling the `SingleProcAffinity`.  Some games are not properly synchronized to run on multiple CPU cores, or simply don't properly handle powerful CPUs.
+* * setting `DdrawLimitDisplayModeCount` to a value between 32 and 145.  Some older games cannot handle a large number of display mode options.
+* * enabling the `HandleExceptions`.  This option tries to fix several common exceptions, such as the divide by zero exception in old games that were trying to calculate the CPU speed.
+* * running the game with administrator rights.  Some older games require admin rights to function properly.
+* * making sure you are using the software rendering and **not** 3D rendering, if the game supports it.  Currently this only works with the 2D APIs.  Some games only support 3D rendering and won't work with this feature.
 
 ## Supported Games
 
@@ -12,7 +36,7 @@ Alien Nations | Requires "Hardware Accelerator" option to be disabled | Full
 Anno 1602 Creation of a New World | | Full
 Arcanum Of Steamworks and Magick Obscura | | Full
 Atlantis The Lost Tales (DirectDraw1) | Textures on faces missing | Partial
-Atlantis 3 The New World | May requires running with admin rights on some systems | Full
+Atlantis 3 The New World | May require running with admin rights on some systems | Full
 Beyond Atlantis | | Full
 Caesar 3 | Requires `UseNativeResolution` | Full
 Call To Power 2 | Into video just shows black screen | Partial
@@ -56,7 +80,7 @@ Return of TIM | | Full
 Septerra Core | Recommended to enable `DdrawEmulateSurface` | Full
 SimCity 3000 | Landscape is missing items | Partial
 SimCopter | Text is messed up and requires `FullscreenWindowMode` for intro movies | Partial
-Shogo | Requires `DdrawEmulateSurface` | Full
+Shogo | Requires software rendering and `DdrawEmulateSurface` | Full
 Star Wars Galactic Battlegrounds | | Full
 Star Wars Jedi Knight Dark Forces 2 | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | Full
 Star Wars Jedi Knight Mysteries of the Sith | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | Full
@@ -79,4 +103,4 @@ WinQuake | Does not work with in-game windowed mode | Full
 Worms Armageddon | | Full
 Zeus and Poseidon | Requires `UseNativeResolution` | Full
 
-More details to come later...
+_More details to come later..._
