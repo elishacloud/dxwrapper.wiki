@@ -16,14 +16,17 @@ To use this feature you can do the following:
 ## Troubleshooting
 
 If you run into issues try the following things:
-* If the movies/videos are not showing up or just displaying as black then try enabling `FullscreenWindowMode`.  Some older games use a mixture of GDI and ddraw.  With Direct3D 9 a surface can only be shared with GDI when using windowed mode.
+* If the movies/videos are not showing up or just displaying as black, try:
+  * enabling `FullscreenWindowMode`.  Some older games use a mixture of GDI and ddraw.  With Direct3D 9 a surface can only be shared with GDI when using windowed mode.
+* If the game crashes after alt+tab, try:
+  * enabling the `DdrawEmulateSurface`.  This preserves the surface memory to fix bugs in some older games.
 * If the game crashes, try:
-* * enabling the `DdrawEmulateSurface`.  This preserves the surface memory to fix bugs in some older games.
-* * enabling the `SingleProcAffinity`.  Some games are not properly synchronized to run on multiple CPU cores, or simply don't properly handle powerful CPUs.
-* * setting `DdrawLimitDisplayModeCount` to a value between 32 and 145.  Some older games cannot handle a large number of display mode options.
-* * enabling the `HandleExceptions`.  This option tries to fix several common exceptions, such as the divide by zero exception in old games that were trying to calculate the CPU speed.
-* * running the game with administrator rights.  Some older games require admin rights to function properly.
-* * making sure you are using the software rendering and **not** 3D rendering, if the game supports it.  Currently this only works with the 2D APIs.  Some games only support 3D rendering and won't work with this feature.
+  * enabling the `DdrawEmulateSurface`.  This preserves the surface memory to fix bugs in some older games.
+  * enabling the `SingleProcAffinity`.  Some games are not properly synchronized to run on multiple CPU cores, or simply don't properly handle powerful CPUs.
+  * setting `DdrawLimitDisplayModeCount` to a value between 32 and 145.  Some older games cannot handle a large number of display mode options.
+  * enabling the `HandleExceptions`.  This option tries to fix several common exceptions, such as the divide by zero exception in old games that were trying to calculate the CPU speed.
+  * running the game with administrator rights.  Some older games require admin rights to function properly.
+  * making sure you are using the software rendering and **not** 3D rendering, if the game supports it.  Currently this only works with the 2D APIs.  Some games only support 3D rendering and won't work with this feature.
 
 ## Supported Games
 
