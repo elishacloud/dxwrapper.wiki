@@ -11,6 +11,7 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - Blitzkrieg BHRT
  - [BloodRayne 2](https://github.com/elishacloud/BloodRayne-2-Patch)
  - [Blood 2 The Chosen](https://github.com/elishacloud/dxwrapper/wiki/Blood-II-The-Chosen)
+ - [Castle Adventure](https://github.com/elishacloud/Castle-Adventure)
  - Close Combat IV
  - Codename Outbreak
  - Combat Mission Beyond Overlord
