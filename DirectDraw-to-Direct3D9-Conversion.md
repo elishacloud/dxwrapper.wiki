@@ -42,7 +42,7 @@ Atlantis The Lost Tales (DirectDraw1) | Textures on faces missing | Partial
 Atlantis 3 The New World | May require running with admin rights on some systems | Full
 Beyond Atlantis | | Full
 Caesar 3 | Requires `UseNativeResolution` | Full
-Call To Power 2 | Into video just shows black screen | Partial
+Call To Power 2 | Intro video just shows black screen | Partial
 Castle Adventure | | Full
 Chris Sawyer's Locomotion | | Full
 Close Combat 3 | | Full
@@ -83,7 +83,7 @@ Return of TIM | | Full
 Septerra Core | Recommended to enable `DdrawEmulateSurface` | Full
 SimCity 3000 | Landscape is missing items | Partial
 SimCopter | Text is messed up and requires `FullscreenWindowMode` for intro movies | Partial
-Shogo | Requires software rendering and `DdrawEmulateSurface` | Full
+Shogo | Requires software rendering and `DdrawEmulateSurface` | Partial
 Star Wars Galactic Battlegrounds | | Full
 Star Wars Jedi Knight Dark Forces 2 | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | Full
 Star Wars Jedi Knight Mysteries of the Sith | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | Full
