@@ -1,4 +1,4 @@
-# WarGames Defcon 1
+# WarGames: Defcon 1
 
 ![WarGames](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames.png)
 
