@@ -73,5 +73,5 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - Tomb Raider The Angel of Darkness
  - War Wind
  - War Wind II Human Onslaught
- - [WarGames](https://github.com/elishacloud/dxwrapper/wiki/WarGames)
+ - [WarGames: Defcon 1](https://github.com/elishacloud/dxwrapper/wiki/WarGames)
  - [Warhammer 40,000 Chaos Gate](https://github.com/elishacloud/dxwrapper/wiki/Warhammer-40,000-Chaos-Gate)
