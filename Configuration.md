@@ -15,6 +15,7 @@ When DxWrapper loads it tries to read the ini file.  It looks for an ini file wi
 * [d3d9](#d3d9)
 * [FullScreen](#fullscreen)
 * [DSoundCtrl](#dsoundctrl)
+* [GamePatches](#GamePatches)
 * [Sample](#sample)
 
 Below are basic settings for DxWrapper:
@@ -53,7 +54,7 @@ This will pause the loading of the game until the process finishes.  You can use
 
 **`DisableLogging`**
 
-This will disable all logging for DxWrapper.  It is recommended to keep logging enabled while you are first installing and testing DxWrapper with a game.  Then, once the game is running correctly you can disable logging, if you like.  However, if you keep logging enabled it can help you find issues later if they arise.
+This will disable all logging for DxWrapper.  It is recommended to keep logging enabled while you are first installing and testing DxWrapper with a game.  Then, once the game is running correctly you can disable logging, if you like.  However, if you keep logging enabled it can help you find issues later if they arise.  This can be set to '0' for off or '1' for on.
 
 ## Plugins
 
@@ -63,13 +64,13 @@ Built from ThirteenAG's [Ultimate-ASI-Loader](https://github.com/ThirteenAG/Ulti
 
 **`LoadFromScriptsOnly`**
 
-If this option is enabled then DxWrapper will only load ASI files in the `scripts` and `plugins` folders.
+If this option is enabled then DxWrapper will only load ASI files in the `scripts` and `plugins` folders.  This can be set to '0' for off or '1' for on.
 
 ## Compatibility
 
 **`Dd7to9`**
 
-This option improves compatibility in games using DirectX 1-7 by [converting them into Direct3D 9](https://github.com/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion).  This is useful for games that use ddraw for their rendering engine.  It supports all 7 versions of ddraw 2D APIs, however most of the 3D APIs are not implemented yet.
+This option improves compatibility in games using DirectX 1-7 by [converting them into Direct3D 9](https://github.com/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion).  This is useful for games that use ddraw for their rendering engine.  It supports all 7 versions of ddraw 2D APIs, however most of the 3D APIs are not implemented yet.  This can be set to '0' for off or '1' for on.
 
 Note: once `Dd7to9` is enabled for a ddraw game the settings for this game can be controlled via all three of the [ddraw](#ddraw), [Dd7to9](#dd7to9) and [d3d9](#d3d9) section options.  For example you can use the `FullscreenWindowMode` option on a ddraw game even though this option is a d3d9 option because the game has been converted to Direct3D9 (which is d3d9).
 
@@ -85,11 +86,11 @@ This enables the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.
 
 **`Dinputto8`**
 
-This option improves compatibility in games using DirectInput 1-7 (dinput.dll) by converting all API calls to their equivalent DirectInput 8 (dinput8.dll) ones. This allows older games to be able to use newer tools and wrappers written for DirectInput 8.
+This option improves compatibility in games using DirectInput 1-7 (dinput.dll) by converting all API calls to their equivalent DirectInput 8 (dinput8.dll) ones. This allows older games to be able to use newer tools and wrappers written for DirectInput 8.  This can be set to '0' for off or '1' for on.
 
 **`DisableGameUX`**
 
-This option disables the Microsoft Game Explorer (GameUX) to prevent rundll32.exe from using high CPU or causing the game to freeze.
+This option disables the Microsoft Game Explorer (GameUX) to prevent rundll32.exe from using high CPU or causing the game to freeze.  This can be set to '0' for off or '1' for on.
 
 **`DSoundCtrl`**
 
@@ -97,15 +98,15 @@ This enables [DSoundCtrl](http://www.bockholdt.com/dsc/) a wrapper which allows 
 
 **`DxWnd`**
 
-This option loads the [DxWnd](https://sourceforge.net/projects/dxwnd/) module which can intercepts system calls to make win32 games running in a window, to support a better compatibility, to enhance video modes, to stretch timing and emulate CD disk data and audio tracks. It is typically useful to run old windows games.  Note: it only works with the specific version of DxWnd that is included in the DxWrapper release.
+This option loads the [DxWnd](https://sourceforge.net/projects/dxwnd/) module which can intercepts system calls to make win32 games running in a window, to support a better compatibility, to enhance video modes, to stretch timing and emulate CD disk data and audio tracks. It is typically useful to run old windows games.  Note: it only works with the specific version of DxWnd that is included in the DxWrapper release.  This can be set to '0' for off or '1' for on.
 
 **`EnableDdrawWrapper`**
 
-This option enables the built-in ddraw wrapper which has some built-in fixes for specific ddraw bugs.  It also allows the options in the [ddraw](#ddraw) section to be available for use.  Either `EnableDdrawWrapper` or `Dd7to9` must be enabled before the options in the [ddraw](#ddraw) section are available for use.
+This option enables the built-in ddraw wrapper which has some built-in fixes for specific ddraw bugs.  It also allows the options in the [ddraw](#ddraw) section to be available for use.  Either `EnableDdrawWrapper` or `Dd7to9` must be enabled before the options in the [ddraw](#ddraw) section are available for use.  This can be set to '0' for off or '1' for on.
 
 **`HandleExceptions`**
 
-This option will allow DxWrapper to set its own exception handler that tries (often successfully) to fix several common exceptions, such as the divide by zero exception in old games that were trying to calculate the CPU speed.
+This option will allow DxWrapper to set its own exception handler that tries (often successfully) to fix several common exceptions, such as the divide by zero exception in old games that were trying to calculate the CPU speed.  This can be set to '0' for off or '1' for on.
 
 **`SingleProcAffinity`**
 
@@ -115,106 +116,118 @@ This option limits the game to one CPU core.  Some games are not properly synchr
 
 **`DDrawCompat20`**
 
-Description to come.
+This enables version 2.0 of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  Some games may work better with older versions of the library.  This can be set to `0` for off or `1` for on.
 
 **`DDrawCompat21`**
 
-Description to come.
+This enables version 2.1 of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  Some games may work better with older versions of the library.  This can be set to `0` for off or `1` for on.
 
 **`DDrawCompatExperimental`**
 
-Description to come.
+This enables the experimental of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  Note: this may not be the same version of the experimental library as seen in the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) GitHub page.  This can be set to `0` for off or `1` for on.
 
 **`DDrawCompatDisableGDIHook`**
 
-Description to come.
+This disables GDI hooking of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  Some games have issues if the GDI is hooked. This requires one of the `DDrawCompat` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DDrawCompatNoProcAffinity`**
 
-Description to come.
+This disables the single process affinity feature of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  Some games don't need to be set to single process affinity or have issues on modern computers when enabling single process affinity. This requires one of the `DDrawCompat` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 ## ddraw
 
 **`ConvertToDirectDraw7`**
 
-Description to come.
+This converts all IDirectDraw functions to their equivalent IDirectDraw 7 functions.  This requires the `EnableDdrawWrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`ConvertToDirect3D7`**
 
-Description to come.
+This converts all IDirect3D 1-6 functions to their equivalent IDirect3D 7 functions.  This requires the `EnableDdrawWrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawOverrideBitMode`**
 
-Description to come.
+This overrides the default bit mode.  This requires either `Dd7to9` or `EnableDdrawWrapper` option to be enabled.
 
+The following values are defined:
+          
+| Bit Mode | Value |
+| ------------- | ------------- |
+| 8-bit | 1 or 8 |
+| 16-bit | 2 or 16 |
+| 24-bit | 3 or 24 |
+| 32-bit | 4 or 32 |
 
 ## Dd7to9
 
 **`AutoFrameSkip`**
 
-Description to come.
+This function will skip the drawing of frames if to try and make games run smoother when v-sync is enabled.  Sometimes v-sync will slow down the game because the game's primary surface is being updated more than once per frame.  This option will try and detect multiple updates with-in the same frame and only display the last one.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawEmulateSurface`**
 
-By default Dd7to9 will only emulate surfaces that are not supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.
+By default Dd7to9 will only emulate surfaces that are not supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawLimitDisplayModeCount`**
 
-Description to come.
+This will limit the number of display mode options returned to the game.  Some older games cannot handle a large number of display mode options.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawUseNativeResolution`**
 
-Description to come.
+This will stretch the game to fill the current resolution of the monitor.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawClippedWidth`**
 
-Description to come.
+This will clip the resolution of the game to match this width.  If the game's resolution is larger than the resolution set here then part of the game's screen will be cut off.  This requires `Dd7to9` and `DdrawClippedHeight` options to be enabled.  Set `DdrawClippedWidth` to the desired width for the game.
 
 **`DdrawClippedHeight`**
 
-Description to come.
+This will clip the resolution of the game to match this height.  If the game's resolution is larger than the resolution set here then part of the game's screen will be cut off.  This requires `Dd7to9` and `DdrawClippedWidth` options to be enabled.  Set `DdrawClippedHeight` to the desired height for the game.
 
 **`DdrawOverrideWidth`**
 
-Description to come.
+This will stretch the game to fill the resolution specified.  This requires `Dd7to9` and `DdrawOverrideHeight` options to be enabled.  Set `DdrawOverrideWidth` to the desired width for the game.
 
 **`DdrawOverrideHeight`**
 
-Description to come.
+This will stretch the game to fill the resolution specified.  This requires `Dd7to9` and `DdrawOverrideWidth` options to be enabled.  Set `DdrawOverrideHeight` to the desired height for the game.
 
 **`DdrawOverrideRefreshRate`**
 
-Description to come.
+This will set the game refresh rate to the one specified.  This requires the `Dd7to9` option to be enabled.  Set `DdrawOverrideRefreshRate` to the desired refresh rate for the game.
 
 **`DdrawIntegerScalingClamp`**
 
-Description to come.
+This will force the resolution scaling to use an integer as a multiplier.  For instance if the game's resolution is 800x600 and you scale the game to use 1920x1080 it will scale the games resolution to use 1600x600 and then show black borders around the edges.  This requires `Dd7to9` and scaling options (such as `DdrawUseNativeResolution`) to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawMaintainAspectRatio`**
 
-Description to come.
+This will preserve the game's aspect ratio when using resolution scaling.  For instance if the game's resolution is 800x600 and you scale the game to use 1920x1080 it will scale the games resolution to use 1440x1080 and then show black borders on the edges.  This requires `Dd7to9` and scaling options (such as `DdrawUseNativeResolution`) to be enabled.  This can be set to `0` for off or `1` for on.
 
 ## d3d9
 
 **`AntiAliasing`**
 
-Description to come.
+This will force the built-in Direct3D9 AntiAliasing to be enabled.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+Note: this can cause unwanted artifacts or missing surfaces on some games that don't support AntiAliasing.
 
 **`EnableVSync`**
 
-Description to come.
+This will force v-sync to be enabled.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`EnableWindowMode`**
 
-Description to come.
+This will force the game into windowed.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+Note: this option does not work on all games, specificaly some games made using DirectDraw have issues with this mode.
 
 **`FullscreenWindowMode`**
 
-Description to come.
+This will force the game into fullscreen windowed mode.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`WindowModeBorder`**
 
-Description to come.
+This will enable the windows border when forcing windowed mode.  This requires the `EnableWindowMode` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 ## FullScreen
 
@@ -260,7 +273,7 @@ Enables/Disables forcing creation of hardware mixed buffers (caution!!). Set thi
 
 **`ForceNonStaticBuffers`**
 
-Enables/Disables forcing of using non-static buffers. Static buffers are obsolete with PCI-cards. This should always be enabled when `ForceVoiceManagement` is set to 1.
+Enables/Disables forcing of using non-static buffers. Static buffers are obsolete with PCI-cards. This should always be enabled when `ForceVoiceManagement` is set to `1`.
 
 **`PreventSpeakerSetup`**
 
@@ -288,7 +301,7 @@ Number of samples per second. 44100 is default, some sound cards are capable of 
 
 **`PrimaryBufferChannels`**
 
-Number of channels. 2 (=Stereo) is default.
+Number of channels. `2` (=Stereo) is default.
 
 **`ForceSpeakerConfig`**
 
@@ -299,9 +312,10 @@ Enables/Disables forcing of a report to the app of a certain speaker configurati
 Speaker configuration that will be returned with IDirectSound::GetSpeakerConfig() function when `ForceSpeakerConfig` is set to `1`.
 
 The following values are defined:
-          
-| Headphone | 1 |
+
+| Device | Value |
 | ------------- | ------------- |
+| Headphone | 1 |
 | Mono | 2 |
 | Quad | 3 |
 | Stereo | 4 |
@@ -312,6 +326,12 @@ The following values are defined:
 **`EnableStoppedDriverWorkaround`**
 
 Enables/Disables the workaround for the stopping sound problem with Doom3 and e.g. Creative Audigy soundcard. If you play Doom3 and the sound stops after a while, set this value to 1 to work around the problem.
+
+## GamePatches
+
+**`PatchForSWAT2`**
+
+This is a hack specifically for Police SWAT 2.  It helps to fix SWAT 2 performance issues by Blting from Direct3D9 directly to GDI rather than using the normal Present() function.  This option only works when `Dd7to9` is enabled.
 
 # Sample
 
