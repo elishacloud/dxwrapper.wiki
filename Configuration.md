@@ -167,6 +167,10 @@ This function will skip the drawing of frames if to try and make games run smoot
 
 By default Dd7to9 will only emulate surfaces that are not supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
+**`DdrawWriteToGDI`**
+
+This option will Blt directly from the DirectX surface to GDI rather than using the normal Present() function.  This is a hack specifically for certain windowed games that use a mixture of GDI and DirectDraw on the same screen, such as Police SWAT 2 and Creatures 2.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
 **`DdrawLimitDisplayModeCount`**
 
 This will limit the number of display mode options returned to the game.  Some older games cannot handle a large number of display mode options.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
@@ -326,12 +330,6 @@ The following values are defined:
 **`EnableStoppedDriverWorkaround`**
 
 Enables/Disables the workaround for the stopping sound problem with Doom3 and e.g. Creative Audigy soundcard. If you play Doom3 and the sound stops after a while, set this value to 1 to work around the problem.
-
-## GamePatches
-
-**`PatchForSWAT2`**
-
-This is a hack specifically for Police SWAT 2.  It helps to fix SWAT 2 performance issues by Blting from Direct3D9 directly to GDI rather than using the normal Present() function.  This option only works when `Dd7to9` is enabled.
 
 # Sample
 
