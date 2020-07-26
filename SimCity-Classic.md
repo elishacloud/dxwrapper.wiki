@@ -6,7 +6,7 @@ _Supported on Windows 10_
 
 I am using the retail CD version of SimCity Classic.
 
-_Patch updated: October 3rd, 2019_
+_Patch updated: July 26th, 2020_
 
 ### Problem
 
