@@ -33,28 +33,34 @@ If you run into issues try the following things:
 Game | Notes | Support
 -- | -- | --
 Abe's Oddysee | Requires `DdrawEmulateSurface` to allow alt+tab | Full
-Age of Wonders Shadow Magic | Only works if Direct3D is disabled | Full
+Age of Wonders: Shadow Magic | Only works if Direct3D is disabled | Full
 Age of Wonders 2 | Only works if Direct3D is disabled | Full
 Alien Nations | Requires "Hardware Accelerator" option to be disabled | Full
-Anno 1602 Creation of a New World | | Full
+Anno 1602: Creation of a New World | | Full
 Arcanum Of Steamworks and Magick Obscura | | Full
-Atlantis The Lost Tales (DirectDraw1) | Textures on faces missing | Partial
-Atlantis 3 The New World | May require running with admin rights on some systems | Full
-Beyond Atlantis | | Full
+Atlantis: The Lost Tales (DirectDraw1) | Textures on faces missing | Partial
+Atlantis 2: Beyond Atlantis | | Full
+Atlantis 3: The New World | May require running with admin rights on some systems | Full
 Caesar 3 | Requires `UseNativeResolution` | Full
 Call To Power 2 | Intro video just shows black screen | Partial
 Castle Adventure | | Full
 Chris Sawyer's Locomotion | | Full
+Close Combat 2 | | Full
 Close Combat 3 | | Full
-Close Combat IV | | Full
+Close Combat 4 | | Full
+Close Combat 5 | | Full
 Command & Conquer Gold | | Full
-Command & Conquer Tiberian Sun | | Full
-Command & Conquer Red Alert | | Full
-Command & Conquer Red Alert 2 | | Full
+Command & Conquer: Tiberian Sun | | Full
+Command & Conquer: Red Alert | | Full
+Command & Conquer: Red Alert 2 | | Full
 Commandos 2 | | Full
 Commandos BCD | | Full
+Creatures 2: The Albian Years |Requires enabling `SingleProcAffinity`, DdrawWriteToGDI and setting `DdrawOverrideBitMode` to `16` | Full
+Creatures 3: Exodus |Requires enabling `SingleProcAffinity`, DdrawWriteToGDI and setting `DdrawOverrideBitMode` to `16` | Full
 Dark Reign | | Full
-Diablo CD | Corrupted images in menu, requires `DdrawEmulateSurface` to prevent crashing on some systems | Full
+Deus | | Full
+DOSBox | | Full
+Diablo | Corrupted images in menu, requires `DdrawEmulateSurface` to prevent crashing on some systems | Full
 Diablo Hellfire | Recommended to enable `DdrawEmulateSurface` | Full
 Diablo Spawn | Recommended to enable `DdrawEmulateSurface` | Full
 Digger XP | | Full
@@ -63,32 +69,43 @@ Geneforge Saga 1 | | Full
 Geneforge Saga 2 | | Full
 Geneforge Saga 3 | | Full
 Geneforge Saga 4 | | Full
+Heroes of Might & Magic 3 | | Full
+Heroes of Might & Magic 4 | Requires fullscreen mode in game settings | Full
+Invictus: In the Shadow of Olympus | | Full
 Jagged Alliance 2 | | Full
-Jagged Alliance 2 Unfinished Business | | Full
-Jagged Alliance 2 Wildfire | | Full
+Jagged Alliance 2: Unfinished Business | | Full
+Jagged Alliance 2: Wildfire | | Full
 Jazz Jackrabbit 2 | | Full
+King's Quest 8 | Requires running in DirectDraw (Software) mode, can be configured by modifying `Options.cs` and setting this line `assignGModeName Software` | Full
 Konung 1 | Requires `FullscreenWindowMode` for movies | Full
 Konung 2 | Requires `FullscreenWindowMode` for movies | Full
-Lionheart Legacy of the Crusader | | Full
+Lionheart: Legacy of the Crusader | | Full
 Majesty Gold HD | Requires windowed mode to be disabled in the MajXPrefs under `%userprofile%\Documents\My Games\MajestyHD\` | Full
-Moto Racer | Requires `EnableVSync` to slow down menu animation | Full
+Metal Gear Solid | | Full
+Moto Racer | Requires "DirectX 3D" option disabled and `EnableVSync` enabled to slow down menu animation | Full
+Moto Racer 2 | | Full
+Nethergate Resurrection | Part of the background is cut off on some of the menus when starting a new game | Partial
 Outlaws + A Handful of Missions | | Full
 Pacific General | | Full
-Patrician 3 | Requires running with admin rights and setting `DdrawLimitDisplayModeCount` to `145` | Full
+Patrician 3 | Requires running in Windows 7 compatibility mode with admin rights and setting `DdrawLimitDisplayModeCount` to `145` | Full
 Pax Imperia Eminent Domain | | Full
-Populous The Beginning | Requires the non-3D version and `DdrawEmulateSurface`, videos are not clear | Partial
+Populous: The Beginning | Requires the non-3D version and `DdrawEmulateSurface`, videos are not clear | Partial
+Pro Pinball Big Race USA | | Full
+Pro Pinball Fantastic Journey | | Full
 Rage of Mages | | Full
 Rage of Mages II | | Full
 Return of TIM | | Full
+Runaway: A Road Adventure | | Full
 Septerra Core | Recommended to enable `DdrawEmulateSurface` | Full
 SimCity 3000 | Landscape is missing items | Partial
-SimCopter | Text is messed up and requires `FullscreenWindowMode` for intro movies | Partial
-Shogo | Requires software rendering and `DdrawEmulateSurface` | Partial
-Star Wars Galactic Battlegrounds | | Full
-Star Wars Jedi Knight Dark Forces 2 | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | Full
-Star Wars Jedi Knight Mysteries of the Sith | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | Full
+SimCopter | Requires `FullscreenWindowMode` for intro movies | Full
+Shogo | Requires software rendering and `DdrawEmulateSurface` | Full
+Star Wars: Galactic Battlegrounds | | Full
+Star Wars: Jedi Knight Dark Forces 2 | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | Full
+Star Wars: Jedi Knight Mysteries of the Sith | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | Full
+Star Wars: X-Wing vs TIE Fighter | Requires `Power VR 3D Card` to be disabled | Full
 StarCraft | | Full
-StarCraft Broodwars | | Full
+StarCraft: Broodwars | | Full
 Stronghold | Note: if display looks messed up in the game try changing the resolution. | Full
 Stronghold Crusader | Note: if display looks messed up in the game try changing the resolution. | Full
 Stronghold Crusader Extreme HD | Note: if display looks messed up in the game try changing the resolution. | Full
@@ -100,10 +117,14 @@ War Wind | | Full
 War Wind II | Minor corruption in the intro video | Full
 Warcraft 2 | | Full
 WarGames | Requires "Software Rasterizer" and `SingleProcAffinity` | Full
-Warhammer 40K Rites of War | | Full
-WH40K Final Liberation | Requires `DdrawEmulateSurface` | Full
+Warhammer 40K: Final Liberation | Requires `DdrawEmulateSurface` | Full
+Warhammer 40K: Rites of War | | Full
+Warlords Battlecry | | Full
+Warlords Battlecry 2 | | Full
+Warlords Battlecry 3 | Crashes when clicking `More Info` | Partial
 WinQuake | Does not work with in-game windowed mode | Full
+Worms 2 | | Full
 Worms Armageddon | | Full
-Zeus and Poseidon | Requires `UseNativeResolution` | Full
+Zeus and Poseidon | Requires `UseNativeResolution` | Partial
 
 _More details to come later..._
