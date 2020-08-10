@@ -16,6 +16,9 @@ To use this feature you can do the following:
 ## Troubleshooting
 
 If you run into issues try the following things:
+* If the game is running in a window and graphics look messed up, try:
+  * disable in-game windowed mode and use fullscreen. `Dd7to9` does not fully support in-game windowed mode for many games.
+  * enabling `FullscreenWindowMode`.  Some older games may not have a fullscreen option, using this option may override the game and set it to fullscreen.
 * If the movies/videos are not showing up or just displaying as black, try:
   * enabling `FullscreenWindowMode`.  Some older games use a mixture of GDI and ddraw.  With Direct3D 9 a surface can only be shared with GDI when using windowed mode.
 * If the game crashes after alt+tab, try:
@@ -55,8 +58,8 @@ Command & Conquer: Red Alert | | Full
 Command & Conquer: Red Alert 2 | | Full
 Commandos 2 | | Full
 Commandos BCD | | Full
-Creatures 2: The Albian Years |Requires enabling `SingleProcAffinity`, DdrawWriteToGDI and setting `DdrawOverrideBitMode` to `16` | Full
-Creatures 3: Exodus |Requires enabling `SingleProcAffinity`, DdrawWriteToGDI and setting `DdrawOverrideBitMode` to `16` | Full
+Creatures 2: The Albian Years |Requires enabling `SingleProcAffinity`, `DdrawWriteToGDI` and setting `DdrawOverrideBitMode` to `16` | Full
+Creatures 3: Exodus |Requires enabling `SingleProcAffinity`, `DdrawWriteToGDI` and setting `DdrawOverrideBitMode` to `16` | Full
 Dark Reign | | Full
 Deus | | Full
 DOSBox | | Full
@@ -64,7 +67,7 @@ Diablo | Corrupted images in menu, requires `DdrawEmulateSurface` to prevent cra
 Diablo Hellfire | Recommended to enable `DdrawEmulateSurface` | Full
 Diablo Spawn | Recommended to enable `DdrawEmulateSurface` | Full
 Digger XP | | Full
-Dune 2000 | Requires `FullscreenWindowMode` for movies | Full
+Dune 2000 | Requires `FullscreenWindowMode` for mouse cursor to work | Full
 Geneforge Saga 1 | | Full
 Geneforge Saga 2 | | Full
 Geneforge Saga 3 | | Full
