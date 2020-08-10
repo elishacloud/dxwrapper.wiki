@@ -58,7 +58,7 @@ Command & Conquer: Red Alert | | Full
 Command & Conquer: Red Alert 2 | | Full
 Commandos 2 | | Full
 Commandos BCD | | Full
-Creatures 2: The Albian Years | Requires running in Windows 7 compatibility mode, enabling `DdrawWriteToGDI` and setting `DdrawOverrideBitMode` to `16` | Full
+Creatures 2: The Albian Years | Requires enabling `DdrawWriteToGDI` and setting `DdrawOverrideBitMode` to `16` | Full
 Creatures 3: Exodus | Requires enabling `DdrawWriteToGDI` and setting `DdrawOverrideBitMode` to `16` | Full
 Dark Reign | | Full
 Deus | | Full
