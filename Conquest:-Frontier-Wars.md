@@ -36,7 +36,7 @@ Note 2: You can fix this by either reinstalling the game or if you are using [GO
 
 ### Download
 
-Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Conquest%20Frontier%20Wars/Conquest-fix.zip) for the patch to fix Conquest: Frontier Wars on Windows 10.
+Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Conquest%20Frontier%20Wars/Conquest-fix.zip) for the patch to fix _Conquest: Frontier Wars_ on Windows 10.
 
 This download contains 3 files:  
  - ddraw.dll
