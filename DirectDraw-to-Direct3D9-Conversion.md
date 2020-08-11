@@ -46,7 +46,7 @@ Atlantis 2: Beyond Atlantis | | Full
 Atlantis 3: The New World | May require running with admin rights on some systems | Full
 Caesar 3 | Requires `UseNativeResolution` | Full
 Call To Power 2 | Intro video just shows black screen | Partial
-Castle Adventure | | Full
+[Castle Adventure](https://github.com/elishacloud/Castle-Adventure) | | Full
 Chris Sawyer's Locomotion | | Full
 Close Combat 2 | | Full
 Close Combat 3 | | Full
@@ -58,13 +58,13 @@ Command & Conquer: Red Alert | | Full
 Command & Conquer: Red Alert 2 | | Full
 Commandos 2 | | Full
 Commandos BCD | | Full
-Creatures 2: The Albian Years | Requires enabling `DdrawWriteToGDI` and setting `DdrawOverrideBitMode` to `16` | Full
+[Creatures 2: The Albian Years](https://github.com/elishacloud/dxwrapper/wiki/Creatures-2:-The-Albian-Years) | Requires enabling `DdrawWriteToGDI` and setting `DdrawOverrideBitMode` to `16` | Full
 Creatures 3: Exodus | Requires enabling `DdrawWriteToGDI` and setting `DdrawOverrideBitMode` to `16` | Full
 Dark Reign | | Full
 Deus | | Full
 DOSBox | | Full
-Diablo | Corrupted images in menu, requires `DdrawEmulateSurface` to prevent crashing on some systems | Full
-Diablo Hellfire | Recommended to enable `DdrawEmulateSurface` | Full
+[Diablo](https://github.com/elishacloud/dxwrapper/wiki/Diablo) | Corrupted images in menu, requires `DdrawEmulateSurface` to prevent crashing on some systems | Full
+[Diablo Hellfire](https://github.com/elishacloud/dxwrapper/wiki/Diablo-Hellfire) | Recommended to enable `DdrawEmulateSurface` | Full
 Diablo Spawn | Recommended to enable `DdrawEmulateSurface` | Full
 Digger XP | | Full
 Dune 2000 | Requires `FullscreenWindowMode` for mouse cursor to work | Full
@@ -119,8 +119,8 @@ Total Annihilation | | Full
 War Wind | | Full
 War Wind II | Minor corruption in the intro video | Full
 Warcraft 2 | | Full
-WarGames | Requires "Software Rasterizer" and `SingleProcAffinity` | Full
-Warhammer 40K: Final Liberation | Requires `DdrawEmulateSurface` | Full
+[WarGames](https://github.com/elishacloud/dxwrapper/wiki/WarGames) | Requires "Software Rasterizer" and `SingleProcAffinity` | Full
+[Warhammer 40K: Final Liberation](https://github.com/elishacloud/dxwrapper/wiki/Final-Liberation:-Warhammer-Epic-40,000) | Requires `DdrawEmulateSurface` | Full
 Warhammer 40K: Rites of War | | Full
 Warlords Battlecry | | Full
 Warlords Battlecry 2 | | Full
