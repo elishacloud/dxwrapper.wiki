@@ -6,7 +6,7 @@ Note: even though this is project is targeted at getting games to work on Window
 A number of these games have been fixed in later updates of Windows 10 so [DxWrapper](https://github.com/elishacloud/dxwrapper/) may not be needed for all of these games.
 
  - Alien Nations
- - Atlantis The Lost Tales
+ - Atlantis: The Lost Tales
  - Blitzkrieg
  - Blitzkrieg BHRT
  - [BloodRayne 2](https://github.com/elishacloud/BloodRayne-2-Patch)
@@ -14,35 +14,35 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - [Castle Adventure](https://github.com/elishacloud/Castle-Adventure)
  - Close Combat IV
  - Codename Outbreak
- - Combat Mission Beyond Overlord
- - Conquest Frontier Wars
- - Dark Fall 2 Lights Out
+ - Combat Mission: Beyond Overlord
+ - [Conquest: Frontier Wars](https://github.com/elishacloud/dxwrapper/wiki/Conquest:-Frontier-Wars)
+ - Dark Fall 2: Lights Out
  - Dark Reign
  - Deadlock II
- - Desperados Wanted Dead or Alive
+ - Desperados: Wanted Dead or Alive
  - [Diablo](https://github.com/elishacloud/dxwrapper/wiki/Diablo)
  - [Diablo Hellfire](https://github.com/elishacloud/dxwrapper/wiki/Diablo-Hellfire)
  - Double Dragon Trilogy
- - Dungeons and Dragons Dragonshard
+ - Dungeons and Dragons: Dragonshard
  - [Far Cry](https://github.com/elishacloud/dxwrapper/wiki/Far-Cry)
  - [Final Liberation: Warhammer Epic 40,000](https://github.com/elishacloud/dxwrapper/wiki/Final-Liberation:-Warhammer-Epic-40,000)
  - Freespace 2
- - [Gangsters Organized Crime](https://github.com/elishacloud/dxwrapper/wiki/Gangsters-Organized-Crime)
+ - [Gangsters: Organized Crime](https://github.com/elishacloud/dxwrapper/wiki/Gangsters-Organized-Crime)
  - Gothic
  - Guilty Gear Isuka
  - Guilty Gear X2 Reload
  - Heretic Kingdoms
- - [Hitman 2 Silent Assassin](https://github.com/elishacloud/dxwrapper/wiki/Hitman-2-Silent-Assassin)
+ - [Hitman 2: Silent Assassin](https://github.com/elishacloud/dxwrapper/wiki/Hitman-2-Silent-Assassin)
  - InkBall
  - Interstate 82
  - Jagged Alliance 2
- - [Legacy of Kain Blood Omen 2](https://github.com/elishacloud/dxwrapper/wiki/Legacy-of-Kain-Blood-Omen-2)
+ - [Legacy of Kain: Blood Omen 2](https://github.com/elishacloud/dxwrapper/wiki/Legacy-of-Kain-Blood-Omen-2)
  - Majesty Gold HD
  - MechWarrior 4
  - Might and Magic IX
  - Moto Racer 3
  - Myst III Exile
- - Oddworld Abe's Oddysee
+ - Oddworld: Abe's Oddysee
  - Outpost 2
  - Pandemonium
  - Patrician 3
@@ -56,11 +56,11 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - SimCity 4 Deluxe Edition
  - [SimCity Classic](https://github.com/elishacloud/dxwrapper/wiki/SimCity-Classic)
  - Splinter Cell
- - [Star Trek Armada](https://github.com/elishacloud/dxwrapper/wiki/Star-Trek-Armada-1)
- - Star Trek Starfleet Command
- - Star Trek Voyager Elite Force
- - Star Wars Battlefront
- - Star Wars Starfighter
+ - [Star Trek: Armada](https://github.com/elishacloud/dxwrapper/wiki/Star-Trek-Armada-1)
+ - Star Trek: Starfleet Command
+ - Star Trek: Voyager Elite Force
+ - Star Wars: Battlefront
+ - Star Wars: Starfighter
  - SWAT 3
  - Temple of Elemental Evil
  - The Great Battles of Caesar
@@ -69,9 +69,9 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - The Nations Gold
  - [The Settlers IV Gold](https://github.com/elishacloud/dxwrapper/wiki/The-Settlers-IV)
  - The Summoner
- - TIM Even More Contraptions
- - Tomb Raider The Angel of Darkness
+ - TIM: Even More Contraptions
+ - Tomb Raider: The Angel of Darkness
  - War Wind
- - War Wind II Human Onslaught
+ - War Wind II: Human Onslaught
  - [WarGames: Defcon 1](https://github.com/elishacloud/dxwrapper/wiki/WarGames)
- - [Warhammer 40,000 Chaos Gate](https://github.com/elishacloud/dxwrapper/wiki/Warhammer-40,000-Chaos-Gate)
+ - [Warhammer 40,000: Chaos Gate](https://github.com/elishacloud/dxwrapper/wiki/Warhammer-40,000-Chaos-Gate)
