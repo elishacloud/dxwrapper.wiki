@@ -16,6 +16,7 @@ A number of these games have been fixed in later updates of Windows 10 so [DxWra
  - Codename Outbreak
  - Combat Mission: Beyond Overlord
  - [Conquest: Frontier Wars](https://github.com/elishacloud/dxwrapper/wiki/Conquest:-Frontier-Wars)
+ - [Creatures 2: The Albian Years](https://github.com/elishacloud/dxwrapper/wiki/Creatures-2:-The-Albian-Years)
  - Dark Fall 2: Lights Out
  - Dark Reign
  - Deadlock II
