@@ -24,7 +24,7 @@ The issues with the sound not working during the mission intros and other places
 
 In order to install the Windows 10 patch for Conquest: Frontier Wars you can follow these steps:  
  1. Download the fix below.
- 2. Unzip the files to your _Conquest: Frontier Wars_ installation folder (where the `_Conquest.exe` file exists).
+ 2. Unzip the files to your _Conquest: Frontier Wars_ installation folder (where the `Conquest.exe` file exists).
  3. If you have sound issues repair or reinstall the game.  See note 2 below.
  4. Start the game and enjoy!
 
