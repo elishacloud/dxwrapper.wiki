@@ -6,7 +6,7 @@ _Supported on Windows 10_
 
 I am using the version of _Hitman 2 Silent Assassin_ from [GOG](https://www.gog.com/game/hitman_2_silent_assassin).
 
-_Patch updated: October 1st, 2019_
+_Patch updated: August 11th, 2020_
 
 ### Problem
 
@@ -23,8 +23,8 @@ In order to install the Windows 10 patch for _Hitman 2 Silent Assassin_ you can 
 
 1. Download the fix below.
 2. Unzip the files to your _Hitman 2 Silent Assassin_ installation folder (where the `hitman2.exe` file exists).
-3. For me I had to disable `F5 Glove` from the Game Configuration (config.exe).
-4. I also set the `Texture Filter` to 'Bilinear' and `Anti-Aliasing` to 'Off' in the `Graphics Options` in the game.  I am not sure if this is needed for everyone but it was needed for me.
+3. Disable `F5 Glove` from the Game Configuration (config.exe).
+4. Set the `Texture Filter` to 'Trilinear' and `Anti-Aliasing` to 'Off' in the `Graphics Options` in the game.  Note: If you want to enable Anti-Aliasing you can do that via the `dxwrapper.ini` file.
 5. Start the game and enjoy!
 
 If you run into issues also check the compatibility settings. I am running with the following compatibility settings.
