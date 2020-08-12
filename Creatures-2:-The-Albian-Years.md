@@ -25,12 +25,13 @@ These fixes got the game to work most of the time with the native DirectDraw fun
 ### Installation
 
 In order to install the Windows 10 patch for _Creatures 2: The Albian Years_ you can follow these steps:  
- 1. Download the fix below.
+ 1. Download the fix [below](#download).
  2. Unzip the files to your _Creatures 2: The Albian Years_ installation folder (where the `creatures2.exe` file exists).
- 3. (Optional) If you are running the GOG version of the game then I recommend starting the game by running the `launcher.exe`, rather than the `start.exe` that was implemented by GOG.
- 4. Start the game and enjoy!
+ 3. Set compatibility options for each executable in the Creatures 2 folder.  See note below.
+ 4. (Optional) If you are running the GOG version of the game then I recommend starting the game by running the `launcher.exe`, rather than the `start.exe` that was implemented by GOG.
+ 5. Start the game and enjoy!
 
-Note 1: If you run into issues check the compatibility settings.  These need to be set for **BOTH** `launcher.exe` and `creatures2.exe`.  I am running with the following compatibility settings:
+Note: This must be set for **ALL** executives in the Creatures 2 folder, including `launcher.exe`, `creatures2.exe`, `BreedersKit.exe`, `ChroniclesKit.exe`, ... .  Some people report that they needed to disable all compatibility settings to get this to work.   For me, I am running with the following compatibility settings:
 
 ![Compatibility Settings](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Creatures%202%20The%20Albian%20Years/Compatibility.png)
 
