@@ -132,4 +132,4 @@ Worms 2 | | Full
 Worms Armageddon | | Full
 Zeus and Poseidon | Requires `UseNativeResolution` | Partial
 
-_Note: To view the status of the DirectDraw to Direct3D9 conversion check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
+_Note: To view the status of the **DirectDraw to Direct3D9 Conversion** check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
