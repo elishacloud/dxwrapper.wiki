@@ -35,7 +35,7 @@ If you run into issues try the following things:
 
 ## Supported Games
 
-Game | Notes | Support--
+Game | Notes | -Support-
 -- | -- | --
 Abe's Oddysee | Requires `DdrawEmulateSurface` to allow alt+tab | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Age of Wonders: Shadow Magic | Only works if Direct3D is disabled | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
