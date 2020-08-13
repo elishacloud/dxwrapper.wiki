@@ -31,7 +31,7 @@ In order to install the Windows 10 patch for _Creatures 2: The Albian Years_ you
  4. (Optional) If you are running the GOG version of the game then I recommend starting the game by running the `launcher.exe`, rather than the `start.exe` that was implemented by GOG.
  5. Start the game and enjoy!
 
-Note: This must be set for **ALL** executives in the Creatures 2 folder, including `launcher.exe`, `creatures2.exe`, `BreedersKit.exe`, `ChroniclesKit.exe`, ... .  Some people report that they needed to disable all compatibility settings to get this to work.   For me, I am running with the following compatibility settings:
+Note: This must be set for **ALL** executables in the Creatures 2 folder, including `launcher.exe`, `creatures2.exe`, `BreedersKit.exe`, `ChroniclesKit.exe`, ... .  Some people report that they needed to disable all compatibility settings to get this to work.   For me, I am running with the following compatibility settings:
 
 ![Compatibility Settings](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Creatures%202%20The%20Albian%20Years/Compatibility.png)
 
