@@ -4,11 +4,19 @@ For this page I will be talking about the status of the work to convert DirectX 
 
 _Note: this page is still in draft format..._
 
+## Table Key
+Note | --Status--
+-- | --
+| The function is fully implemented. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+| The function is partially implemented.  It may work in some circumstances but not all. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+| The function is either not implemented at all or not enough to work correctly. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+
+
 # DirectDraw Interfaces
 
 ## IDirectDraw
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Compact()  |  |
 CreateClipper()  |  |
@@ -41,7 +49,7 @@ EvaluateMode()  |  |
 
 ## IDirectDrawSurface
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 AddAttachedSurface() |   |
 AddOverlayDirtyRect() |   |
@@ -93,7 +101,7 @@ GetLOD() |   |
 
 ## IDirectDrawClipper
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 GetClipList() |   |
 GetHWnd() |   |
@@ -105,7 +113,7 @@ SetHWnd() |   |
 
 ## IDirectDrawPalette
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 GetCaps() |   |
 GetEntries() |   |
@@ -115,7 +123,7 @@ SetEntries() |   |
 
 ## IDirectDrawColorControl
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 GetColorControls() |   |
 SetColorControls() |   |
@@ -123,7 +131,7 @@ SetColorControls() |   |
 
 ## IDirectDrawGammaControl
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 GetGammaRamp() |   |
 SetGammaRamp() |   |
@@ -133,7 +141,7 @@ SetGammaRamp() |   |
 
 ## IDirect3D
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Initialize() |   |
 EnumDevices() |   |
@@ -149,7 +157,7 @@ EvictManagedTextures() |   |
 
 ## IDirect3DDevice
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Initialize() |   |
 GetCaps() |   |
@@ -224,7 +232,7 @@ GetInfo() |   |
 
 ## IDirect3DViewport
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Initialize() |   |
 GetViewport() |   |
@@ -248,7 +256,7 @@ Clear2() |   |
 
 ## IDirect3DTexture
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Initialize() |   |
 GetHandle() |   |
@@ -259,7 +267,7 @@ Unload() |   |
 
 ## IDirect3DMaterial
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Initialize() |   |
 SetMaterial() |   |
@@ -271,7 +279,7 @@ Unreserve() |   |
 
 ## IDirect3DLight
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Initialize() |   |
 SetLight() |   |
@@ -280,7 +288,7 @@ GetLight() |   |
 
 ## IDirect3DExecuteBuffer
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Initialize() |   |
 Lock() |   |
@@ -293,7 +301,7 @@ Optimize() |   |
 
 ## IDirect3DVertexBuffer
 
-Function | Notes | Support
+Function | Notes | -Support-
 -- | -- | --
 Lock() |   |
 Unlock() |   |
