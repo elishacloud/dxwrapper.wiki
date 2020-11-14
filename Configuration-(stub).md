@@ -6,6 +6,8 @@ No config ini file is required.  However, in some circumstances you may want to 
 
 The default configuration option file for the stub is [`Stub.ini`](https://github.com/elishacloud/dxwrapper/blob/master/Settings/Stub.ini).
 
+Also see: [Configuration](Configuration)
+
 ## General
 
 **`RealDllPath`**
