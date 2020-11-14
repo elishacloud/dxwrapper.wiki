@@ -221,7 +221,7 @@ This will preserve the game's aspect ratio when using resolution scaling.  For i
 
 **`AnisotropicFiltering`**
 
-This will force the built-in Direct3D9 Anisotropic Filtering to be enabled.  Currently it does not modify the actual texture filtering so it will have little effect on the actual game visuals.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+This will force the built-in Direct3D9 Anisotropic Filtering to be enabled.  Currently it does not modify the actual texture filtering so it will have little effect on the actual game visuals.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  1 = highest your video card can support. 2, 4, 8, or 16 = specific AF settings you want to configure.
 
 **`AntiAliasing`**
 
