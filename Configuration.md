@@ -14,8 +14,8 @@ When DxWrapper loads it tries to read the ini file.  It looks for an ini file wi
 * [Dd7to9](#dd7to9)
 * [d3d9](#d3d9)
 * [FullScreen](#fullscreen)
-* [DSoundCtrl](#dsoundctrl)
-* [GamePatches](#GamePatches)
+* [dinput8](#dinput8)
+* [dsound](#dsound)
 * [Sample](#sample)
 
 Below are basic settings for DxWrapper:
@@ -24,7 +24,9 @@ Below are basic settings for DxWrapper:
 
 **`RealDllPath`**
 
-By default when DxWrapper is wrapping a dll it will load the Windows System dll.  However, if you need DxWrapper to load a different dll you can list that dll here.  A use case for this would be if you want to use DxWrapper alongside some other wrapper like dgVoodoo or an existing game dll with the same name.  Note: this option only works if you either rename DxWrapper to match the name of the file you are wrapping (such as d3d8.dll or ddraw.dll) or if you are using this setting on the stub dll.  To use this setting on the stub dll you will need to create a new ini file that matches the name of the stub dll and add this setting into that ini file.
+By default when DxWrapper is wrapping a dll it will load the Windows System dll.  However, if you need DxWrapper to load a different dll you can list that dll here.  A use case for this would be if you want to use DxWrapper alongside some other wrapper like dgVoodoo or an existing game dll with the same name.
+
+Note: this option only works if you either rename DxWrapper to match the name of the file you are wrapping (such as d3d8.dll or ddraw.dll) or if you are using this setting on the stub dll.  To use this setting on the stub dll you will need to create a new ini file that matches the name of the stub dll and add this setting into that ini file.
 
 **`WrapperMode`**
 
@@ -92,10 +94,6 @@ This option improves compatibility in games using DirectInput 1-7 (dinput.dll) b
 
 This option disables the Microsoft Game Explorer (GameUX) to prevent rundll32.exe from using high CPU or causing the game to freeze.  This can be set to '0' for off or '1' for on.
 
-**`DSoundCtrl`**
-
-This enables [DSoundCtrl](http://www.bockholdt.com/dsc/) a wrapper which allows tweaking of some function calls of games to Microsoft DirectSound (part of DirectX).  It can "work around" some driver and application limitations and bugs.  It can also enhance the sound quality in many ways, for example by enabling 3D sound with games that disables this functionality by default.  This can be set to '0' for off or '1' for on.
-
 **`DxWnd`**
 
 This option loads the [DxWnd](https://sourceforge.net/projects/dxwnd/) module which can intercepts system calls to make win32 games running in a window, to support a better compatibility, to enhance video modes, to stretch timing and emulate CD disk data and audio tracks. It is typically useful to run old windows games.  Note: it only works with the specific version of DxWnd that is included in the DxWrapper release.  This can be set to '0' for off or '1' for on.
@@ -103,6 +101,14 @@ This option loads the [DxWnd](https://sourceforge.net/projects/dxwnd/) module wh
 **`EnableDdrawWrapper`**
 
 This option enables the built-in ddraw wrapper which has some built-in fixes for specific ddraw bugs.  It also allows the options in the [ddraw](#ddraw) section to be available for use.  Either `EnableDdrawWrapper` or `Dd7to9` must be enabled before the options in the [ddraw](#ddraw) section are available for use.  This can be set to '0' for off or '1' for on.
+
+**`EnableDinput8Wrapper`**
+
+This enables DirectInput8 wrapper.  It also allows the options in the [dinput8](#dinput8) section.  This can be set to '0' for off or '1' for on.
+
+**`EnableDsoundWrapper`**
+
+This enables a wrapper that has same options to tweak some function calls of games using Microsoft DirectSound (part of DirectX).  It also allows the options in the [dsound](#dsound) section to be available for use and can "work around" some driver and application limitations and bugs.  It can also enhance the sound quality in many ways, for example by enabling 3D sound with games that disables this functionality by default.  This can be set to '0' for off or '1' for on.
 
 **`HandleExceptions`**
 
@@ -167,6 +173,10 @@ This function will skip the drawing of frames if to try and make games run smoot
 
 By default Dd7to9 will only emulate surfaces that are not supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
+**`DdrawReadFromGDI`**
+
+This option will cause dxwrapper to read from GDI before each Blt(), Lock() or GetDC() call.  In most cases `DdrawWriteToGDI` will need to be used with this option.  This is a hack specifically for certain windowed games that use a mixture of GDI and DirectDraw on the same screen, such as Deadlock 2.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
 **`DdrawWriteToGDI`**
 
 This option will Blt directly from the DirectX surface to GDI rather than using the normal Present() function.  This is a hack specifically for certain windowed games that use a mixture of GDI and DirectDraw on the same screen, such as Police SWAT 2 and Creatures 2.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
@@ -209,6 +219,10 @@ This will preserve the game's aspect ratio when using resolution scaling.  For i
 
 ## d3d9
 
+**`AnisotropicFiltering`**
+
+This will force the built-in Direct3D9 Anisotropic Filtering to be enabled.  Currently it does not modify the actual texture filtering so it will have little effect on the actual game visuals.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
 **`AntiAliasing`**
 
 This will force the built-in Direct3D9 AntiAliasing to be enabled.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
@@ -223,7 +237,11 @@ This will force v-sync to be enabled.  This requires either the game to use Dire
 
 This will force the game into windowed.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
-Note: this option does not work on all games, specificaly some games made using DirectDraw have issues with this mode.
+Note: this option does not work on all games, specifically some games made using DirectDraw have issues with this mode.
+
+**`ForceVsyncMode`**
+
+This will force the v-sync mode to be enabled or disabled based on the `EnableVSync` option.  If `EnableVSync` is enabled then it will force v-sync one mode.  If `EnableVSync` is disaled it will force v-sync off.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`FullscreenWindowMode`**
 
@@ -247,9 +265,15 @@ This is intended to be use alongside the `FullScreen` setting.  It will allow Dx
 
 This is intended to be use alongside the `FullScreen` setting.  In most cases DxWrapper will set the window to full screen immediately after detecting a window that needs to be set to full screen.  However in some cases the application has not yet finished setting the window.  In this case you can have DxWrapper wait until it detects that the window has finished before setting the window to `FullScreen`.  This can be set to '0' for off or '1' for on.
 
-## DSoundCtrl
+## dinput8
 
-Al of the settings in this section are taken from [DirectSound Control](https://www.bockholdt.com/dsc/).  I am no longer using the code from DirectSound Control, as I have completely re-written all the code, however, I kept the options the same.
+**`FilterNonActiveInput`**
+
+This attempts to prevent the game from recieving input when the game window is not in focus.  This requires either the game to use DirectInput8 or for the `Dinputto8` option to be enabled.  This can be set to '0' for off or '1' for on.
+
+## dsound
+
+Most of the settings in this section are taken from [DirectSound Control](https://www.bockholdt.com/dsc/).  I am no longer using the code from DirectSound Control, as I have completely re-written all the code, however, I kept the options the same.
 
 **`Num2DBuffers`**
 
@@ -263,9 +287,9 @@ Maximum number of hardware mixed 3d buffers.  MUST be lower or equal than the ha
 
 Enables/Disables WHQL certification report
 
-**`ForceVoiceManagement`**
+**`ForceExclusiveMode`**
 
-Enables/Disables forcing of voice management. This can't be used together with `ForceSoftwareMixing` and `ForceHardwareMixing`. This is the first option you should change to 1 if you have problems with a game. This options enables the DirectX build-in voice managements and overrides the developers placement of the sound buffers. This options will enable 3D positional audio for many games that have this feature disabled for whatever reason. You should always set `ForceNonStaticBuffers` to 1.
+Enables/Disables forcing of exclusive cooperation level.
 
 **`ForceSoftwareMixing`**
 
@@ -275,21 +299,17 @@ Enables/Disables forcing creation of software mixed buffers
 
 Enables/Disables forcing creation of hardware mixed buffers (caution!!). Set this to 1 if you have problems with games like DEUS EX: Invisible War! Before you set this to 1 try to enable `ForceVoiceManagement` to see if this works. Enabling `ForceVoiceManagement` is much safer than this option.
 
+**`ForceHQ3DSoftMixing`**
+
+Enables/Disables forcing of usage of the high quality HRTF algorithm (software mixing only). Set this to `1` to get better 3D sound quality for applications that uses software mixing.
+
 **`ForceNonStaticBuffers`**
 
 Enables/Disables forcing of using non-static buffers. Static buffers are obsolete with PCI-cards. This should always be enabled when `ForceVoiceManagement` is set to `1`.
 
-**`PreventSpeakerSetup`**
+**`ForceVoiceManagement`**
 
-Enables/Disables prevention changing the speaker setup configuration. Set this to 1 if you have problems with games like MAFIA etc.
-
-**`ForceExclusiveMode`**
-
-Enables/Disables forcing of exclusive cooperation level.
-
-**`ForceHQ3DSoftMixing`**
-
-Enables/Disables forcing of usage of the high quality HRTF algorithm (software mixing only). Set this to `1` to get better 3D sound quality for applications that uses software mixing.
+Enables/Disables forcing of voice management. This can't be used together with `ForceSoftwareMixing` and `ForceHardwareMixing`. This is the first option you should change to 1 if you have problems with a game. This options enables the DirectX build-in voice managements and overrides the developers placement of the sound buffers. This options will enable 3D positional audio for many games that have this feature disabled for whatever reason. You should always set `ForceNonStaticBuffers` to 1.
 
 **`ForcePrimaryBufferFormat`**
 
@@ -307,29 +327,9 @@ Number of samples per second. 44100 is default, some sound cards are capable of 
 
 Number of channels. `2` (=Stereo) is default.
 
-**`ForceSpeakerConfig`**
+**`AudioClipDetection`**
 
-Enables/Disables forcing of a report to the app of a certain speaker configuration. Some applications needs certain speaker configurations to enable 3D sound (e.g. Doom 3).
-
-**`SpeakerConfig`**
-
-Speaker configuration that will be returned with IDirectSound::GetSpeakerConfig() function when `ForceSpeakerConfig` is set to `1`.
-
-The following values are defined:
-
-| Device | Value |
-| ------------- | ------------- |
-| Headphone | 1 |
-| Mono | 2 |
-| Quad | 3 |
-| Stereo | 4 |
-| Surround | 5 |
-| 5.1 | 6 |
-| 7.1 | 7 |
-
-**`EnableStoppedDriverWorkaround`**
-
-Enables/Disables the workaround for the stopping sound problem with Doom3 and e.g. Creative Audigy soundcard. If you play Doom3 and the sound stops after a while, set this value to 1 to work around the problem.
+Detects when the audio is stopped prematurely and fades out to avoid pops in the sound.  This can be set to '0' for off or '1' for on.
 
 # Sample
 
@@ -357,9 +357,10 @@ D3d8to9                    = 0
 DDrawCompat                = 1
 Dinputto8                  = 0
 DisableGameUX              = 0
-DSoundCtrl                 = 0
 DxWnd                      = 0
 EnableDdrawWrapper         = 0
+EnableDinput8Wrapper       = 0
+EnableDsoundWrapper        = 0
 HandleExceptions           = 0
 SingleProcAffinity         = 0
 
@@ -377,17 +378,25 @@ DdrawOverrideBitMode       = 0
 
 [Dd7to9]
 AutoFrameSkip              = 0
+DdrawEmulateSurface        = 0
+DdrawReadFromGDI           = 0
+DdrawWriteToGDI            = 0
 DdrawLimitDisplayModeCount = 0
-DdrawMaintainAspectRatio   = 0
 DdrawUseNativeResolution   = 0
+DdrawClippedWidth          = 0
+DdrawClippedHeight         = 0
 DdrawOverrideWidth         = 0
 DdrawOverrideHeight        = 0
 DdrawOverrideRefreshRate   = 0
+DdrawIntegerScalingClamp   = 0
+DdrawMaintainAspectRatio   = 0
 
 [d3d9]
+AnisotropicFiltering       = 0
 AntiAliasing               = 0
 EnableVSync                = 0
 EnableWindowMode           = 0
+ForceVsyncMode             = 0
 FullscreenWindowMode       = 0
 WindowModeBorder           = 0
 
@@ -396,14 +405,16 @@ FullScreen                 = 1
 ForceWindowResize          = 0
 WaitForWindowChanges       = 0
 
-[DSoundCtrl]
+[dinput8]
+FilterNonActiveInput       = 0
+
+[dsound]
 Num2DBuffers               = 0
 Num3DBuffers               = 0
 ForceCertification         = 0
 ForceExclusiveMode         = 0
 ForceSoftwareMixing        = 0
 ForceHardwareMixing        = 0
-PreventSpeakerSetup        = 0
 ForceHQ3DSoftMixing        = 0
 ForceNonStaticBuffers      = 0
 ForceVoiceManagement       = 0
@@ -411,6 +422,5 @@ ForcePrimaryBufferFormat   = 0
 PrimaryBufferBits          = 16
 PrimaryBufferSamples       = 44100
 PrimaryBufferChannels      = 2
-ForceSpeakerConfig         = 0
-SpeakerConfig              = 6
+AudioClipDetection         = 0
 ```
