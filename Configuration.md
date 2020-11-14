@@ -32,6 +32,8 @@ Note: this option only works if you either rename DxWrapper to match the name of
 
 This tells DxWrapper which dll it is wrapping.  By default DxWrapper will detect the name of the wrapper and use the mode associated with the name.  So, if you are wrapping d3d8.dll then it will automatically choose the `d3d8` wrapper mode.  However, in some circumstances games will rename the dll file.  For example, if you are playing the [GOG](https://www.gog.com/) version of American Conquest, then it has a dll named `mdraw.dll` that is just ddraw.dll renamed.  In this case you would rename DxWrapper to `mdraw.dll` and you would need to set the `WrapperMode` to `ddraw` to tell DxWrapper that this is a ddraw dll.
 
+Supported wrapper modes are: `bcrypt`, `cryptsp`, `d2d1`, `d3d8`, `d3d9`, `d3d10`, `d3d11`, `d3d12`, `dciman32`, `ddraw`, `dinput`, `dinput8`, `dplayx`, `dsound`, `dwmapi`, `msacm32`, `msvfw32`, `version`, `wininet`, `winmm`, `wsock32`, `winmmbase`.
+
 **`LoadCustomDllPath`**
 
 This will load additional dlls into the program.  This is useful if there are specific dlls that need to be loaded, for example the program keeps loading a system dll and you want the program to load a custom dll.  This technique comes in handy in a few games like Warhammer 40,000 Chaos Gate and Star Wars Battlefront.  To use this you can specify just the dll name or the full path and name.
