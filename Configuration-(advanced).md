@@ -83,12 +83,6 @@ See the [Configuration](Configuration) page for details.
 
 See the [Configuration](Configuration) page for details.
 
-**`DdrawResolutionHack`**
-
-By default DirectDraw application that use the 3D functions are limited to 2k resolution.  `DdrawResolutionHack` eliminates that restriction, allowing these older games to use higher resolutions (4K or even 8k), if the game can support these resolutions.  Some games use hard coded resolutions and thus are unaffected by this option.
-
-By default this option does not exist in the ini configuration file and dxwrapper will automatically removes the DirectDraw resolution limiter.  You only need to add this option to the ini file if you want to prevent dxwrapper from removing this limitation.  This option requires `EnableDdrawWrapper` to be enabled and can be set to '0' for off or '1' for on.
-
 **`Dinputto8`**
 
 See the [Configuration](Configuration) page for details.
@@ -170,6 +164,12 @@ See the [Configuration](Configuration) page for details.
 **`DdrawOverrideBitMode`**
 
 See the [Configuration](Configuration) page for details.
+
+**`DdrawResolutionHack`**
+
+By default DirectDraw application that use the 3D functions are limited to 2k resolution.  `DdrawResolutionHack` eliminates that restriction, allowing these older games to use higher resolutions (4K or even 8k), if the game can support these resolutions.  Some games use hard coded resolutions and thus are unaffected by this option.
+
+By default this option does not exist in the ini configuration file and dxwrapper will automatically removes the DirectDraw resolution limiter.  You only need to add this option to the ini file if you want to prevent dxwrapper from removing this limitation.  This option requires `EnableDdrawWrapper` to be enabled and can be set to '0' for off or '1' for on.
 
 ## Dd7to9
 
