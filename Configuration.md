@@ -5,6 +5,7 @@ The default [`Settings.ini`](https://github.com/elishacloud/dxwrapper/blob/maste
 When DxWrapper loads it tries to read the ini file.  It looks for an ini file with the same name as the dll file.  For example if you are using the `winmm.dll` file then it will look for a file called `winmm.ini`.  Make sure to rename the ini file to match the dll name.
 
 Also see: [Configuration (stub)](Configuration-(stub))
+Also see: [Configuration (advanced)](Configuration-(advanced))
 
 **Table of Contents:**
 
