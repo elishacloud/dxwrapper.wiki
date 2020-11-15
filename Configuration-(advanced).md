@@ -85,8 +85,9 @@ See the [Configuration](Configuration) page for details.
 
 **`DdrawResolutionHack`**
 
-More data to come...
+By default DirectDraw application that use the 3D functions are limited to 2k resolution.  `DdrawResolutionHack` eliminates that restriction, allowing these older games to use higher resolutions (4K or even 8k), if the game can support these resolutions.  Some games use hard coded resolutions and thus are unaffected by this option.
 
+By default this option does not exist in the ini configuration file and dxwrapper will automatically removes the DirectDraw resolution limiter.  You only need to add this option to the ini file if you want to prevent dxwrapper from removing this limitation.  This option requires `EnableDdrawWrapper` to be enabled and can be set to '0' for off or '1' for on.
 
 **`Dinputto8`**
 
@@ -94,7 +95,9 @@ See the [Configuration](Configuration) page for details.
 
 **`DisableHighDPIScaling`**
 
-More data to come...
+High DPI scaling can cause Text Clipping, Blurring, Inconsistent font sizes or rendering full-screen DirectX applications partially off screen.  Drawing (or writing) to someplace that doesn't exist may also cause crashes.
+
+By default this option does not exist in the ini configuration file and dxwrapper will automatically disable high DPI scaling.  You only need to add this option to the ini file if you want to prevent dxwrapper from disabling high DPI.  This option can be set to `0` or `1`.
 
 **`DisableGameUX`**
 
@@ -118,7 +121,7 @@ See the [Configuration](Configuration) page for details.
 
 **`ForceTermination`**
 
-More data to come...
+This enables DxWrapper to try and detect when the application has hung and close the application automatically.  Some games like Might and Magic IX and Outpost 2 will hang on exit and requires this.  DxWrapper uses two different means to detect when then application has hung.  The first is detecting when the main windows has either closed or is very small.  The second is by monitoring the threads and detecting when the DxWrapper thread has closed.  This can be set to '0' for off or '1' for on.
 
 **`HandleExceptions`**
 
@@ -370,7 +373,7 @@ More data to come..
 
 **`StoppedDriverWorkaround`**
 
-More data to come..
+Enables/Disables the workaround for the stopping sound problem with Doom3 and e.g. Creative Audigy soundcard. If you play Doom3 and the sound stops after a while, set this value to 1 to work around the problem.
 
 ## AppCompatData
 
