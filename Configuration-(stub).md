@@ -1,4 +1,4 @@
-# Basic Configuration for the DxWrapper stub
+# Configuration for the stub of DxWrapper
 
 The stub file in dxwrapper is a small dll file that is used to load dxwrapper into a game.  The stub is not required as the `dxwrapper.dll` file can be renamed and loaded into the game directly by simply renaming it.  dxwrapper includes many different stub files (such as `ddraw.dll`, `d3d8.dll`, `d3d9.dll`, `dsound.dll`, `dinput.dll`, etc.), however, all of the files are identical other than their names.  So you can rename any of the files to any other supported name.
 
