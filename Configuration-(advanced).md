@@ -386,73 +386,82 @@ Enables/Disables the workaround for the stopping sound problem with Doom3 and e.
 
 **`LockEmulation`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`BltEmulation`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`ForceLockNoWindow`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`ForceBltNoWindow`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`LockColorkey`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`FullscreenWithDWM`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`DisableLockEmulation`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`EnableOverlays`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`DisableSurfaceLocks`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`RedirectPrimarySurfBlts`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`StripBorderStyle`**
 
-More data to come..
+This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
 **`DisableMaxWindowedMode`**
 
-More data to come..
+This disables Maximum Windowed Mode in DirctDraw, Direct3D8 and Direct3D9.  By default this option does not exist in the ini configuration file and dxwrapper will automatically fix the speaker config.  You only need to add this option to the ini file if you want to prevent dxwrapper from fixing the speaker config.  This option requires `EnableDsoundWrapper` to be enabled and can be set to '0' for off or '1' for on.
 
 ## WriteMemory
 
 **`VerificationAddress`**
 
-More data to come..
+This is the address that is used to check the `VerificationBytes`.
 
 **`VerificationBytes`**
 
-More data to come..
+Bytes that are validated before hot patching.  This is used to verify the game bytes before patching to ensure that the correct code is modified.  These bytes must match exactly before the hotpatch will be used.
 
 **`ResetMemoryAfter`**
 
-More data to come..
+The amount of time to wiat before restoring the memory back after the hot patch.  This is usefull if you want to set the hotpatch only for a limited amount of time.  `0` means don't restore the memory.
 
 **`AddressPointer`**
 
-More data to come..
+This is the address where the `BytesToWrite` will be written to.  This option requires `VerificationAddress` and `VerificationBytes` to be enabled.  You can include multiple `AddressPointer` lines if you want to update multiple memory addresses.
 
 **`BytesToWrite`**
 
-More data to come..
+The actual bytes to write to the game's memory for the hotpatch.  You can include multiple `AddressPointer` lines if you want to update multiple memory addresses.  You need to pair each `BytesToWrite` with each `AddressPointer`.
+
+For example:
+
+```ini
+AddressPointer             = 0x0051BCF1
+BytesToWrite               = 0x00
+AddressPointer             = 0x0051BDF6
+BytesToWrite               = 0x4A9080
+```
 
 # Sample
 
@@ -546,4 +555,13 @@ PrimaryBufferBits          = 16
 PrimaryBufferSamples       = 44100
 PrimaryBufferChannels      = 2
 AudioClipDetection         = 0
+
+[HotPatch]
+VerificationAddress        = 0x0041ACF0
+VerificationBytes          = 0x6A0168E803000068B4E74800
+ResetMemoryAfter           = 5000
+AddressPointer             = 0x0041ACF1
+BytesToWrite               = 0x00
+AddressPointer             = 0x0041ACF8
+BytesToWrite               = 0x40
 ```
