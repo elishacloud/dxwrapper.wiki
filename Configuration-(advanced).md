@@ -430,7 +430,7 @@ This enables a DirectDraw application compatibility option.  This option can be 
 
 **`DisableMaxWindowedMode`**
 
-This disables Maximum Windowed Mode in DirctDraw, Direct3D8 and Direct3D9.  By default this option does not exist in the ini configuration file and dxwrapper will automatically fix the speaker config.  You only need to add this option to the ini file if you want to prevent dxwrapper from fixing the speaker config.  This option requires `EnableDsoundWrapper` to be enabled and can be set to '0' for off or '1' for on.
+This disables Maximum Windowed Mode in DirctDraw, Direct3D8 and Direct3D9.  This option can be set to `0` or `1`.
 
 ## WriteMemory
 
