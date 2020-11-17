@@ -124,7 +124,9 @@ See the [Configuration](Configuration) page for details.
 
 **`ResetScreenRes`**
 
-More data to come...
+Sometimes, certain games will make changes to the screen settings, such as brightness or font smoothing, that will remain after the game exits.  This option will reset font smoothing, screen gamma (brightness) and resolution when the game exits.
+
+By default this option does not exist in the ini configuration file and dxwrapper will automatically reset the screen settings when the game exits.  You only need to add this option to the ini file if you want to prevent dxwrapper from resetting the screen settings.  This option can be set to `0` or `1`.
 
 **`SingleProcAffinity`**
 
@@ -238,7 +240,9 @@ See the [Configuration](Configuration) page for details.
 
 **`CacheClipPlane`**
 
-More data to come...
+This will cache the clip plane settings in DirectX9 and resets it before drawing a frame to fix a bug in the DirectX9 implementation in newer versions of Windows.
+
+By default this option does not exist in the ini configuration file and dxwrapper will automatically cache clip plane settings.  You only need to add this option to the ini file if you want to prevent dxwrapper from caching clip plane settings.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled. This option can be set to `0` or `1`.
 
 **`EnableVSync`**
 
@@ -272,7 +276,7 @@ See the [Configuration](Configuration) page for details.
 
 **`SendAltEnter`**
 
-More data to come...
+Will send Alt+Enter to the screen window when dxwrapper detects that the game window does not fill the screen.  This is useful for games that can enter fullscreen by pressing Alt+Enter.  This requires the `FullScreen` option to be enabled.  This option can be set to `0` or `1`.
 
 **`WaitForWindowChanges`**
 
@@ -280,23 +284,23 @@ See the [Configuration](Configuration) page for details.
 
 **`LoopSleepTime`**
 
-More data to come...
+The amount of time to sleep between each window handle check loop.  This requires the `FullScreen` option to be enabled.  This option defaults to `120`.
 
 **`WindowSleepTime`**
 
-More data to come...
+The amount of time to wait (sleep) for window handle and screen updates to finish.  This requires the `FullScreen` option to be enabled.  This option defaults to `500`.
 
 **`SetFullScreenLayer`**
 
-More data to come...
+The window layer to be selected for fullscreen.  This requires the `FullScreen` option to be enabled.  This option defaults to `0`.
 
 **`SetNamedLayer`**
 
-More data to come...
+List of named layers to select for fullscreen.  This is useful if you want dxwrapper to select a specific window to make fullscreen.  This requires the `FullScreen` option to be enabled.  For this option you specify the name of the layer.
 
 **`IgnoreWindowName`**
 
-More data to come...
+List of window classes to ignore for fullscreen.  This is useful if you want dxwrapper to ignore a specific window and not make it fullscreen.  This requires the `FullScreen` option to be enabled.  For this option you specify the name of the layer.
 
 ## dinput8
 
@@ -366,11 +370,13 @@ See the [Configuration](Configuration) page for details.
 
 **`AudioFadeOutDelayMS`**
 
-More data to come..
+The amount of time in milliseconds to wait after fading out an audio channel before stopping the playback. This requires both `AudioClipDetection` and `EnableDsoundWrapper` options to be enabled.  This option defaults to `20`.
 
 **`FixSpeakerConfigType`**
 
-More data to come..
+Modern versions of Windows use some speaker config modes that are not recognized by older games.  This option will convert these modes into the equivilant mode that older games understand.  For instance, it will convert `DSSPEAKER_7POINT1_SURROUND` to `DSSPEAKER_7POINT1` and `DSSPEAKER_5POINT1_SURROUND` to `DSSPEAKER_5POINT1`.
+
+By default this option does not exist in the ini configuration file and dxwrapper will automatically fix the speaker config.  You only need to add this option to the ini file if you want to prevent dxwrapper from fixing the speaker config.  This option requires `EnableDsoundWrapper` to be enabled and can be set to '0' for off or '1' for on.
 
 **`StoppedDriverWorkaround`**
 
