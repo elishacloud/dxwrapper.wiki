@@ -33,7 +33,9 @@ If you run into issues try the following things:
   * running the game with administrator rights.  Some older games require admin rights to function properly.
   * making sure you are using the software rendering and **not** 3D rendering, if the game supports it.  Currently this only works with the 2D APIs.  Some games only support 3D rendering and won't work with this feature.
 
-## Supported Games
+_Note: To view the status of the **DirectDraw to Direct3D9 Conversion** check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
+
+## Supported 2D Games
 
 Game | Notes | -Support-
 -- | -- | --
@@ -102,7 +104,7 @@ Konung 2 | Requires `FullscreenWindowMode` for movies | ![#22863a](https://via.p
 Lionheart: Legacy of the Crusader | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Majesty Gold HD | Requires windowed mode to be disabled in the MajXPrefs under `%userprofile%\Documents\My Games\MajestyHD\` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Metal Gear Solid | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Monster Truck Madness 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Monster Truck Madness 2 | Requires software rendering | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Moto Racer | Requires "DirectX 3D" option disabled and `EnableVSync` enabled to slow down menu animation | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Moto Racer 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Nethergate Resurrection | Part of the background is cut off on some of the menus when starting a new game | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
@@ -162,4 +164,89 @@ Worms 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Worms Armageddon | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Zeus and Poseidon | Requires `UseNativeResolution` | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
-_Note: To view the status of the **DirectDraw to Direct3D9 Conversion** check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
+## Supported 3D Games
+
+Game | Notes | -Support-
+-- | -- | --
+Age of Wonders | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Age of Wonders 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Arx Fatalis | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Avernum: Escape From The Pit | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Avernum 2: Crystal Souls | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+B-17 Flying Fortress: The Mighty 8th | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Battle Realms Complete | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Battle Isle: The Andosia War | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Blood 2: The Chosen | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Codemaster's Colin McRae Rally 1 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Codemaster's Colin McRae Rally 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Codename Outbreak | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Conquest: Frontier Wars | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Combat Mission: Beyond Overlord | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Croc 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Dark Reign 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Darkstone | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Descent 3 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Diablo 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Disciples 2: Gold Elves | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Divine Divinity | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Dungeon Keeper 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Earth 2150 Trilogy: Escape from the Blue Planet | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Empire Earth Gold | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Empire Earth: The Art of Conquest | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Enemy Engaged: Comanche vs Hokum | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Etherlords | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Etherlords II | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Europa 1400: Gold Edition | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Evolva | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Evil Islands | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+FA-18E Super Hornet | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Gorky 17 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Gothic | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Gothic 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Hitman: Codename 47 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Hogs of War | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+King's Quest 8 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Knight Rider | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Knight Rider 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Legacy of Kain: Soul Reaver | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+MechWarrior 4 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Might and Magic VIII: Day of the Destroyer | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Might and Magic IX | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Monster Truck Madness 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Moto Racer | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Moto Racer 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Myst III Exile | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Populous: The Beginning | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Raymond 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Redline | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Return to Krondor | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Revenant | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Sacred Gold | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Shogo | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Simon the Sorcerer 3D | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Silent Hunter II | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Speed Busters | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Star Trek Armada 1 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Star Trek Starfleet Academy | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Star Trek Starfleet Command | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Star Wars Rebellion | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Star Wars Rogue Squadron 3D | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Star Wars X-Wing Alliance | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+StarTopia | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+SWAT 3: Tactical Game of the Year Edition | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+The Longest Journey | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+The Nations Gold | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+The Settlers IV Gold | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+The Summoner | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Tom Clancy's Rainbow Six | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Tomb Raider 3 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Tomb Raider 4 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Tomb Raider 5 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Ultima IX Ascension | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Unreal Gold | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Unreal Tournament GOTY | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Vampire: The Masquerade | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+WarGames | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Wizardry 8 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Wizards and Warriors | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+X-COM Interceptor | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
