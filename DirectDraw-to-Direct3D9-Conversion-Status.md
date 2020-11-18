@@ -18,123 +18,123 @@ Note | --Status--
 
 Function | Notes | -Support-
 -- | -- | --
-Compact()  |  |
-CreateClipper()  |  |
-CreatePalette()  |  |
-CreateSurface()  |  |
-DuplicateSurface()  |  |
-EnumDisplayModes()  |  |
-EnumSurfaces()  |  |
-FlipToGDISurface()  |  |
-GetCaps()  |  |
-GetDisplayMode()  |  |
-GetFourCCCodes()  |  |
-GetGDISurface()  |  |
-GetMonitorFrequency()  |  |
-GetScanLine()  |  |
-GetVerticalBlankStatus()  |  |
-Initialize()  |  |
-RestoreDisplayMode()  |  |
-SetCooperativeLevel()  |  |
-SetDisplayMode()  |  |
-WaitForVerticalBlank()  |  |
-GetAvailableVidMem()  |  |
-GetSurfaceFromDC()  |  |
-RestoreAllSurfaces()  |  |
-TestCooperativeLevel()  |  |
-GetDeviceIdentifier()  |  |
-StartModeTest()  |  |
-EvaluateMode()  |  |
+Compact() | Not implemented in DirectDraw. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreateClipper() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreatePalette() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreateSurface() | Does not support CubeMaps, MipMaps, FourCCs, zBuffers, zPixels, StencelBuffers, YUV, DUDV, BumpDUDV, BumpLuminance, Luminance, Linear | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+DuplicateSurface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+EnumDisplayModes() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+EnumSurfaces() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+FlipToGDISurface() | Does not properly flip to GDI surface. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetCaps() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetDisplayMode() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetFourCCCodes() | Lists some hard coded FourCC types. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetGDISurface() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetMonitorFrequency() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetScanLine() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetVerticalBlankStatus() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+RestoreDisplayMode() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetCooperativeLevel() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetDisplayMode() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+WaitForVerticalBlank() | Loops until vertical blink. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetAvailableVidMem() | Only able to get video memory after `SetCooperativeLevel()` and `SetDisplayMode()` is called. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetSurfaceFromDC() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+RestoreAllSurfaces() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+TestCooperativeLevel() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetDeviceIdentifier() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+StartModeTest() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+EvaluateMode() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 
 
 ## IDirectDrawSurface
 
 Function | Notes | -Support-
 -- | -- | --
-AddAttachedSurface() |   |
-AddOverlayDirtyRect() |   |
-Blt() |   |
-BltBatch() |   |
-BltFast() |   |
-DeleteAttachedSurface() |   |
-EnumAttachedSurfaces() |   |
-EnumOverlayZOrders() |   |
-Flip() |   |
-GetAttachedSurface() |   |
-GetBltStatus() |   |
-GetCaps() |   |
-GetClipper() |   |
-GetColorKey() |   |
-GetDC() |   |
-GetFlipStatus() |   |
-GetOverlayPosition() |   |
-GetPalette() |   |
-GetPixelFormat() |   |
-GetSurfaceDesc() |   |
-Initialize() |   |
-IsLost() |   |
-Lock() |   |
-ReleaseDC() |   |
-Restore() |   |
-SetClipper() |   |
-SetColorKey() |   |
-SetOverlayPosition() |   |
-SetPalette() |   |
-Unlock() |   |
-UpdateOverlay() |   |
-UpdateOverlayDisplay() |   |
-UpdateOverlayZOrder() |   |
-GetDDInterface() |   |
-PageLock() |   |
-PageUnlock() |   |
-SetSurfaceDesc() |   |
-SetPrivateData() |   |
-GetPrivateData() |   |
-FreePrivateData() |   |
-GetUniquenessValue() |   |
-ChangeUniquenessValue() |   |
-SetPriority() |   |
-GetPriority() |   |
-SetLOD() |   |
-GetLOD() |   |
+AddAttachedSurface() | This function is emulated.  Only one backbuffer is supported when using Direct3D. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+AddOverlayDirtyRect() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Blt() | This function is emulated.  Does not support non-Windows raster operations, depth fill, zBuffer, 90 and 270 degree rotation operations, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+BltBatch() | This function is emulated. Does not support non-Windows raster operations, depth fill, zBuffer, 90 and 270 degree rotation operations, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+BltFast() | This function is emulated. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+DeleteAttachedSurface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+EnumAttachedSurfaces() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+EnumOverlayZOrders() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Flip() | This function is emulated.  Only one backbuffer is supported when using Direct3D. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetAttachedSurface() | This function is emulated.  Only one backbuffer is supported when using Direct3D. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetBltStatus() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetCaps() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetClipper() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetColorKey() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetDC() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetFlipStatus() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetOverlayPosition() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetPalette() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetPixelFormat() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetSurfaceDesc() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+IsLost() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Lock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+ReleaseDC() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Restore() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetClipper() | Clipper is being set, but does not do anything yet. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetColorKey() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetOverlayPosition() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+SetPalette() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Unlock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+UpdateOverlay() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+UpdateOverlayDisplay() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+UpdateOverlayZOrder() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetDDInterface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+PageLock() | Does nothing since `Blt()` is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+PageUnlock() | Does nothing since `Blt()` is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetSurfaceDesc() | Only supports `DDSD_LPSURFACE` flag. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetPrivateData() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetPrivateData() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+FreePrivateData() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetUniquenessValue() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+ChangeUniquenessValue() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetPriority() | Priority can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetPriority() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetLOD() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetLOD() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
 ## IDirectDrawClipper
 
 Function | Notes | -Support-
 -- | -- | --
-GetClipList() |   |
-GetHWnd() |   |
-Initialize() |   |
-IsClipListChanged() |   |
-SetClipList() |   |
-SetHWnd() |   |
+GetClipList() | |
+GetHWnd() | |
+Initialize() | |
+IsClipListChanged() | |
+SetClipList() | |
+SetHWnd() | |
 
 
 ## IDirectDrawPalette
 
 Function | Notes | -Support-
 -- | -- | --
-GetCaps() |   |
-GetEntries() |   |
-Initialize() |   |
-SetEntries() |   |
+GetCaps() | |
+GetEntries() | |
+Initialize() | |
+SetEntries() | |
 
 
 ## IDirectDrawColorControl
 
 Function | Notes | -Support-
 -- | -- | --
-GetColorControls() |   |
-SetColorControls() |   |
+GetColorControls() | |
+SetColorControls() | |
 
 
 ## IDirectDrawGammaControl
 
 Function | Notes | -Support-
 -- | -- | --
-GetGammaRamp() |   |
-SetGammaRamp() |   |
+GetGammaRamp() | |
+SetGammaRamp() | |
 
 
 # Direct3D Interfaces
@@ -143,169 +143,169 @@ SetGammaRamp() |   |
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() |   |
-EnumDevices() |   |
-CreateLight() |   |
-CreateMaterial() |   |
-CreateViewport() |   |
-FindDevice() |   |
-CreateDevice() |   |
-CreateVertexBuffer() |   |
-EnumZBufferFormats() |   |
-EvictManagedTextures() |   |
+Initialize() | |
+EnumDevices() | |
+CreateLight() | |
+CreateMaterial() | |
+CreateViewport() | |
+FindDevice() | |
+CreateDevice() | |
+CreateVertexBuffer() | |
+EnumZBufferFormats() | |
+EvictManagedTextures() | |
 
 
 ## IDirect3DDevice
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() |   |
-GetCaps() |   |
-SwapTextureHandles() |   |
-CreateExecuteBuffer() |   |
-GetStats() |   |
-Execute() |   |
-AddViewport() |   |
-DeleteViewport() |   |
-NextViewport() |   |
-Pick() |   |
-GetPickRecords() |   |
-EnumTextureFormats() |   |
-CreateMatrix() |   |
-SetMatrix() |   |
-GetMatrix() |   |
-DeleteMatrix() |   |
-BeginScene() |   |
-EndScene() |   |
-GetDirect3D() |   |
-SetCurrentViewport() |   |
-GetCurrentViewport() |   |
-SetRenderTarget() |   |
-GetRenderTarget() |   |
-Begin() |   |
-BeginIndexed() |   |
-Vertex() |   |
-Index() |   |
-End() |   |
-GetRenderState() |   |
-SetRenderState() |   |
-GetLightState() |   |
-SetLightState() |   |
-SetTransform() |   |
-GetTransform() |   |
-MultiplyTransform() |   |
-DrawPrimitive() |   |
-DrawIndexedPrimitive() |   |
-SetClipStatus() |   |
-GetClipStatus() |   |
-DrawPrimitiveStrided() |   |
-DrawIndexedPrimitiveStrided() |   |
-DrawPrimitiveVB() |   |
-DrawIndexedPrimitiveVB() |   |
-ComputeSphereVisibility() |   |
-GetTexture() |   |
-SetTexture() |   |
-GetTextureStageState() |   |
-SetTextureStageState() |   |
-ValidateDevice() |   |
-Clear() |   |
-SetViewport() |   |
-GetViewport() |   |
-SetMaterial() |   |
-GetMaterial() |   |
-SetLight() |   |
-GetLight() |   |
-BeginStateBlock() |   |
-EndStateBlock() |   |
-PreLoad() |   |
-ApplyStateBlock() |   |
-CaptureStateBlock() |   |
-DeleteStateBlock() |   |
-CreateStateBlock() |   |
-Load() |   |
-LightEnable() |   |
-GetLightEnable() |   |
-SetClipPlane() |   |
-GetClipPlane() |   |
-GetInfo() |   |
+Initialize() | |
+GetCaps() | |
+SwapTextureHandles() | |
+CreateExecuteBuffer() | |
+GetStats() | |
+Execute() | |
+AddViewport() | |
+DeleteViewport() | |
+NextViewport() | |
+Pick() | |
+GetPickRecords() | |
+EnumTextureFormats() | |
+CreateMatrix() | |
+SetMatrix() | |
+GetMatrix() | |
+DeleteMatrix() | |
+BeginScene() | |
+EndScene() | |
+GetDirect3D() | |
+SetCurrentViewport() | |
+GetCurrentViewport() | |
+SetRenderTarget() | |
+GetRenderTarget() | |
+Begin() | |
+BeginIndexed() | |
+Vertex() | |
+Index() | |
+End() | |
+GetRenderState() | |
+SetRenderState() | |
+GetLightState() | |
+SetLightState() | |
+SetTransform() | |
+GetTransform() | |
+MultiplyTransform() | |
+DrawPrimitive() | |
+DrawIndexedPrimitive() | |
+SetClipStatus() | |
+GetClipStatus() | |
+DrawPrimitiveStrided() | |
+DrawIndexedPrimitiveStrided() | |
+DrawPrimitiveVB() | |
+DrawIndexedPrimitiveVB() | |
+ComputeSphereVisibility() | |
+GetTexture() | |
+SetTexture() | |
+GetTextureStageState() | |
+SetTextureStageState() | |
+ValidateDevice() | |
+Clear() | |
+SetViewport() | |
+GetViewport() | |
+SetMaterial() | |
+GetMaterial() | |
+SetLight() | |
+GetLight() | |
+BeginStateBlock() | |
+EndStateBlock() | |
+PreLoad() | |
+ApplyStateBlock() | |
+CaptureStateBlock() | |
+DeleteStateBlock() | |
+CreateStateBlock() | |
+Load() | |
+LightEnable() | |
+GetLightEnable() | |
+SetClipPlane() | |
+GetClipPlane() | |
+GetInfo() | |
 
 
 ## IDirect3DViewport
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() |   |
-GetViewport() |   |
-SetViewport() |   |
-TransformVertices() |   |
-LightElements() |   |
-SetBackground() |   |
-GetBackground() |   |
-SetBackgroundDepth() |   |
-GetBackgroundDepth() |   |
-Clear() |   |
-AddLight() |   |
-DeleteLight() |   |
-NextLight() |   |
-GetViewport2() |   |
-SetViewport2() |   |
-SetBackgroundDepth2() |   |
-GetBackgroundDepth2() |   |
-Clear2() |   |
+Initialize() | |
+GetViewport() | |
+SetViewport() | |
+TransformVertices() | |
+LightElements() | |
+SetBackground() | |
+GetBackground() | |
+SetBackgroundDepth() | |
+GetBackgroundDepth() | |
+Clear() | |
+AddLight() | |
+DeleteLight() | |
+NextLight() | |
+GetViewport2() | |
+SetViewport2() | |
+SetBackgroundDepth2() | |
+GetBackgroundDepth2() | |
+Clear2() | |
 
 
 ## IDirect3DTexture
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() |   |
-GetHandle() |   |
-PaletteChanged() |   |
-Load() |   |
-Unload() |   |
+Initialize() | |
+GetHandle() | |
+PaletteChanged() | |
+Load() | |
+Unload() | |
 
 
 ## IDirect3DMaterial
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() |   |
-SetMaterial() |   |
-GetMaterial() |   |
-GetHandle() |   |
-Reserve() |   |
-Unreserve() |   |
+Initialize() | |
+SetMaterial() | |
+GetMaterial() | |
+GetHandle() | |
+Reserve() | |
+Unreserve() | |
 
 
 ## IDirect3DLight
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() |   |
-SetLight() |   |
-GetLight() |   |
+Initialize() | |
+SetLight() | |
+GetLight() | |
 
 
 ## IDirect3DExecuteBuffer
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() |   |
-Lock() |   |
-Unlock() |   |
-SetExecuteData() |   |
-GetExecuteData() |   |
-Validate() |   |
-Optimize() |   |
+Initialize() | |
+Lock() | |
+Unlock() | |
+SetExecuteData() | |
+GetExecuteData() | |
+Validate() | |
+Optimize() | |
 
 
 ## IDirect3DVertexBuffer
 
 Function | Notes | -Support-
 -- | -- | --
-Lock() |   |
-Unlock() |   |
-ProcessVertices() |   |
-GetVertexBufferDesc() |   |
-Optimize() |   |
-ProcessVerticesStrided() |   |
+Lock() | |
+Unlock() | |
+ProcessVertices() | |
+GetVertexBufferDesc() | |
+Optimize() | |
+ProcessVerticesStrided() | |
