@@ -33,6 +33,13 @@ If you run into issues try the following things:
   * running the game with administrator rights.  Some older games require admin rights to function properly.
   * making sure you are using the software rendering and **not** 3D rendering, if the game supports it.  Currently this only works with the 2D APIs.  Some games only support 3D rendering and won't work with this feature.
 
+## Table Key
+Note | --Status--
+-- | --
+| The game is fully functional. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+| The game is functional but has some issues. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+| The game is either not functional at all or unplayable. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+
 _Note: Below are the status of games and whether they work with the `Dd7to9` DirectDraw to Direct3D9 conversion feature._
 
 ## Supported 2D Games (DirectDraw)
@@ -108,7 +115,7 @@ Monster Truck Madness 2 | Requires software rendering | ![#f03c15](https://via.p
 Moto Racer | Requires "DirectX 3D" option disabled and `EnableVSync` enabled to slow down menu animation | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Moto Racer 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Nethergate Resurrection | Part of the background is cut off on some of the menus when starting a new game | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-NOX | Screen freezes after playing intro video, keeps calling GetFlipStatus and Flip | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+NOX | Screen freezes after playing intro video | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Outlaws + A Handful of Missions | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Pacific General | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Patrician 3 | Requires running in Windows 7 compatibility mode with admin rights and setting `DdrawLimitDisplayModeCount` to `145` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
