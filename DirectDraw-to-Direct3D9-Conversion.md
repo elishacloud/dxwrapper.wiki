@@ -32,7 +32,7 @@ If you run into issues try the following things:
 
 _Note: To view the status of the **DirectDraw to Direct3D9 Conversion** check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
 
-## Supported 2D Games
+## Supported 2D Games (DirectDraw)
 
 Game | Notes | -Support-
 -- | -- | --
@@ -161,7 +161,7 @@ Worms 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Worms Armageddon | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Zeus and Poseidon | Requires `UseNativeResolution` | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
-## Supported 3D Games
+## Supported 3D Games (Direct3D)
 
 Game | Notes | -Support-
 -- | -- | --
