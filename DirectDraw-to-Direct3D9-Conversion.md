@@ -3,9 +3,6 @@
 Over the past couple of years I have been working on creating a feature to be able to convert ddraw's DirectDraw/Direct3D to Direct3D 9 (d3d9).  The goal of this project is to fix compatibility issues with older games that use ddraw, as well allowing these games to use newer tools that require Direct3D 9 or higher.
 
 The feature is built in [dxwrapper](https://github.com/elishacloud/dxwrapper) and is called `Dd7to9`. So far most of the DirectDraw APIs have been implemented, while only a handfull of the Direct3D APIs have been implemented.
-
-_Note: To view the status of the **DirectDraw to Direct3D9 Conversion** check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
-
 ## Installation
 
 To use this feature you can do the following:
@@ -250,3 +247,5 @@ WarGames | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Non
 Wizardry 8 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Wizards and Warriors | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 X-COM Interceptor | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+
+_Note: To view the status of the **DirectDraw to Direct3D9 Conversion** check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
