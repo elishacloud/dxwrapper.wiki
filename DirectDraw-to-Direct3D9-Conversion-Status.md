@@ -20,7 +20,7 @@ Function | Notes | -Support-
 -- | -- | --
 Compact() | Not implemented in DirectDraw. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 CreateClipper() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-CreatePalette() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreatePalette() | Does not support `DDPCAPS_PRIMARYSURFACELEFT` flag. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 CreateSurface() | Does not support CubeMaps, MipMaps, FourCCs, zBuffers, zPixels, StencelBuffers, YUV, DUDV, BumpDUDV, BumpLuminance, Luminance, Linear | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 DuplicateSurface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 EnumDisplayModes() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -103,38 +103,38 @@ GetLOD() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Ful
 
 Function | Notes | -Support-
 -- | -- | --
-GetClipList() | |
-GetHWnd() | |
-Initialize() | |
-IsClipListChanged() | |
-SetClipList() | |
-SetHWnd() | |
+GetClipList() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetHWnd() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+IsClipListChanged() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetClipList() | ClipList can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetHWnd() | HWnd can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
 
 ## IDirectDrawPalette
 
 Function | Notes | -Support-
 -- | -- | --
-GetCaps() | |
-GetEntries() | |
-Initialize() | |
-SetEntries() | |
+GetCaps() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetEntries() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetEntries() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
 ## IDirectDrawColorControl
 
 Function | Notes | -Support-
 -- | -- | --
-GetColorControls() | |
-SetColorControls() | |
+GetColorControls() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetColorControls() | Color can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
 
 ## IDirectDrawGammaControl
 
 Function | Notes | -Support-
 -- | -- | --
-GetGammaRamp() | |
-SetGammaRamp() | |
+GetGammaRamp() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetGammaRamp() | Gamma can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
 
 # Direct3D Interfaces
