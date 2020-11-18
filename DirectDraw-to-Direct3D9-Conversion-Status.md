@@ -18,7 +18,7 @@ Function | Notes | -Support-
 -- | -- | --
 Compact() | Not implemented in DirectDraw. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 CreateClipper() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-CreatePalette() | Does not support `DDPCAPS_PRIMARYSURFACELEFT` flag. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+CreatePalette() | Using Direct3D9 pixel shader for handling the palette colors.  Does not support `DDPCAPS_PRIMARYSURFACELEFT` flag. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 CreateSurface() | Does not support CubeMaps, MipMaps, FourCCs, zBuffers, zPixels, StencelBuffers, YUV, DUDV, BumpDUDV, BumpLuminance, Luminance, Linear | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 DuplicateSurface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 EnumDisplayModes() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -86,14 +86,14 @@ GetDDInterface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?tex
 PageLock() | Does nothing since `Blt()` is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 PageUnlock() | Does nothing since `Blt()` is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 SetSurfaceDesc() | Only supports `DDSD_LPSURFACE` flag. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-SetPrivateData() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetPrivateData() | Private Data may be deleted prematurely in some cases. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetPrivateData() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 FreePrivateData() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetUniquenessValue() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 ChangeUniquenessValue() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetPriority() | Priority can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetPriority() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-SetLOD() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetLOD() | LOD can be set, but MipMaps are not yet supported. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetLOD() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
