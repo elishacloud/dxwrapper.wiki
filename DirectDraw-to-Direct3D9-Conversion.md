@@ -30,7 +30,7 @@ If you run into issues try the following things:
   * running the game with administrator rights.  Some older games require admin rights to function properly.
   * making sure you are using the software rendering and **not** 3D rendering, if the game supports it.  Currently this only works with the 2D APIs.  Some games only support 3D rendering and won't work with this feature.
 
-_Note: To view the status of the **DirectDraw to Direct3D9 Conversion** check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
+_Note: Below are the status of games and whether they work with the `Dd7to9` DirectDraw to Direct3D9 conversion feature._
 
 ## Supported 2D Games (DirectDraw)
 
