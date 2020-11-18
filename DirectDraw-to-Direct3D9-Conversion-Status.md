@@ -2,8 +2,6 @@
 
 For this page I will be talking about the status of the work to convert DirectX 1-7 to DirectX 9.  This is a more technical discussion.  For game compatibility check out this page here: [Dd7to9 Compatibility](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion)
 
-_Note: this page is still in draft format..._
-
 ## Table Key
 Note | --Status--
 -- | --
