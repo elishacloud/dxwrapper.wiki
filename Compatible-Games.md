@@ -5,6 +5,8 @@ Note: even though this is project is targeted at getting games to work on Window
 
 A number of these games have been fixed in later updates of Windows 10 so [DxWrapper](https://github.com/elishacloud/dxwrapper/) may not be needed for all of these games.
 
+_Note: Also check the supported game list under [Dd7to9](DirectDraw-to-Direct3D9-Conversion)._
+
  - Alien Nations
  - Atlantis: The Lost Tales
  - Blitzkrieg
