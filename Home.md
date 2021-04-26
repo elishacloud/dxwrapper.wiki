@@ -5,6 +5,9 @@ This wiki discusses in more detail about DxWrapper.  DxWrapper is a dll file des
 ### Configuration
 To configure DxWrapper you just need to edit the ini file to enable the settings you want.  See the [Configuration](//github.com/elishacloud/dxwrapper/wiki/Configuration), [Configuration (stub)](//github.com/elishacloud/dxwrapper/wiki/Configuration-(stub)) and [Configuration (advanced)](//github.com/elishacloud/dxwrapper/wiki/Configuration-(advanced)) wikis for more details.
 
+### Logging
+The log file will be created in the same folder where the game executable is located.  It will be named 'dxwrapper' with the name of the game executable appended to it.  So if you are running the file `game.exe` then the log file will be called `dxwrapper-game.log`.
+
 ### Windows 10 Compatibility List for Games
 So far I have tested a few hundred games on Windows 10 with the tool.  Many of these games have some issues on Windows 10 or won't run at all.
 
