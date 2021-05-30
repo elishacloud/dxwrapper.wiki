@@ -108,6 +108,10 @@ This option loads the [DxWnd](https://sourceforge.net/projects/dxwnd/) module wh
 
 This option enables the built-in ddraw wrapper which has some built-in fixes for specific ddraw bugs.  It also allows the options in the [ddraw](#ddraw) section to be available for use.  Either `EnableDdrawWrapper` or `Dd7to9` must be enabled before the options in the [ddraw](#ddraw) section are available for use.  This can be set to '0' for off or '1' for on.
 
+**`EnableD3d9Wrapper`**
+
+This option enables the built-in Direct3D 9 wrapper which has some built-in fixes for specific Direct3D 9 bugs.  It also allows the options in the [d3d9](#d3d9) section to be available for use.  This can be set to '0' for off or '1' for on.
+
 **`EnableDinput8Wrapper`**
 
 This enables DirectInput8 wrapper.  It also allows the options in the [dinput8](#dinput8) section.  This can be set to '0' for off or '1' for on.
@@ -134,9 +138,9 @@ This enables version 2.0 of the [DDrawCompat](https://github.com/narzoul/DDrawCo
 
 This enables version 2.1 of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  Some games may work better with older versions of the library.  This can be set to `0` for off or `1` for on.
 
-**`DDrawCompatExperimental`**
+**`DDrawCompat31`**
 
-This enables the experimental of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  Note: this may not be the same version of the experimental library as seen in the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) GitHub page.  This can be set to `0` for off or `1` for on.
+This enables version 3.1 of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  This can be set to `0` for off or `1` for on.
 
 **`DDrawCompatDisableGDIHook`**
 
@@ -155,6 +159,10 @@ This converts all IDirectDraw functions to their equivalent IDirectDraw 7 functi
 **`ConvertToDirect3D7`**
 
 This converts all IDirect3D 1-6 functions to their equivalent IDirect3D 7 functions.  This requires the `EnableDdrawWrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawFixByteAlignment`**
+
+Fixes display issues in some ddraw games (like Tropico) that ignore the pitch sent by ddraw.  This requires either the `EnableDdrawWrapper` or `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawOverrideBitMode`**
 
@@ -178,6 +186,24 @@ This function will skip the drawing of frames if to try and make games run smoot
 **`DdrawEmulateSurface`**
 
 By default Dd7to9 will only emulate surfaces that are not supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawRemoveScanlines`**
+
+Removes the blank lines (scanlines) seen in some older games during the in game videos.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+Sample games that use scanlines:
+
+ * Command & Conquer Gold
+ * Command & Conquer Red Alert
+ * Deathtrap Dungeon
+ * Diablo Hellfire
+ * Diablo Spawn
+ * Pacific General
+ * Sanitarium
+ * Total Annihilation
+ * War Wind II
+ * WarGames
+ * Warlords 3
 
 **`DdrawReadFromGDI`**
 
@@ -231,27 +257,35 @@ This will force the built-in Direct3D9 Anisotropic Filtering to be enabled.  Cur
 
 **`AntiAliasing`**
 
-This will force the built-in Direct3D9 AntiAliasing to be enabled.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+This will force the built-in Direct3D9 AntiAliasing to be enabled.  This requires the `EnableD3d9Wrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 Note: this can cause unwanted artifacts or missing surfaces on some games that don't support AntiAliasing.
 
 **`EnableVSync`**
 
-This will force v-sync to be enabled.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+This will force v-sync to be enabled.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`EnableWindowMode`**
 
-This will force the game into windowed.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+This will force the game into windowed.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 Note: this option does not work on all games, specifically some games made using DirectDraw have issues with this mode.
 
+**`ForceMixedVertexProcessing`**
+
+This will force the game to use mixed mode vertex processing rather than software vertex processing to improve performance.  This requires the `EnableD3d9Wrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`ForceSystemMemVertexCache`**
+
+This will force vertex buffers to use system memory.  This requires the `EnableD3d9Wrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
+
 **`ForceVsyncMode`**
 
-This will force the v-sync mode to be enabled or disabled based on the `EnableVSync` option.  If `EnableVSync` is enabled then it will force v-sync one mode.  If `EnableVSync` is disaled it will force v-sync off.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+This will force the v-sync mode to be enabled or disabled based on the `EnableVSync` option.  If `EnableVSync` is enabled then it will force v-sync one mode.  If `EnableVSync` is disaled it will force v-sync off.  This requires the `EnableD3d9Wrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`FullscreenWindowMode`**
 
-This will force the game into fullscreen windowed mode.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+This will force the game into fullscreen windowed mode.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`WindowModeBorder`**
 
@@ -343,6 +377,9 @@ Below is a sample configuration for DxWrapper:
 
 ```ini
 ;; Config file for DirectX DLL Wrapper
+;;
+;; For details, see: https://github.com/elishacloud/dxwrapper/wiki/Configuration
+;;
 [General]
 RealDllPath                = AUTO
 WrapperMode                = AUTO
@@ -365,6 +402,7 @@ Dinputto8                  = 0
 DisableGameUX              = 0
 DxWnd                      = 0
 EnableDdrawWrapper         = 0
+EnableD3d9Wrapper          = 0
 EnableDinput8Wrapper       = 0
 EnableDsoundWrapper        = 0
 HandleExceptions           = 0
@@ -373,18 +411,20 @@ SingleProcAffinity         = 0
 [DDrawCompat]
 DDrawCompat20              = 0
 DDrawCompat21              = 0
-DDrawCompatExperimental    = 0
+DDrawCompat31              = 0
 DDrawCompatDisableGDIHook  = 0
 DDrawCompatNoProcAffinity  = 0
 
 [ddraw]
 ConvertToDirectDraw7       = 0
 ConvertToDirect3D7         = 0
+DdrawFixByteAlignment      = 0
 DdrawOverrideBitMode       = 0
 
 [Dd7to9]
 AutoFrameSkip              = 0
 DdrawEmulateSurface        = 0
+DdrawRemoveScanlines       = 0
 DdrawReadFromGDI           = 0
 DdrawWriteToGDI            = 0
 DdrawLimitDisplayModeCount = 0
@@ -402,6 +442,8 @@ AnisotropicFiltering       = 0
 AntiAliasing               = 0
 EnableVSync                = 0
 EnableWindowMode           = 0
+ForceMixedVertexProcessing = 0
+ForceSystemMemVertexCache  = 0
 ForceVsyncMode             = 0
 FullscreenWindowMode       = 0
 WindowModeBorder           = 0
