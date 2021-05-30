@@ -179,7 +179,7 @@ Warlords Battlecry 2 | Shadows on building and people are black squares | ![#ffc
 Warlords Battlecry 3 | Requires running as admin and running with Windows 98 compatibility mode, shadows on building and people are black squares, hangs on some newer versions of Windows 10 | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 William’s Pinball Classics | Crashes | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Wing Commander IV | Does not show video after starting the game, FlipToGDISurface Not Implemented | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-WinQuake | Requires fulscreen mode in game settings | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+WinQuake | Requires fullscreen mode in game settings | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Wizards and Warriors | Requires `FullscreenWindowMode` and may need `EnableVSync` to slow the game down a bit | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Worms 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Worms Armageddon | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
