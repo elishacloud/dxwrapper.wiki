@@ -120,10 +120,10 @@ Lionheart: Legacy of the Crusader | | ![#22863a](https://via.placeholder.com/15/
 Majesty Gold HD | Requires windowed mode to be disabled in the MajXPrefs under `%userprofile%\Documents\My Games\MajestyHD\` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Mega Man X4 | Requires `FullscreenWindowMode` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Metal Gear Solid | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Monster Truck Madness 2 | Requires software rendering | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Monster Truck Madness 2 | Requires software rendering, need to click through a black screen when starting a race | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 Moto Racer | Requires "DirectX 3D" option disabled and `EnableVSync` enabled to slow down menu animation | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Moto Racer 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Myst III: Exile | Requires playing in software mode | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Myst III: Exile | Requires playing in software mode, | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Nethergate Resurrection | Part of the background is cut off on some of the menus when starting a new game | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 NOX | Screen freezes after playing intro video | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Outlaws + A Handful of Missions | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
