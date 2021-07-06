@@ -265,6 +265,8 @@ Note: this can cause unwanted artifacts or missing surfaces on some games that d
 
 This will force v-sync to be enabled.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
+Note: v-sync can cause some games to run sluggishly or have a slow response time.  To resolve this try using `EnableWindowMode` or `FullscreenWindowMode` instead. Windowed mode and fullscreen windowed mode can also remove screen tearing.
+
 **`EnableWindowMode`**
 
 This will force the game into windowed.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
