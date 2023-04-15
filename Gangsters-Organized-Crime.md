@@ -6,7 +6,7 @@ _Playable on Windows 10_
 
 I am using the version of _Gangsters Organized Crime_ from [GOG](https://www.gog.com/game/gangsters_organized_crime).
 
-_Patch updated: October 1st, 2019_
+_Patch updated: April 14th, 2023_
 
 ### Problem
 
