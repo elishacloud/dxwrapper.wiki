@@ -6,7 +6,7 @@ _Supported on Windows 10_
 
 I am using the retail CD version of Star Trek Armada 1 (upgraded to version 1.3)
 
-_Patch updated: October 1st, 2019_
+_Patch updated: April 14th, 203_
 
 ### Problem
 
