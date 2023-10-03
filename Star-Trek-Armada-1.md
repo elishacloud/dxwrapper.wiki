@@ -2,11 +2,11 @@
 
 ### Status
 
-_Supported on Windows 10_
+_Supported on Windows 10/11_
 
 I am using the retail CD version of Star Trek Armada 1 (upgraded to version 1.3)
 
-_Patch updated: April 14th, 203_
+_Patch updated: October 3rd, 2023_
 
 ### Problem
 
@@ -14,7 +14,7 @@ The first problem I had with Star Trek Armada 1 was that it crashed when I tried
 
 ![Star Trek Armada 1 crash](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada%20Error.png)
 
-### Solution
+### Initial Solution
 
 I created a [DirectDraw wrapper](https://github.com/elishacloud/DirectX-Wrappers) that allows me to intercept DirectX7 APIs.  A while ago I was troubleshooting the issue I found a bug in Microsoft's implementation of ddraw.  Apparently it was introduced in Windows 8.0, and still exists in the latest version of Windows 10.
 
@@ -24,13 +24,17 @@ I put a fix for this in my code [see here](https://github.com/elishacloud/dxwrap
 
 However there were still some missing animations in the menu screen.  After running a few tests I found out that enabling `DDrawCompat` solved that problem.
 
-This fix allows Star Trek Armada 1 and 2 be fully functional on Windows 10.
+### Current Solution
+
+The current solution no longer requires DDrawCompat. Instead I am using [Dd7to9](https://github.com/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion), which is able to convert the DirectDraw/Direct3D APIs to Direct3D 9.
+
+This fix allows Star Trek Armada 1 and 2 be fully functional on Windows 10/11.
 
 ![Star Trek Armada 1 1920x1080](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada1920x1080.png)
 
 ### Installation
 
-In order to install the Windows 10 patch for Star Trek Armada 1 you can follow these steps:  
+In order to install the Windows 10/11 patch for Star Trek Armada 1 you can follow these steps:  
  1. Make sure you have installed _both_ Armada [patch 1.2](http://armadafiles.com/files/armada/official-releases/patches/star-trek-armada-12-patch/details) and Armada [patch 1.3](http://armadafiles.com/files/armada/mods/patches/star-trek-armada-patch-1-3-project/details).  Patch 1.2 needs to be installed first.
  2. Download the fix below.  
  3. Unzip the files to your Star Trek Armada 1 installation folder (where the `Armada.exe` file exists).  
@@ -42,7 +46,7 @@ If you run into issues check the compatibility settings.  I am running with the 
 
 ### Download
 
-Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada-fix.zip) for the patch to fix Star Trek Armada 1 on Windows 10.
+Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Star%20Trek%20Armada%201/Armada-fix.zip) for the patch to fix Star Trek Armada 1 on Windows 10/11.
 
 This download contains 3 files:
  - ddraw.dll
