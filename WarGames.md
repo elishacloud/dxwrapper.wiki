@@ -4,11 +4,11 @@
 
 ### Status
 
-_Supported on Windows 10_
+_Supported on Windows 10/11_
 
 I am using the retail CD version of WarGames.
 
-_Patch updated: October 1st, 2019_
+_Patch updated: October 3rd, 2023_
 
 ![Playing WarGames](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames-playing.png)
 
@@ -32,13 +32,13 @@ However I still had one issue.  WarGames required the CD in order to run.  Many 
 
 After some quick debugging I found out that if you force a jump (JMP vs. JNZ) at address 0052F74C and you overwrite the jump at address 0052FA35 with NOPs then you can bypass the CD verification check.
 
-Once I was able to bypass the CD check I ran the game and all of the movies disappeared.  So I copied the 'briefres', 'data' and 'video' folders from the CD to the WarGames game folder.  After that the game ran flawlessly on Windows 10.
+Once I was able to bypass the CD check I ran the game and all of the movies disappeared.  So I copied the 'briefres', 'data' and 'video' folders from the CD to the WarGames game folder.  After that the game ran flawlessly on Windows 10/11.
 
 Note: please only use this no-CD patch if you own the WarGames game legally.  I am against piracy of any form!
 
 ### Installation
 
-In order to install the Windows 10 patch for WarGames you can follow these steps:  
+In order to install the Windows 10/11 patch for WarGames you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your WarGames installation folder (where the `wargames.exe` file exists).  
  3. Copy 'briefres', 'data' and 'video' folders from CD to WarGames game folder, overwrite the directories if they already exist.  
@@ -54,7 +54,7 @@ If you run into issues check the compatibility settings.  I am running with the 
 
 ### Download
 
-Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames-fix.zip) for the patch to fix WarGames on Windows 10.  This also includes a hot fix to remove the CD check (if you are running the retail CD version of WarGames).  
+Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames-fix.zip) for the patch to fix WarGames on Windows 10/11.  This also includes a hot fix to remove the CD check (if you are running the retail CD version of WarGames).  
 
 This download contains 3 files:  
  - ddraw.dll
