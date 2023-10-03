@@ -203,12 +203,13 @@ Game | Notes | -Support-
 -- | -- | --
 Age of Wonders | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Age of Wonders 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Arx Fatalis | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Avernum: Escape From The Pit | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Avernum 2: Crystal Souls | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-B-17 Flying Fortress: The Mighty 8th | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Arx Fatalis | Recommended to disable in-game Bump Mapping and Rendering Fix and enable `FullscreenWindowMode`, doesn't work on some Nvidia cards | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+Avernum: Escape From The Pit | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Avernum 2: Crystal Souls | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+B-17 Flying Fortress: The Mighty 8th | Screen turns black after moving the mouse | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 Battle Realms Complete | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Battle Isle: The Andosia War | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Black & White | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Blood 2: The Chosen | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Codemaster's Colin McRae Rally 1 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Codemaster's Colin McRae Rally 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
@@ -216,13 +217,13 @@ Codename Outbreak | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?te
 Conquest: Frontier Wars | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Combat Mission: Beyond Overlord | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Croc 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Dark Reign 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Dark Reign 2 | Mission videos are not seen, missing textures in the sky | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 Darkstone | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Descent 3 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Diablo 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Disciples 2: Gold Elves | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Disciples 2: Gold Elves | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Divine Divinity | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Dungeon Keeper 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Dungeon Keeper 2 | Incorrect resolution in game, menu layer doesn't match game layer | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 Earth 2150 Trilogy: Escape from the Blue Planet | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Empire Earth Gold | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Empire Earth: The Art of Conquest | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
@@ -252,7 +253,7 @@ Myst III Exile | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=
 Populous: The Beginning | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Raymond 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Redline | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Return to Krondor | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Return to Krondor | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Revenant | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Sacred Gold | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Shogo | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
@@ -275,13 +276,13 @@ Tom Clancy's Rainbow Six | | ![#f03c15](https://via.placeholder.com/15/f03c15/00
 Tomb Raider 3 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Tomb Raider 4 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Tomb Raider 5 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Ultima IX Ascension | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Unreal Gold | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Ultima IX Ascension | | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+Unreal Gold | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Unreal Tournament GOTY | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Vampire: The Masquerade | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Vampire: The Masquerade | | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 WarGames | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Wizardry 8 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Wizards and Warriors | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Wizards and Warriors | Recommended to setting `LimitPerFrameFPS` to 119.933 to slow the game down a bit | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 X-COM Interceptor | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 
 _Note: To view the status of the **DirectDraw to Direct3D9 Conversion** check out the [Status Page](/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion-Status)._
