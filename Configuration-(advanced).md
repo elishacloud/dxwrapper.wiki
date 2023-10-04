@@ -13,6 +13,7 @@ Also see: [Configuration (stub)](Configuration-(stub))
 * [General](#general)
 * [Plugins](#plugins)
 * [Compatibility](#compatibility)
+* [Hooking](#hooking)
 * [DDrawCompat](#ddrawcompat)
 * [ddraw](#ddraw)
 * [Dd7to9](#dd7to9)
@@ -106,6 +107,10 @@ See the [Configuration](Configuration) page for details.
 
 See the [Configuration](Configuration) page for details.
 
+**`EnableD3d9Wrapper`**
+
+See the [Configuration](Configuration) page for details.
+
 **`EnableDinput8Wrapper`**
 
 See the [Configuration](Configuration) page for details.
@@ -129,6 +134,32 @@ Sometimes, certain games will make changes to the screen settings, such as brigh
 **`SingleProcAffinity`**
 
 See the [Configuration](Configuration) page for details.
+
+## Hooking
+
+**`DdrawHookSystem32`**
+
+Hooks the System32 ddraw.dll rather than the local copy.  This can be set to '0' for off or '1' for on.
+
+**`D3d8HookSystem32`**
+
+Hooks the System32 d3d8.dll rather than the local copy.  This can be set to '0' for off or '1' for on.
+
+**`D3d9HookSystem32`**
+
+Hooks the System32 d3d9.dll rather than the local copy.  This can be set to '0' for off or '1' for on.
+
+**`DinputHookSystem32`**
+
+Hooks the System32 dinput.dll rather than the local copy.  This can be set to '0' for off or '1' for on.
+
+**`Dinput8HookSystem32`**
+
+Hooks the System32 dinput8.dll rather than the local copy.  This can be set to '0' for off or '1' for on.
+
+**`DsoundHookSystem32`**
+
+Hooks the System32 dsound.dll rather than the local copy.  This can be set to '0' for off or '1' for on.
 
 ## DDrawCompat
 
