@@ -202,11 +202,11 @@ See the [Configuration](Configuration) page for details.
 
 **`DdrawClippedWidth`**
 
-See the [Configuration](Configuration) page for details.
+This will clip the resolution of the game to match this width.  If the game's resolution is larger than the resolution set here then part of the game's screen will be cut off.  This requires `Dd7to9` and `DdrawClippedHeight` options to be enabled.  Set `DdrawClippedWidth` to the desired width for the game.
 
 **`DdrawClippedHeight`**
 
-See the [Configuration](Configuration) page for details.
+This will clip the resolution of the game to match this height.  If the game's resolution is larger than the resolution set here then part of the game's screen will be cut off.  This requires `Dd7to9` and `DdrawClippedWidth` options to be enabled.  Set `DdrawClippedHeight` to the desired height for the game.
 
 **`DdrawOverrideWidth`**
 
