@@ -78,7 +78,7 @@ If this option is enabled then DxWrapper will only load ASI files in the `script
 
 **`Dd7to9`**
 
-This option improves compatibility in games using DirectX 1-7 by [converting them into Direct3D 9](https://github.com/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion).  This is useful for games that use ddraw for their rendering engine.  It supports all 7 versions of ddraw 2D APIs, however most of the 3D APIs are not implemented yet.  This can be set to '0' for off or '1' for on.
+This option improves compatibility in games using DirectX 1-7 by [converting them into Direct3D 9](https://github.com/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion).  This is useful for games that use ddraw for their rendering engine.  It supports all 7 versions of ddraw 2D APIs and a number of the 3D APIs.  This can be set to '0' for off or '1' for on.
 
 Note: once `Dd7to9` is enabled for a ddraw game the settings for this game can be controlled via all three of the [ddraw](#ddraw), [Dd7to9](#dd7to9) and [d3d9](#d3d9) section options.  For example you can use the `FullscreenWindowMode` option on a ddraw game even though this option is a d3d9 option because the game has been converted to Direct3D9 (which is d3d9).
 
@@ -94,7 +94,7 @@ This enables the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.
 
 **`Dinputto8`**
 
-This option improves compatibility in games using DirectInput 1-7 (dinput.dll) by converting all API calls to their equivalent DirectInput 8 (dinput8.dll) ones. This allows older games to be able to use newer tools and wrappers written for DirectInput 8.  This can be set to '0' for off or '1' for on.
+This enables the Dinputto8[](https://github.com/elishacloud/dinputto8) library, which improves compatibility in games using DirectInput 1-7 (dinput.dll) by converting all API calls to their equivalent DirectInput 8 (dinput8.dll) ones. This allows older games to be able to use newer tools and wrappers written for DirectInput 8.  This can be set to '0' for off or '1' for on.
 
 **`DisableGameUX`**
 
@@ -160,10 +160,6 @@ This converts all IDirectDraw functions to their equivalent IDirectDraw 7 functi
 
 This converts all IDirect3D 1-6 functions to their equivalent IDirect3D 7 functions.  This requires the `EnableDdrawWrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
 
-**`DdrawFixByteAlignment`**
-
-Fixes display issues in some ddraw games (like Tropico) that ignore the pitch sent by ddraw.  This requires either the `EnableDdrawWrapper` or `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
-
 **`DdrawOverrideBitMode`**
 
 This overrides the default bit mode.  This requires either `Dd7to9` or `EnableDdrawWrapper` option to be enabled.
@@ -179,13 +175,17 @@ The following values are defined:
 
 ## Dd7to9
 
-**`AutoFrameSkip`**
+**`DdrawAutoFrameSkip`**
 
 This function will skip the drawing of frames if to try and make games run smoother when v-sync is enabled.  Sometimes v-sync will slow down the game because the game's primary surface is being updated more than once per frame.  This option will try and detect multiple updates with-in the same frame and only display the last one.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawEmulateSurface`**
 
 By default Dd7to9 will only emulate surfaces that are not supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawFixByteAlignment`**
+
+Fixes display issues in some ddraw games (like Tropico) that ignore the pitch sent by ddraw.  This requires either the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawRemoveScanlines`**
 
@@ -205,13 +205,30 @@ Sample games that use scanlines:
  * WarGames
  * Warlords 3
 
+**`DdrawRemoveInterlacing`**
+
+
+Attempts to removes interlacing in some older games during the in game videos.  This works by detecting single lines being drawn to the screen and drawing all of them before presenting to the screen.  Enabling this will cause one frame of delay to the game.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+Sample games that use interlacing:
+
+ * WarGames
+
 **`DdrawReadFromGDI`**
 
 This option will cause dxwrapper to read from GDI before each Blt(), Lock() or GetDC() call.  In most cases `DdrawWriteToGDI` will need to be used with this option.  This is a hack specifically for certain windowed games that use a mixture of GDI and DirectDraw on the same screen, such as Deadlock 2.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawWriteToGDI`**
 
-This option will Blt directly from the DirectX surface to GDI rather than using the normal Present() function.  This is a hack specifically for certain windowed games that use a mixture of GDI and DirectDraw on the same screen, such as Police SWAT 2 and Creatures 2.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+This option will Blt directly from the DirectX surface to GDI rather than using the normal Present() function.  This is a hack specifically for certain windowed games that use a mixture of GDI and DirectDraw on the same screen.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawCreateDeviceEarly`**
+
+In most cases dxwrapper will wait and only create the Direct3D9 device after the game calls `SetDisplayMode`.  However, this causes issues with some games, such as Commandos.  So enabling `DdrawCreateDeviceEarly` will cause dxwrapper to create Direct3D9 as soon as the game sends a valid window handle to the game by calling SetCooperativeLevel.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawDisableDirect3DCaps`**
+
+This option prevents the game from detecting the Direct3D functions in dxwrapper and can cause the game to fail over to software rendering.  This can be useful as some games, like Moto Racer 2, are not yet supported in 3D mode by dxwrapper.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawLimitDisplayModeCount`**
 
@@ -221,14 +238,6 @@ This will limit the number of display mode options returned to the game.  Some o
 
 This will stretch the game to fill the current resolution of the monitor.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
-**`DdrawClippedWidth`**
-
-This will clip the resolution of the game to match this width.  If the game's resolution is larger than the resolution set here then part of the game's screen will be cut off.  This requires `Dd7to9` and `DdrawClippedHeight` options to be enabled.  Set `DdrawClippedWidth` to the desired width for the game.
-
-**`DdrawClippedHeight`**
-
-This will clip the resolution of the game to match this height.  If the game's resolution is larger than the resolution set here then part of the game's screen will be cut off.  This requires `Dd7to9` and `DdrawClippedWidth` options to be enabled.  Set `DdrawClippedHeight` to the desired height for the game.
-
 **`DdrawOverrideWidth`**
 
 This will stretch the game to fill the resolution specified.  This requires `Dd7to9` and `DdrawOverrideHeight` options to be enabled.  Set `DdrawOverrideWidth` to the desired width for the game.
@@ -236,10 +245,6 @@ This will stretch the game to fill the resolution specified.  This requires `Dd7
 **`DdrawOverrideHeight`**
 
 This will stretch the game to fill the resolution specified.  This requires `Dd7to9` and `DdrawOverrideWidth` options to be enabled.  Set `DdrawOverrideHeight` to the desired height for the game.
-
-**`DdrawOverrideRefreshRate`**
-
-This will set the game refresh rate to the one specified.  This requires the `Dd7to9` option to be enabled.  Set `DdrawOverrideRefreshRate` to the desired refresh rate for the game.
 
 **`DdrawIntegerScalingClamp`**
 
@@ -267,11 +272,49 @@ This will force v-sync to be enabled.  This requires either the `EnableD3d9Wrapp
 
 Note: v-sync can cause some games to run sluggishly or have a slow response time.  To resolve this try using `EnableWindowMode` or `FullscreenWindowMode` instead. Windowed mode and fullscreen windowed mode can also remove screen tearing.
 
+**`ForceVsyncMode`**
+
+This will force whatever the `EnableVSync` setting is set to.  If `EnableVSync` is disabled and `ForceVsyncMode` is enabled then it will force v-sync to be disabled.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`OverrideRefreshRate`**
+
+This will set the game refresh rate to the one specified.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  Set `OverrideRefreshRate` to the desired refresh rate for the game.
+
+**`LimitPerFrameFPS`**
+
+This will measure the total time each frame takes and add a delay to the frame if it is too quick so that it attempts to achieve the specified frame rate.  If the frame takes to long than no delay is added.  This value can support decimal points, so, for example, if you want the frame rate to be 29.963 FPS then you can set this option to that value.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
 **`EnableWindowMode`**
 
 This will force the game into windowed.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 Note: this option does not work on all games, specifically some games made using DirectDraw have issues with this mode.
+
+**`WindowModeBorder`**
+
+This will enable the windows border when forcing windowed mode.  This requires the `EnableWindowMode` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`SetInitialWindowPosition`**
+
+This option enables the `InitialWindowPositionLeft` and `InitialWindowPositionTop` options.  When this is enabled dxwrapper will move the game window to the `InitialWindowPositionLeft` and `InitialWindowPositionTop` once at the start of the game.  If both `InitialWindowPositionLeft` and `InitialWindowPositionTop` are set to 0 then it will move the game to the upper right hand corner of the desktop.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`InitialWindowPositionLeft`**
+
+The initial left location on the screen where the game should start.  This requires the `SetInitialWindowPosition` option to be enabled.  This can be set to any valid screen location.
+
+**`InitialWindowPositionTop`**
+
+The initial top location on the screen where the game should start.  This requires the `SetInitialWindowPosition` option to be enabled.  This can be set to any valid screen location.
+
+**`FullscreenWindowMode`**
+
+This will force the game into fullscreen windowed mode.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`ForceExclusiveFullscreen`**
+
+This will force the game into exclusive fullscreen mode.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+Note: if the game is using a resolution that is not supported by your video card or your monitor then it may cause the game to crash or exit.
 
 **`ForceMixedVertexProcessing`**
 
@@ -281,17 +324,13 @@ This will force the game to use mixed mode vertex processing rather than softwar
 
 This will force vertex buffers to use system memory.  This requires the `EnableD3d9Wrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
 
-**`ForceVsyncMode`**
+**`ForceDirect3D9On12`**
 
-This will force the v-sync mode to be enabled or disabled based on the `EnableVSync` option.  If `EnableVSync` is enabled then it will force v-sync one mode.  If `EnableVSync` is disaled it will force v-sync off.  This requires the `EnableD3d9Wrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
+This will enable the [D3D9on12](https://devblogs.microsoft.com/directx/coming-to-directx-12-d3d9on12-and-d3d11on12-resource-interop-apis/) functionality of Windows 10/11.  It will cause Windows to up-convert the game from Direct3D9 to Direct3D12.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
-**`FullscreenWindowMode`**
+**`GraphicsHybridAdapter`**
 
-This will force the game into fullscreen windowed mode.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
-
-**`WindowModeBorder`**
-
-This will enable the windows border when forcing windowed mode.  This requires the `EnableWindowMode` option to be enabled.  This can be set to `0` for off or `1` for on.
+This option will attempt to the secondary GPU on a computer with hybrid graphics adapters (two or more GPUs).  This can be useful if you have a laptop with multiple video cards and you want the game to use a faster, or more powerful, video card.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or the graphics adapter ID (usually `1`) for on.
 
 ## FullScreen
 
@@ -311,7 +350,7 @@ This is intended to be use alongside the `FullScreen` setting.  In most cases Dx
 
 **`FilterNonActiveInput`**
 
-This attempts to prevent the game from recieving input when the game window is not in focus.  This requires either the game to use DirectInput8 or for the `Dinputto8` option to be enabled.  This can be set to '0' for off or '1' for on.
+This attempts to prevent the game from receiving input when the game window is not in focus.  This requires either the game to use DirectInput8 or for the `Dinputto8` option to be enabled.  This can be set to '0' for off or '1' for on.
 
 ## dsound
 
@@ -397,9 +436,9 @@ LoadPlugins                = 0
 LoadFromScriptsOnly        = 0
 
 [Compatibility]
-Dd7to9                     = 0
+Dd7to9                     = 1
 D3d8to9                    = 0
-DDrawCompat                = 1
+DDrawCompat                = 0
 Dinputto8                  = 0
 DisableGameUX              = 0
 DxWnd                      = 0
@@ -420,22 +459,22 @@ DDrawCompatNoProcAffinity  = 0
 [ddraw]
 ConvertToDirectDraw7       = 0
 ConvertToDirect3D7         = 0
-DdrawFixByteAlignment      = 0
 DdrawOverrideBitMode       = 0
 
 [Dd7to9]
-AutoFrameSkip              = 0
+DdrawAutoFrameSkip         = 0
 DdrawEmulateSurface        = 0
+DdrawFixByteAlignment      = 0
 DdrawRemoveScanlines       = 0
+DdrawRemoveInterlacing     = 0
 DdrawReadFromGDI           = 0
 DdrawWriteToGDI            = 0
+DdrawCreateDeviceEarly     = 0
+DdrawDisableDirect3DCaps   = 0
 DdrawLimitDisplayModeCount = 0
 DdrawUseNativeResolution   = 0
-DdrawClippedWidth          = 0
-DdrawClippedHeight         = 0
 DdrawOverrideWidth         = 0
 DdrawOverrideHeight        = 0
-DdrawOverrideRefreshRate   = 0
 DdrawIntegerScalingClamp   = 0
 DdrawMaintainAspectRatio   = 0
 
@@ -443,15 +482,23 @@ DdrawMaintainAspectRatio   = 0
 AnisotropicFiltering       = 0
 AntiAliasing               = 0
 EnableVSync                = 0
+ForceVsyncMode             = 0
+OverrideRefreshRate        = 0
+LimitPerFrameFPS           = 0
 EnableWindowMode           = 0
+WindowModeBorder           = 0
+SetInitialWindowPosition   = 0
+InitialWindowPositionLeft  = 0
+InitialWindowPositionTop   = 0
+FullscreenWindowMode       = 0
+ForceExclusiveFullscreen   = 0
 ForceMixedVertexProcessing = 0
 ForceSystemMemVertexCache  = 0
-ForceVsyncMode             = 0
-FullscreenWindowMode       = 0
-WindowModeBorder           = 0
+ForceDirect3D9On12         = 0
+GraphicsHybridAdapter      = 0
 
 [FullScreen]
-FullScreen                 = 1
+FullScreen                 = 0
 ForceWindowResize          = 0
 WaitForWindowChanges       = 0
 
