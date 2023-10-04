@@ -124,9 +124,7 @@ See the [Configuration](Configuration) page for details.
 
 **`ResetScreenRes`**
 
-Sometimes, certain games will make changes to the screen settings, such as brightness or font smoothing, that will remain after the game exits.  This option will reset font smoothing, screen gamma (brightness) and resolution when the game exits.
-
-By default this option does not exist in the ini configuration file and dxwrapper will automatically reset the screen settings when the game exits.  You only need to add this option to the ini file if you want to prevent dxwrapper from resetting the screen settings.  This option can be set to `0` or `1`.
+Sometimes, certain games will make changes to the screen settings, such as brightness or font smoothing, that will remain after the game exits.  This option will reset font smoothing, screen gamma (brightness) and resolution when the game exits.  This can be set to '0' for off or '1' for on.
 
 **`SingleProcAffinity`**
 
@@ -142,7 +140,7 @@ See the [Configuration](Configuration) page for details.
 
 See the [Configuration](Configuration) page for details.
 
-**`DDrawCompatExperimental`**
+**`DDrawCompat31`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -174,13 +172,29 @@ By default DirectDraw application that use the 3D functions are limited to 2k re
 
 By default this option does not exist in the ini configuration file and dxwrapper will automatically removes the DirectDraw resolution limiter.  You only need to add this option to the ini file if you want to prevent dxwrapper from removing this limitation.  This option requires `EnableDdrawWrapper` to be enabled and can be set to '0' for off or '1' for on.
 
+**`DirectShowEmulation`**
+
+This will hook DirectShow and attempts to disable DirectShow APIs to bypass DirectShow video.  This can be useful if you want to skip a DirectShow video that does not work.  This can be set to '0' for off or '1' for on.
+
 ## Dd7to9
 
-**`AutoFrameSkip`**
+**`DdrawAutoFrameSkip`**
 
 See the [Configuration](Configuration) page for details.
 
 **`DdrawEmulateSurface`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawFixByteAlignment`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawRemoveScanlines`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawRemoveInterlacing`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -189,6 +203,18 @@ See the [Configuration](Configuration) page for details.
 See the [Configuration](Configuration) page for details.
 
 **`DdrawWriteToGDI`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawEnableMouseHook`**
+
+This will hook the mouse cursor and attempts to keep the mouse cursor inside the game window.  This can be useful if you have multiple monitors and the game crashes if you move our mouse to the other screen accidentally.  This requires the `Dd7to9` option to be enabled.  This can be set to '0' for off or '1' for on.
+
+**`DdrawCreateDeviceEarly`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawDisableDirect3DCaps`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -216,9 +242,17 @@ See the [Configuration](Configuration) page for details.
 
 See the [Configuration](Configuration) page for details.
 
-**`DdrawOverrideRefreshRate`**
+**`DdrawOverridePrimaryWidth`**
 
-See the [Configuration](Configuration) page for details.
+This will override the primary surface width of the game.  This requires `Dd7to9` to be enabled.  Set `DdrawOverridePrimaryWidth` to the desired height for the game.
+
+**`DdrawOverridePrimaryHeight`**
+
+This will override the primary surface height of the game.  This requires `Dd7to9` to be enabled.  Set `DdrawOverridePrimaryHeight` to the desired height for the game.
+
+**`DdrawOverrideStencilFormat`**
+
+This will override the depth stencil format used to for Direct3D9 during the conversion.  This requires `Dd7to9` to be enabled.  Set `DdrawOverrideStencilFormat` to the number related to the desired format, for example, if you want this to be D3DFMT_D24S8 then you will set this value to 75.
 
 **`DdrawIntegerScalingClamp`**
 
@@ -248,11 +282,35 @@ By default this option does not exist in the ini configuration file and dxwrappe
 
 See the [Configuration](Configuration) page for details.
 
+**`ForceVsyncMode`**
+
+See the [Configuration](Configuration) page for details.
+
+**`OverrideRefreshRate`**
+
+See the [Configuration](Configuration) page for details.
+
+**`LimitPerFrameFPS`**
+
+See the [Configuration](Configuration) page for details.
+
 **`EnableWindowMode`**
 
 See the [Configuration](Configuration) page for details.
 
-**`ForceVsyncMode`**
+**`WindowModeBorder`**
+
+See the [Configuration](Configuration) page for details.
+
+**`SetInitialWindowPosition`**
+
+See the [Configuration](Configuration) page for details.
+
+**`InitialWindowPositionLeft`**
+
+See the [Configuration](Configuration) page for details.
+
+**`InitialWindowPositionTop`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -260,7 +318,23 @@ See the [Configuration](Configuration) page for details.
 
 See the [Configuration](Configuration) page for details.
 
-**`WindowModeBorder`**
+**`ForceExclusiveFullscreen`**
+
+See the [Configuration](Configuration) page for details.
+
+**`ForceMixedVertexProcessing`**
+
+See the [Configuration](Configuration) page for details.
+
+**`ForceSystemMemVertexCache`**
+
+See the [Configuration](Configuration) page for details.
+
+**`ForceDirect3D9On12`**
+
+See the [Configuration](Configuration) page for details.
+
+**`GraphicsHybridAdapter`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -309,8 +383,6 @@ List of window classes to ignore for fullscreen.  This is useful if you want dxw
 See the [Configuration](Configuration) page for details.
 
 ## dsound
-
-See the [Configuration](Configuration) page for details.
 
 **`Num2DBuffers`**
 
@@ -484,13 +556,14 @@ LoadPlugins                = 0
 LoadFromScriptsOnly        = 0
 
 [Compatibility]
-Dd7to9                     = 0
+Dd7to9                     = 1
 D3d8to9                    = 0
-DDrawCompat                = 1
+DDrawCompat                = 0
 Dinputto8                  = 0
 DisableGameUX              = 0
 DxWnd                      = 0
 EnableDdrawWrapper         = 0
+EnableD3d9Wrapper          = 0
 EnableDinput8Wrapper       = 0
 EnableDsoundWrapper        = 0
 HandleExceptions           = 0
@@ -499,7 +572,7 @@ SingleProcAffinity         = 0
 [DDrawCompat]
 DDrawCompat20              = 0
 DDrawCompat21              = 0
-DDrawCompatExperimental    = 0
+DDrawCompat31              = 0
 DDrawCompatDisableGDIHook  = 0
 DDrawCompatNoProcAffinity  = 0
 
@@ -509,17 +582,19 @@ ConvertToDirect3D7         = 0
 DdrawOverrideBitMode       = 0
 
 [Dd7to9]
-AutoFrameSkip              = 0
+DdrawAutoFrameSkip         = 0
 DdrawEmulateSurface        = 0
+DdrawFixByteAlignment      = 0
+DdrawRemoveScanlines       = 0
+DdrawRemoveInterlacing     = 0
 DdrawReadFromGDI           = 0
 DdrawWriteToGDI            = 0
+DdrawCreateDeviceEarly     = 0
+DdrawDisableDirect3DCaps   = 0
 DdrawLimitDisplayModeCount = 0
 DdrawUseNativeResolution   = 0
-DdrawClippedWidth          = 0
-DdrawClippedHeight         = 0
 DdrawOverrideWidth         = 0
 DdrawOverrideHeight        = 0
-DdrawOverrideRefreshRate   = 0
 DdrawIntegerScalingClamp   = 0
 DdrawMaintainAspectRatio   = 0
 
@@ -527,13 +602,23 @@ DdrawMaintainAspectRatio   = 0
 AnisotropicFiltering       = 0
 AntiAliasing               = 0
 EnableVSync                = 0
-EnableWindowMode           = 0
 ForceVsyncMode             = 0
-FullscreenWindowMode       = 0
+OverrideRefreshRate        = 0
+LimitPerFrameFPS           = 0
+EnableWindowMode           = 0
 WindowModeBorder           = 0
+SetInitialWindowPosition   = 0
+InitialWindowPositionLeft  = 0
+InitialWindowPositionTop   = 0
+FullscreenWindowMode       = 0
+ForceExclusiveFullscreen   = 0
+ForceMixedVertexProcessing = 0
+ForceSystemMemVertexCache  = 0
+ForceDirect3D9On12         = 0
+GraphicsHybridAdapter      = 0
 
 [FullScreen]
-FullScreen                 = 1
+FullScreen                 = 0
 ForceWindowResize          = 0
 WaitForWindowChanges       = 0
 
