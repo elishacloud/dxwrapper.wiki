@@ -49,16 +49,16 @@ EvaluateMode() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f0
 
 Function | Notes | -Support-
 -- | -- | --
-AddAttachedSurface() | This function is emulated.  Only one backbuffer is supported when using Direct3D. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+AddAttachedSurface() | This function is emulated.  Does not fully replicate DirectDraw. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 AddOverlayDirtyRect() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Blt() | This function is emulated.  Does not support non-Windows raster operations, depth fill, zBuffer, 90 and 270 degree rotation operations, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-BltBatch() | This function is emulated. Does not support non-Windows raster operations, depth fill, zBuffer, 90 and 270 degree rotation operations, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-BltFast() | This function is emulated. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Blt() | Does not support non-Windows raster operations, depth fill, zBuffer, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+BltBatch() | Does not support non-Windows raster operations, depth fill, zBuffer, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+BltFast() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 DeleteAttachedSurface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 EnumAttachedSurfaces() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 EnumOverlayZOrders() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Flip() | This function is emulated.  Only one backbuffer is supported when using Direct3D. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-GetAttachedSurface() | This function is emulated.  Only one backbuffer is supported when using Direct3D. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+Flip() | This function is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetAttachedSurface() | This function is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetBltStatus() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetCaps() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetClipper() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
