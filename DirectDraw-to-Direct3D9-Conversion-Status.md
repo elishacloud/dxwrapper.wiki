@@ -157,75 +157,75 @@ EvictManagedTextures() | Dos not fully evict all managed surfaces. | ![#ffcc01](
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() | |
-GetCaps() | |
-SwapTextureHandles() | |
-CreateExecuteBuffer() | |
-GetStats() | |
-Execute() | |
-AddViewport() | |
-DeleteViewport() | |
-NextViewport() | |
-Pick() | |
-GetPickRecords() | |
-EnumTextureFormats() | |
-CreateMatrix() | |
-SetMatrix() | |
-GetMatrix() | |
-DeleteMatrix() | |
-BeginScene() | |
-EndScene() | |
-GetDirect3D() | |
-SetCurrentViewport() | |
-GetCurrentViewport() | |
-SetRenderTarget() | |
-GetRenderTarget() | |
-Begin() | |
-BeginIndexed() | |
-Vertex() | |
-Index() | |
-End() | |
-GetRenderState() | |
-SetRenderState() | |
-GetLightState() | |
-SetLightState() | |
-SetTransform() | |
-GetTransform() | |
-MultiplyTransform() | |
-DrawPrimitive() | |
-DrawIndexedPrimitive() | |
-SetClipStatus() | |
-GetClipStatus() | |
-DrawPrimitiveStrided() | |
-DrawIndexedPrimitiveStrided() | |
-DrawPrimitiveVB() | |
-DrawIndexedPrimitiveVB() | |
-ComputeSphereVisibility() | |
-GetTexture() | |
-SetTexture() | |
-GetTextureStageState() | |
-SetTextureStageState() | |
-ValidateDevice() | |
-Clear() | |
-SetViewport() | |
-GetViewport() | |
-SetMaterial() | |
-GetMaterial() | |
-SetLight() | |
-GetLight() | |
-BeginStateBlock() | |
-EndStateBlock() | |
-PreLoad() | |
-ApplyStateBlock() | |
-CaptureStateBlock() | |
-DeleteStateBlock() | |
-CreateStateBlock() | |
-Load() | |
-LightEnable() | |
-GetLightEnable() | |
-SetClipPlane() | |
-GetClipPlane() | |
-GetInfo() | |
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetCaps() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SwapTextureHandles() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+CreateExecuteBuffer() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetStats() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Execute() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+AddViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+DeleteViewport() | Does not properly handle a case where the viewport is the current one. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+NextViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Pick() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetPickRecords() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+EnumTextureFormats() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreateMatrix() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+SetMatrix() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetMatrix() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+DeleteMatrix() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+BeginScene() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+EndScene() | Does not properly present the changes made directly to the render target or primary surface. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetDirect3D() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetCurrentViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetCurrentViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetRenderTarget() | Only works when setting the surface specified in CreateDevice() | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetRenderTarget() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Begin() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+BeginIndexed() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Vertex() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Index() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+End() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetRenderState() | Does not support D3DRENDERSTATE_COLORKEYENABLE, D3DRENDERSTATE_COLORKEYBLENDENABLE, D3DRENDERSTATE_LINEPATTERN, D3DRENDERSTATE_ZVISIBLE, D3DRENDERSTATE_STIPPLEDALPHA, D3DRENDERSTATE_EXTENTS | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetRenderState() | Does not support D3DRENDERSTATE_COLORKEYENABLE, D3DRENDERSTATE_COLORKEYBLENDENABLE, D3DRENDERSTATE_LINEPATTERN, D3DRENDERSTATE_ZVISIBLE, D3DRENDERSTATE_STIPPLEDALPHA, D3DRENDERSTATE_EXTENTS | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetLightState() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetLightState() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetTransform() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetTransform() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+MultiplyTransform() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+DrawPrimitive() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+DrawIndexedPrimitive() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetClipStatus() | Just stored the status, does nothing with it.  Does not support D3DCLIPSTATUS_EXTENTS2 or D3DCLIPSTATUS_EXTENTS3 | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetClipStatus() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+DrawPrimitiveStrided() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+DrawIndexedPrimitiveStrided() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+DrawPrimitiveVB() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+DrawIndexedPrimitiveVB() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+ComputeSphereVisibility() | Just returns all visible | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetTexture() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetTexture() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetTextureStageState() | Does not support D3DTSS_SRGBTEXTURE, D3DTSS_ELEMENTINDEX, D3DTSS_DMAPOFFSET | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetTextureStageState() | Does not support D3DTSS_SRGBTEXTURE, D3DTSS_ELEMENTINDEX, D3DTSS_DMAPOFFSET | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+ValidateDevice() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Clear() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetMaterial() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetMaterial() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetLight() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetLight() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+BeginStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+EndStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+PreLoad() | Just returns OK. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+ApplyStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+CaptureStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+DeleteStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+CreateStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Load() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+LightEnable() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetLightEnable() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetClipPlane() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetClipPlane() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetInfo() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
 ## IDirect3DViewport
