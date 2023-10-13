@@ -101,10 +101,10 @@ GetLOD() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Ful
 
 Function | Notes | -Support-
 -- | -- | --
-GetClipList() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetClipList() | Ignores the RECT sent in. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetHWnd() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-IsClipListChanged() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+IsClipListChanged() | Emulated and does not report the true state of the cliplist. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 SetClipList() | ClipList can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 SetHWnd() | HWnd can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
@@ -116,7 +116,7 @@ Function | Notes | -Support-
 GetCaps() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetEntries() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-SetEntries() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetEntries() | Does not support DDPCAPS_PRIMARYSURFACELEFT or DDPCAPS_ALPHA | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
 
 ## IDirectDrawColorControl
