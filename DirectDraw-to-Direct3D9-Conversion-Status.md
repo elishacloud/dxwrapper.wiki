@@ -141,16 +141,16 @@ SetGammaRamp() | Gamma can be set, but is not used. | ![#ffcc01](https://via.pla
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() | |
-EnumDevices() | |
-CreateLight() | |
-CreateMaterial() | |
-CreateViewport() | |
-FindDevice() | |
-CreateDevice() | |
-CreateVertexBuffer() | |
-EnumZBufferFormats() | |
-EvictManagedTextures() | |
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+EnumDevices() | Emulated and does not return correct flags in all cases. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+CreateLight() | |  ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreateMaterial() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreateViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+FindDevice() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreateDevice() | Does not properly handle the CLSID or the surface sent in to this function. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+CreateVertexBuffer() | Does not fully handle everything in the VertexBufferDesc that is sent in. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+EnumZBufferFormats() | Does not properly handle IID_IDirect3DRampDevice | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+EvictManagedTextures() | Dos not fully evict all managed surfaces. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
 
 ## IDirect3DDevice
