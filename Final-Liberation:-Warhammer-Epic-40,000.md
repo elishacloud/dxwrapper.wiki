@@ -2,11 +2,11 @@
 
 ### Status
 
-_Supported on Windows 10_
+_Supported on Windows 10/11_
 
 I am using the version of _Final Liberation: Warhammer Epic 40,000_ from [GOG](https://www.gog.com/game/final_liberation_warhammer_epic_40000).
 
-_Patch updated: October 1st, 2019_
+_Patch updated: October 13th, 2023_
 
 ### Problem
 
@@ -30,7 +30,7 @@ A third solution would be to make a custom patch for this game, to prevent it fr
 
 Finally I decided the best solution would be to create a feature to allow the surface memory to be reused.  How this would work is that when a surface was released I would keep the memory around and then the next surface that was similar would use the old surface memory.  Only once the DirectDraw device was released would all the surface memory be released.  Since the surface memory was being reused, it would not cause a memory leak.  This also would be a certain way to ensure that all the memory addresses would always be available to the game.
 
-Note: This fix will not only allow the game to run correctly on Windows 10, it also converts the game to use Direct3D9 for its rendering engine.
+Note: This fix will not only allow the game to run correctly on Windows 10/11, it also converts the game to use Direct3D9 for its rendering engine.
 
 ### Installation
 
@@ -45,7 +45,7 @@ If you run into issues check the compatibility settings.  I am running with all 
 
 ### Download
 
-Here is the [Download](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Final%20Liberation%20Warhammer%20Epic%2040%2C000/Epic40k-fix.zip) for the patch to fix _Final Liberation: Warhammer Epic 40,000_ on Windows 10.  
+Here is the [Download](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Final%20Liberation%20Warhammer%20Epic%2040%2C000/Epic40k-fix.zip) for the patch to fix _Final Liberation: Warhammer Epic 40,000_ on Windows 10/11.  
 
 This download contains 3 files:  
  - ddraw.dll
