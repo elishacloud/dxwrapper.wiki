@@ -232,78 +232,78 @@ GetInfo() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Fu
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() | |
-GetViewport() | |
-SetViewport() | |
-TransformVertices() | |
-LightElements() | |
-SetBackground() | |
-GetBackground() | |
-SetBackgroundDepth() | |
-GetBackgroundDepth() | |
-Clear() | |
-AddLight() | |
-DeleteLight() | |
-NextLight() | |
-GetViewport2() | |
-SetViewport2() | |
-SetBackgroundDepth2() | |
-GetBackgroundDepth2() | |
-Clear2() | |
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetViewport() | 'Scale homogeneous' Not Implemented | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+TransformVertices() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+LightElements() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+SetBackground() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetBackground() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+SetBackgroundDepth() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetBackgroundDepth() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Clear() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+AddLight() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+DeleteLight() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+NextLight() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetViewport2() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetViewport2() | 'clip volume' Not Implemented | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetBackgroundDepth2() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetBackgroundDepth2() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Clear2() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
 ## IDirect3DTexture
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() | |
-GetHandle() | |
-PaletteChanged() | |
-Load() | |
-Unload() | |
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetHandle() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+PaletteChanged() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Load() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Unload() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
 ## IDirect3DMaterial
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() | |
-SetMaterial() | |
-GetMaterial() | |
-GetHandle() | |
-Reserve() | |
-Unreserve() | |
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetMaterial() | D3DTEXTUREHANDLE and RampSize Not Implemented | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetMaterial() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetHandle() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Reserve() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Unreserve() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
 ## IDirect3DLight
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() | |
-SetLight() | |
-GetLight() | |
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetLight() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetLight() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
 ## IDirect3DExecuteBuffer
 
 Function | Notes | -Support-
 -- | -- | --
-Initialize() | |
-Lock() | |
-Unlock() | |
-SetExecuteData() | |
-GetExecuteData() | |
-Validate() | |
-Optimize() | |
+Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Lock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Unlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+SetExecuteData() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+GetExecuteData() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Validate() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Optimize() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 
 
 ## IDirect3DVertexBuffer
 
 Function | Notes | -Support-
 -- | -- | --
-Lock() | |
-Unlock() | |
-ProcessVertices() | |
-GetVertexBufferDesc() | |
-Optimize() | |
-ProcessVerticesStrided() | |
+Lock() | Does not support DDLOCK_WRITEONLY | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+Unlock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+ProcessVertices() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetVertexBufferDesc() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Optimize() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+ProcessVerticesStrided() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
