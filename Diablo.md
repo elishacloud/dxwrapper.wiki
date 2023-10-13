@@ -1,18 +1,21 @@
 ![Diablo](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Diablo.png)
 ### Status
-_Supported on Windows 10_
+_Supported on Windows 10/11_
 
 I am using the retail CD version of Diablo, with the latest update v1.09.
 
-_Patch updated: October 1st, 2019_
+_Patch updated: October 13th, 2023_
 
 ### Problem
 The first problem I had with Diablo was that the colors looked messed up on Windows 10.
 
 ![Diablo Color](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Diablo-Color.png)
 
-### Solution
+### Initial Solution
 There are other patches for Diablo like this one [here](http://khanduras.net/repo/diablopatchfinal-rar/).  However I found out that Diablo also worked fine with the DdrawCompat libraries.
+
+### Current Solution
+The current solution no longer requires DDrawCompat. Instead I am using [Dd7to9](https://github.com/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion), which is able to convert the DirectDraw APIs to Direct3D 9.
 
 ### No-CD Patch
 I still had one issue.  Diablo required the CD in order to run.  Many modern computers (like my laptop) no longer have a CD drive.  The game will work if you create an ISO and mount the ISO but that requires extra space (to store the ISO) and it is a hassle to ensure that the ISO is mounted (even though DxWrapper can do this for you).  So I opened the game in OllyDbg and IDA Pro to debug it.
@@ -26,7 +29,7 @@ However after testing Diablo I quickly discovered that this patch prevented me f
 Note: please only use this no-CD patch if you own the Diablo game legally.  I am against piracy of any form!
 
 ### Installation
-In order to install the Windows 10 patch for Diablo you can follow these steps:  
+In order to install the Windows 10/11 patch for Diablo you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your Diablo installation folder (where the `Diablo.exe` file exists).  
  3. Copy `DIABDAT.MPQ` from the CD to Diablo installation folder.  
@@ -37,7 +40,7 @@ If you run into issues check the compatibility settings.  I am running with the 
 ![Compatibility Settings](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Compatibility.png)
 
 ### Download
-Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Diablo-fix.zip) for the patch to fix Diablo on Windows 10.  This also includes a hot fix to remove the CD check.  
+Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Diablo/Diablo-fix.zip) for the patch to fix Diablo on Windows 10/11.  This also includes a hot fix to remove the CD check.  
 
 This download contains 3 files:  
  - ddraw.dll
