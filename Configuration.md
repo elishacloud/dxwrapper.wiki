@@ -262,7 +262,7 @@ This will force the built-in Direct3D9 Anisotropic Filtering to be enabled.  Cur
 
 **`AntiAliasing`**
 
-This will force the built-in Direct3D9 AntiAliasing to be enabled.  This requires the `EnableD3d9Wrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
+This will force the built-in Direct3D9 AntiAliasing to be enabled.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  1 = highest your video card can support. 2, 4, 8, or 16 = specific AA settings you want to configure.
 
 Note: this can cause unwanted artifacts or missing surfaces on some games that don't support AntiAliasing.
 
