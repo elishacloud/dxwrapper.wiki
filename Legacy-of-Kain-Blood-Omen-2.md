@@ -2,11 +2,11 @@
 
 ### Status
 
-_Supported on Windows 10_
+_Supported on Windows 10/11_
 
 I am using the version of _Legacy of Kain Blood Omen 2_ from [GOG](https://www.gog.com/game/legacy_of_kain_blood_omen_2).
 
-_Patch updated: October 1st, 2019_
+_Patch updated: October 17th, 2023_
 
 ### Problem
 
@@ -20,7 +20,7 @@ After a bit of troubleshooting I found out that _Legacy of Kain Blood Omen 2_ wo
 
 ### Installation
 
-In order to install the Windows 10 patch for _Legacy of Kain Blood Omen 2_ you can follow these steps:  
+In order to install the Windows 10/11 patch for _Legacy of Kain Blood Omen 2_ you can follow these steps:  
  1. Download the fix below.  
  2. Unzip the files to your _Legacy of Kain Blood Omen 2_ installation folder (where the `bo2.exe` file exists).  
  3. Start the game and enjoy!  
@@ -31,7 +31,7 @@ If you run into issues check the compatibility settings.  Below are the compatib
 
 ### Download
 
-Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Legacy%20of%20Kain%20Blood%20Omen%202/bo2-fix.zip) for the patch to fix _Legacy of Kain Blood Omen 2_ on Windows 10.  
+Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Legacy%20of%20Kain%20Blood%20Omen%202/bo2-fix.zip) for the patch to fix _Legacy of Kain Blood Omen 2_ on Windows 10/11.  
 
 This download contains 3 files:  
  - d3d8.dll
