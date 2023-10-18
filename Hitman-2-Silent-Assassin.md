@@ -2,11 +2,11 @@
 
 ### Status
 
-_Supported on Windows 10_
+_Supported on Windows 10/11_
 
 I am using the version of _Hitman 2 Silent Assassin_ from [GOG](https://www.gog.com/game/hitman_2_silent_assassin).
 
-_Patch updated: August 11th, 2020_
+_Patch updated: October 17th, 2023_
 
 ### Problem
 
@@ -19,7 +19,7 @@ The solution was to use the `d3d8to9` option. However when I first tried enablin
 
 ### Installation
 
-In order to install the Windows 10 patch for _Hitman 2 Silent Assassin_ you can follow these steps:
+In order to install the Windows 10/11 patch for _Hitman 2 Silent Assassin_ you can follow these steps:
 
 1. Download the fix below.
 2. Unzip the files to your _Hitman 2 Silent Assassin_ installation folder (where the `hitman2.exe` file exists).
@@ -33,7 +33,7 @@ If you run into issues also check the compatibility settings. I am running with 
 
 ### Download
 
-Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Hitman%202%20Silent%20Assassin/hitman2-fix.zip) for the patch to fix _Hitman 2 Silent Assassin_ on Windows 10.
+Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Hitman%202%20Silent%20Assassin/hitman2-fix.zip) for the patch to fix _Hitman 2 Silent Assassin_ on Windows 10/11.
 
 This download contains 3 files:
 * d3d8.dll
