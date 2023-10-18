@@ -6,7 +6,7 @@ _Supported on Windows 10/11_
 
 I am using the version of Warhammer 40,000 Chaos Gate from [GOG](https://www.gog.com/game/warhammer_40000_chaos_gate).
 
-_Patch updated: October 13th, 2023_
+_Patch updated: October 17th, 2023_
 
 ### Problem
 
@@ -39,7 +39,8 @@ If you run into issues check the compatibility settings.  I am running with the 
 
 Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Warhammer%2040%2C000%20Chaos%20Gate/WH40K-fix.zip) for the patch to fix Warhammer 40,000 Chaos Gate on Windows 10.  
 
-This download contains 3 files:  
+This download contains 4 files:  
+ - ddraw.dll
  - dplayx.dll
  - dxwrapper.dll
  - dxwrapper.ini
