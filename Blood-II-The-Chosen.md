@@ -38,6 +38,8 @@ If you run into issues check the compatibility settings.  Below are the compatib
 
 ![Compatibility Settings](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/Blood%20II%20The%20Chosen/Compatibility.png)
 
+_Note: if you still have issues try opening the Advanced settings on the game launcher then clicking the "3D Cards…" button and select "S3 Virge"._
+
 ### Download
 
 Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Blood%20II%20The%20Chosen/blood2-fix.zip) for the patch to fix _Blood 2 The Chosen_ on Windows 10.  
