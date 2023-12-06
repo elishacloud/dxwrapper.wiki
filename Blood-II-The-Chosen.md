@@ -30,7 +30,7 @@ To fix the crash when using too high of resolution I'm using the dege high resol
 
 In order to install the Windows 10 patch for _Blood 2 The Chosen_ you can follow these steps:  
  1. Download the fix below.  
- 2. Download dege high resolution patch, which can download from [here](http://dege.freeweb.hu/Patches/Patches.html)
+ 2. Download dege high resolution patch, which can download from [here](http://dege.freeweb.hu/Patches/patches/).
  3. Unzip the files in both of these patches into your _Blood 2 The Chosen_ installation folder (where the `blood2.exe` and `client.exe` files exist).
  4. Start the game and enjoy! 
 
