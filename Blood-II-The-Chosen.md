@@ -24,7 +24,7 @@ Next I found out it would crash when using too high of resolution so added `DxWn
 
 Since the initial patch an updated experimental version of `DDrawCompat` has been released that fixes the border and the 16bit mode issue.
 
-To fix the crash when using too high of resolution I'm using the dege high resolution patch, which can download from [here](http://dege.freeweb.hu/Patches/Patches.html).  Note: you need to download this separately, as I am not including this fix in my patch.
+To fix the crash when using too high of resolution I'm using the dege high resolution patch, which can download from [here](http://dege.freeweb.hu/Patches/patches/).  Note: you need to download this separately, as I am not including this fix in my patch.
 
 ### Installation
 
