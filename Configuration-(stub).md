@@ -1,6 +1,6 @@
 # Configuration for the stub of DxWrapper
 
-The stub file in dxwrapper is a small dll file that is used to load dxwrapper into a game.  The stub is not required as the `dxwrapper.dll` file can be renamed and loaded into the game directly by simply renaming it.  dxwrapper includes many different stub files (such as `ddraw.dll`, `d3d8.dll`, `d3d9.dll`, `dsound.dll`, `dinput.dll`, etc.), however, all of the files are identical other than their names.  So you can rename any of the files to any other supported name.
+The stub file in dxwrapper is a small dll file that is used to load dxwrapper into a game.  The stub is not required as the `dxwrapper.dll` file can be renamed and loaded into the game directly by simply renaming it.  dxwrapper includes many different stub files (such as `ddraw.dll`, `d3d8.dll`, `d3d9.dll`, `dsound.dll`, `dinput.dll`, etc.), however, all of the files are identical other than their names.  So you can rename any of the files to any other supported name.  Only a single stub file is normally needed.
 
 No config ini file is required.  However, in some circumstances you may want to configure how the stub works.  When the stub files loads it tries to read the ini file.  It looks for an ini file with the same name as the dll file.  For example if you are using the `winmm.dll` stub then it will look for a file called `winmm.ini`.  Make sure to rename the ini file to match the dll name.
 
