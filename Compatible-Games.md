@@ -1,4 +1,4 @@
-### DxWrapper Compatible Games for Windows 10 and 11
+### DxWrapper Compatible Games for Windows 10/11
 
 _This list is out of date.  It works with many more games than are listed here, I just don't have time to test or update this list._
 
