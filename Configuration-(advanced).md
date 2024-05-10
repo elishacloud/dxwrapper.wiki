@@ -99,10 +99,6 @@ By default this option does not exist in the ini configuration file and dxwrappe
 
 See the [Configuration](Configuration) page for details.
 
-**`DxWnd`**
-
-See the [Configuration](Configuration) page for details.
-
 **`EnableDdrawWrapper`**
 
 See the [Configuration](Configuration) page for details.
@@ -592,7 +588,6 @@ D3d8to9                    = 0
 DDrawCompat                = 0
 Dinputto8                  = 0
 DisableGameUX              = 0
-DxWnd                      = 0
 EnableDdrawWrapper         = 0
 EnableD3d9Wrapper          = 0
 EnableDinput8Wrapper       = 0
