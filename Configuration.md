@@ -100,10 +100,6 @@ This enables the Dinputto8[](https://github.com/elishacloud/dinputto8) library, 
 
 This option disables the Microsoft Game Explorer (GameUX) to prevent rundll32.exe from using high CPU or causing the game to freeze.  This can be set to '0' for off or '1' for on.
 
-**`DxWnd`**
-
-This option loads the [DxWnd](https://sourceforge.net/projects/dxwnd/) module which can intercepts system calls to make win32 games running in a window, to support a better compatibility, to enhance video modes, to stretch timing and emulate CD disk data and audio tracks. It is typically useful to run old windows games.  Note: it only works with the specific version of DxWnd that is included in the DxWrapper release.  This can be set to '0' for off or '1' for on.
-
 **`EnableDdrawWrapper`**
 
 This option enables the built-in ddraw wrapper which has some built-in fixes for specific ddraw bugs.  It also allows the options in the [ddraw](#ddraw) section to be available for use.  Either `EnableDdrawWrapper` or `Dd7to9` must be enabled before the options in the [ddraw](#ddraw) section are available for use.  This can be set to '0' for off or '1' for on.
@@ -441,7 +437,6 @@ D3d8to9                    = 0
 DDrawCompat                = 0
 Dinputto8                  = 0
 DisableGameUX              = 0
-DxWnd                      = 0
 EnableDdrawWrapper         = 0
 EnableD3d9Wrapper          = 0
 EnableDinput8Wrapper       = 0
