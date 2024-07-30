@@ -20,6 +20,7 @@ _Note: Also check the supported game list under [Dd7to9](DirectDraw-to-Direct3D9
  - Close Combat IV
  - Codename Outbreak
  - Combat Mission: Beyond Overlord
+ - Command & Conquer: Generals – Zero Hour
  - [Conquest: Frontier Wars](https://github.com/elishacloud/dxwrapper/wiki/Conquest:-Frontier-Wars)
  - [Creatures 2: The Albian Years](https://github.com/elishacloud/dxwrapper/wiki/Creatures-2:-The-Albian-Years)
  - Dark Fall 2: Lights Out
