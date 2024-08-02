@@ -21,8 +21,8 @@ _Note: Also check the supported game list under [Dd7to9](DirectDraw-to-Direct3D9
  - Codename Outbreak
  - Combat Mission: Beyond Overlord
  - Command & Conquer: Generals – Zero Hour
- - [Conquest: Frontier Wars](https://github.com/elishacloud/dxwrapper/wiki/Conquest:-Frontier-Wars)
- - [Creatures 2: The Albian Years](https://github.com/elishacloud/dxwrapper/wiki/Creatures-2:-The-Albian-Years)
+ - [Conquest: Frontier Wars](https://github.com/elishacloud/dxwrapper/wiki/Conquest-Frontier-Wars)
+ - [Creatures 2: The Albian Years](https://github.com/elishacloud/dxwrapper/wiki/Creatures-2-The-Albian-Years)
  - Dark Fall 2: Lights Out
  - Dark Reign
  - Deadlock II
@@ -32,7 +32,7 @@ _Note: Also check the supported game list under [Dd7to9](DirectDraw-to-Direct3D9
  - Double Dragon Trilogy
  - Dungeons and Dragons: Dragonshard
  - [Far Cry](https://github.com/elishacloud/dxwrapper/wiki/Far-Cry)
- - [Final Liberation: Warhammer Epic 40,000](https://github.com/elishacloud/dxwrapper/wiki/Final-Liberation:-Warhammer-Epic-40,000)
+ - [Final Liberation: Warhammer Epic 40,000](https://github.com/elishacloud/dxwrapper/wiki/Final-Liberation-Warhammer-Epic-40,000)
  - Freespace 2
  - [Gangsters: Organized Crime](https://github.com/elishacloud/dxwrapper/wiki/Gangsters-Organized-Crime)
  - Gothic
