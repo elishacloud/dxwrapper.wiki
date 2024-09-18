@@ -12,7 +12,7 @@ To use this feature you can do the following:
 1. Download the latest dxwrapper [release](https://github.com/elishacloud/dxwrapper/releases).
 2. Extract `ddraw.dll`, `dxwrapper.dll` and `dxwrapper.ini` files from the release and copy it to the game folder.
 3. Open the `dxwrapper.ini` file and enable the `Dd7to9` feature.
-4. Disable all application compatibility setting in the application.
+4. Disable all application compatibility settings in the application.
 5. Start the game and enjoy.
 
 ## Troubleshooting
@@ -36,7 +36,7 @@ If you run into issues try the following things:
 * If in-game text is not working, try:
   * enabling `FullscreenWindowMode`.  Some older games use a mixture of GDI and ddraw.  With Direct3D 9 a surface can only be shared with GDI when using windowed mode.
 * If the game runs too fast, try:
-  * setting `LimitPerFrameFPS` to `29.963` or `59.933` or `119.933` (many other values will work, these are just some common ones).
+  * setting `LimitPerFrameFPS` to `29.97` or `59.94` or `119.88` (many other values will work, these are just some common ones).
 * If the game runs too slow, try:
   * enabling `DdrawAutoFrameSkip`.
 
@@ -54,26 +54,26 @@ _Note: Below are the status of games and whether they work with the `Dd7to9` Dir
 
 Game | Notes | -Support-
 -- | -- | --
-Abe's Oddysee | Recommended to enable `DdrawRemoveInterlacing` to remove interlacing, and `DdrawEmulateSurface` to allow alt+tab | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Age of Empires | Requires `FullscreenWindowMode` for videos | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Age of Wonders: Shadow Magic | Only works if Direct3D is disabled, and requires `FullscreenWindowMode` for certian Nvidia cards | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Age of Wonders 2 | Only works if Direct3D is disabled, and requires `FullscreenWindowMode` for certian Nvidia cards | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Alien Nations | Requires "Hardware Accelerator" option to be disabled | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-American Conquest | Requires `FullscreenWindowMode` for videos and may require using `dsound.dll` as the stub | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-American Conquest: Fight Back | Requires FullscreenWindowMode for videos and may require using `dsound.dll` as the stub | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Abe's Oddysee | Recommended to enable `DdrawRemoveInterlacing` to remove interlacing | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Age of Empires | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Age of Wonders: Shadow Magic | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Age of Wonders 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Alien Nations | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+American Conquest | May require using `dsound.dll` as the stub | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+American Conquest: Fight Back | May require using `dsound.dll` as the stub | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Amerzone | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Anno 1602: Creation of a New World | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Arcanum Of Steamworks and Magick Obscura | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Atlantis: The Lost Tales (DirectDraw1) | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Atlantis 2: Beyond Atlantis | May require running with Windows 98 compatibility mode on Windows 11 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Atlantis 3: The New World | Does not work on Windows 11 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Atlantis 2: Beyond Atlantis | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Atlantis 3: The New World | May require running with Windows 7 compatibility mode on Windows 11 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Bad Mojo | Uses GDI for most of the game | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Baldurs Gate 1+2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Blood II: The Chosen | Requires using software renderer (If there are issues select "S3 Virge" video card under Advanced settings) | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Caesar 3 | Requires setting `DdrawOverrideBitMode` to 16 for windowed mode | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Call To Power 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 [Castle Adventure](https://github.com/elishacloud/Castle-Adventure) | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Chris Sawyer's Locomotion | Many have issues selecting in-game resolutions | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Chris Sawyer's Locomotion | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Close Combat 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Close Combat 3 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Close Combat 4 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -82,38 +82,38 @@ Command & Conquer Gold | | ![#22863a](https://via.placeholder.com/15/22863a/0000
 Command & Conquer: Tiberian Sun | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Command & Conquer: Red Alert | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Command & Conquer: Red Alert 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Commandos | May requires using wsock32.dll stub, requires enabling `DdrawCreateDeviceEarly` and setting `DdrawOverrideBitMode` to `16` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Commandos | May requires using wsock32.dll stub | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Commandos 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Commandos BCD | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Corsairs Gold | Uses adraw.dll for GOG version, and requires `DdrawWriteToGDI` for videos and mouse input | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Corsairs Gold | Uses adraw.dll for GOG version | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 [Creatures 2: The Albian Years](https://github.com/elishacloud/dxwrapper/wiki/Creatures-2:-The-Albian-Years) | Requires setting `DdrawOverrideBitMode` to `16` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Creatures 3: Exodus | Requires setting `DdrawOverrideBitMode` to `16` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Cultures | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Cultures 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Dark Reign | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Deadlock II | Requires enabling `DdrawReadFromGDI` and `DdrawWriteToGDI` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Deadlock II | Requires enabling `DdrawReadFromGDI` and `DdrawWriteToGDI` for version 1.2 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Deathtrap Dungeon | Requires using `win32.dll` as the stub | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Deus | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 DOSBox | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-[Diablo](https://github.com/elishacloud/dxwrapper/wiki/Diablo) | Corrupted images in menu | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+[Diablo](https://github.com/elishacloud/dxwrapper/wiki/Diablo) | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 [Diablo Hellfire](https://github.com/elishacloud/dxwrapper/wiki/Diablo-Hellfire) | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Diablo Spawn | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Digger XP | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Dracula 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Dune 2000 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Europa 1400: Gold Edition | FourCCs and Overlays are not implemented | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Europa 1400: Gold Edition | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Gangsters: Organized Crime | Uses GDI (FlipToGDISurface) | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 Geneforge Saga 1 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Geneforge Saga 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Geneforge Saga 3 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Geneforge Saga 4 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-God of Nea | Requires setting `DdrawOverrideBitMode` to `16` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+God of Nea | Requires setting `DdrawOverrideBitMode` to 16 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Heroes of Might & Magic 3 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Heroes of Might & Magic 4 | May require changing in-game resolution after starting game, switching between in-game windowed and fullscreen mode does not always work right | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Heroes of Might & Magic 4 | Switching between in-game windowed and fullscreen mode does not always work right and may require you to restart the game | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Icewind Dale: Complete | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Icewind Dale 2: Complete | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 InkBall | Hangs using GetSurfaceFromDC could not lock surface because it is in device context | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Interstate 76 | Recommend setting `LimitPerFrameFPS` to 29.963 to slow down the game | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Interstate 76 | Recommend setting `LimitPerFrameFPS` to 29.97 to slow down the game | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Interstate 82 | Crashes after starting a game | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Invictus: In the Shadow of Olympus | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Jagged Alliance 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -123,29 +123,29 @@ Jazz Jackrabbit 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?te
 Killing Time | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 King's Quest 8 | Requires running in DirectDraw (Software) mode, can be configured by modifying `Options.cs` and setting this line `assignGModeName Software` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Knights and Merchants: The Peasants Rebellion | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Konung 1 | Recommended enabling `ForceExclusiveFullscreen` or `FullscreenWindowMode` for movies | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Konung 2 | Recommended enabling `ForceExclusiveFullscreen` or `FullscreenWindowMode` for movies | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Konung 1 | Recommended enabling `FullscreenWindowMode` for movies | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Konung 2 | Recommended enabling `FullscreenWindowMode` for movies | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Legal Crime | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Lionheart: Legacy of the Crusader | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Majesty Gold HD | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Mega Man X4 | Requires `FullscreenWindowMode` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Metal Gear Solid | Requires disabling Direct3D | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Monster Truck Madness 2 | Requires software rendering, need to click through a black screen when starting a race | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-Moto Racer | Requires "DirectX 3D" option disabled and recommend setting `LimitPerFrameFPS` to 29.963 to slow down menu animation | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Moto Racer 2 | Requires `DdrawDisableDirect3DCaps` to be set to run in software rendering, and setting `DdrawOverrideBitMode` to 16 for window mode | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Moto Racer | Recommended to disbale "DirectX 3D" option disabled and set `LimitPerFrameFPS` to 29.97 to slow down menu animation | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Moto Racer 2 | Requires `DdrawDisableDirect3DCaps` to be set to run in software rendering | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Myst III: Exile | Requires playing in software mode | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Nethergate Resurrection | Requires enabling `FullscreenWindowMode` to prevent the background from getting cut off on some of the menus | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 NOX | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Outlaws + A Handful of Missions | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Pacific General | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Patrician 3 | Requires setting `DdrawLimitDisplayModeCount` to `145` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Patrician 3 | Recommended to enable `DdrawLimitDisplayModeCount` | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Pax Imperia Eminent Domain | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Pharaoh Gold | Requires setting `DdrawOverrideBitMode` to 16 for windowed mode | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Planescape Torment | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Police Quest: SWAT 2 | Does not work on Windows 11 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Populous: The Beginning | Requires the non-3D version | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Port Royale | FourCC and D3DFMT_DXT1 not Implemented | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Port Royale 2 | FourCC and D3DFMT_DXT1 not Implemented | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Port Royale | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Port Royale 2 | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Pro Pinball Big Race USA | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Pro Pinball Fantastic Journey | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Rage of Mages | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -158,10 +158,10 @@ Sanitarium | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) F
 Septerra Core | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Settlers 3 Ultimate | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SimCity 3000 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-SimCopter | Requires `FullscreenWindowMode` for intro movies and setting `LimitPerFrameFPS` to 29.963 to slow down the game so it does not crash | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SimCopter | Recommeneded setting `LimitPerFrameFPS` to 29.97 to slow down the game so it does not crash | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Shadow Watch | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Shogo | Requires software rendering | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Star Wars: Galactic Battlegrounds | Requires `FullscreenWindowMode` for text input to work | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Star Wars: Galactic Battlegrounds | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Star Wars: Jedi Knight Dark Forces 2 | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Star Wars: Jedi Knight Mysteries of the Sith | Requires 3D acceleration disabled and if using GOG version requires launching JK directly and bypassing GOG | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Star Wars: X-Wing vs TIE Fighter | Requires `Power VR 3D Card` to be disabled | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -175,15 +175,15 @@ Throne of Darkness | | ![#22863a](https://via.placeholder.com/15/22863a/000000?t
 TIM Even More Contraptions | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Tomb Raider 2 | Requires software rendering to be enabled in-game | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Total Annihilation | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Tropico | Requires `DdrawFixByteAlignment` to resolve in-game graphical issues | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Twisted Metal 2 | Recommend setting `LimitPerFrameFPS` to 59.933 to slow down the game | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Tropico | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Twisted Metal 2 | Recommend setting `LimitPerFrameFPS` to 59.94 to slow down the game | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Uprising: Join or Die | Does not work on Windows 11 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Uprising 2: Lead and Destroy | Mission videos flash and show distorted pixels | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 War Wind | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 War Wind II | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Warcraft 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-[WarGames](https://github.com/elishacloud/dxwrapper/wiki/WarGames) | Requires "Software Rasterizer" and 'SingleProcAffinity', 'DDrawCompat' and 'HandleExceptions' to avoid crashes after viewing the map and to remove delay when starting a mission, also recommended enabling `EnableVSync` and setting `LimitPerFrameFPS` to 29.963 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Warhammer 40K: Chaos Gate | Requires using `dplayx.dll` as the stub | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+[WarGames](https://github.com/elishacloud/dxwrapper/wiki/WarGames) | Requires "Software Rasterizer" and 'SingleProcAffinity' and 'HandleExceptions' to avoid crashes after viewing the map and to remove delay when starting a mission, also recommended setting `LimitPerFrameFPS` to 29.97 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Warhammer 40K: Chaos Gate | May require using `dplayx.dll` as the stub | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 [Warhammer 40K: Final Liberation](https://github.com/elishacloud/dxwrapper/wiki/Final-Liberation:-Warhammer-Epic-40,000) | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Warhammer 40K: Rites of War | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Warlords 3: Darklords Rising | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -193,7 +193,7 @@ Warlords Battlecry 3 | | ![#22863a](https://via.placeholder.com/15/22863a/000000
 William’s Pinball Classics | Requires `FullscreenWindowMode` for videos | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Wing Commander IV | Does not show video after starting the game, FlipToGDISurface Not Implemented | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 WinQuake | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Wizards and Warriors | Recommended to setting `LimitPerFrameFPS` to 119.933 to slow the game down a bit | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Wizards and Warriors | Recommended to setting `LimitPerFrameFPS` to 119.88 to slow the game down a bit | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Worms 2 | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Worms Armageddon | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Zeus and Poseidon | Requires setting `DdrawOverrideBitMode` to 16 for windowed mode | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
