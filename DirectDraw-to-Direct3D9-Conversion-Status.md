@@ -19,7 +19,7 @@ Function | Notes | -Support-
 Compact() | Not implemented in DirectDraw. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 CreateClipper() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 CreatePalette() | Using Direct3D9 pixel shader for handling the palette colors.  Does not support `DDPCAPS_PRIMARYSURFACELEFT` flag. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-CreateSurface() | Does not support: CubeMaps, MipMaps, FourCCs, zBuffers, zPixels, StencelBuffers, YUV, DUDV, BumpDUDV, BumpLuminance, Luminance, Linear | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+CreateSurface() | Does not support: CubeMaps, zPixels, YUV, DUDV, BumpDUDV, BumpLuminance, Luminance, Linear | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 DuplicateSurface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 EnumDisplayModes() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 EnumSurfaces() | Does not support: DDENUMSURFACES_DOESEXIST, DDENUMSURFACES_MATCH, DDENUMSURFACES_CANBECREATED | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
@@ -36,7 +36,7 @@ RestoreDisplayMode() | | ![#22863a](https://via.placeholder.com/15/22863a/000000
 SetCooperativeLevel() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetDisplayMode() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 WaitForVerticalBlank() | Loops until vertical blink. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-GetAvailableVidMem() | Does not always properly get the available memory. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetAvailableVidMem() | Does not always properly get the available memory in all cases. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetSurfaceFromDC() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 RestoreAllSurfaces() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 TestCooperativeLevel() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -49,16 +49,16 @@ EvaluateMode() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f0
 
 Function | Notes | -Support-
 -- | -- | --
-AddAttachedSurface() | This function is emulated.  Does not fully replicate DirectDraw. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+AddAttachedSurface() | This function is emulated.  Does not supporting adding MipMaps through this function. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 AddOverlayDirtyRect() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Blt() | Does not support non-Windows raster operations, depth fill, zBuffer, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-BltBatch() | Does not support non-Windows raster operations, depth fill, zBuffer, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+Blt() | Partially emulated. Does not support non-Windows raster operations, depth fill, zBuffer, alpha flags. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+BltBatch() | Same as Blt() | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 BltFast() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 DeleteAttachedSurface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 EnumAttachedSurfaces() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 EnumOverlayZOrders() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-Flip() | This function is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-GetAttachedSurface() | This function is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+Flip() | This function is emulated. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetAttachedSurface() | This function is emulated. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetBltStatus() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetCaps() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetClipper() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -71,7 +71,7 @@ GetPixelFormat() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?tex
 GetSurfaceDesc() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 IsLost() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Lock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Lock() | May have issues with concurrent locks to the same surface | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 ReleaseDC() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Restore() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetClipper() | Clipper is being set, but does not do anything yet. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
@@ -83,19 +83,18 @@ UpdateOverlay() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f
 UpdateOverlayDisplay() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 UpdateOverlayZOrder() | Not implemented. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 GetDDInterface() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-PageLock() | Does nothing since `Blt()` is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-PageUnlock() | Does nothing since `Blt()` is emulated. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+PageLock() | Does nothing since it is not needed for `Blt()` in dxwrapper. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+PageUnlock() | Does nothing since it is not needed for `Blt()` in dxwrapper. | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 SetSurfaceDesc() | Only supports `DDSD_LPSURFACE` flag. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 SetPrivateData() | Private Data may be deleted prematurely in some cases. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-GetPrivateData() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetPrivateData() | Private Data may be deleted prematurely in some cases. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 FreePrivateData() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetUniquenessValue() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 ChangeUniquenessValue() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetPriority() | Priority can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetPriority() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-SetLOD() | LOD can be set, but MipMaps are not yet supported. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-GetLOD() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-
+SetLOD() | LOD can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetLOD() | Not getting the correct LOD | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
 ## IDirectDrawClipper
 
@@ -106,7 +105,7 @@ GetHWnd() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Fu
 Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 IsClipListChanged() | Emulated and does not report the true state of the cliplist. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 SetClipList() | ClipList can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-SetHWnd() | HWnd can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetHWnd() | HWnd can be set, but is not fully used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
 
 ## IDirectDrawPalette
@@ -132,7 +131,7 @@ SetColorControls() | Color can be set, but is not used. | ![#ffcc01](https://via
 Function | Notes | -Support-
 -- | -- | --
 GetGammaRamp() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-SetGammaRamp() | Gamma can be set, but is not used. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetGammaRamp() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 
 
 # Direct3D Interfaces
@@ -142,14 +141,14 @@ SetGammaRamp() | Gamma can be set, but is not used. | ![#ffcc01](https://via.pla
 Function | Notes | -Support-
 -- | -- | --
 Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-EnumDevices() | Emulated and does not return correct flags in all cases. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+EnumDevices() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 CreateLight() | |  ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 CreateMaterial() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 CreateViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 FindDevice() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-CreateDevice() | Does not properly handle the CLSID or the surface sent in to this function. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-CreateVertexBuffer() | Does not fully handle everything in the VertexBufferDesc that is sent in. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-EnumZBufferFormats() | Does not properly handle IID_IDirect3DRampDevice | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+CreateDevice() | Does not properly handle the CLSID sent in to this function. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+CreateVertexBuffer() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+EnumZBufferFormats() | Does not properly handle IID_IDirect3DRampDevice. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 EvictManagedTextures() | Dos not fully evict all managed surfaces. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 
 
@@ -159,7 +158,7 @@ Function | Notes | -Support-
 -- | -- | --
 Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetCaps() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-SwapTextureHandles() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+SwapTextureHandles() | This function is emulated. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 CreateExecuteBuffer() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 GetStats() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Execute() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
@@ -174,19 +173,19 @@ SetMatrix() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) 
 GetMatrix() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 DeleteMatrix() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 BeginScene() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-EndScene() | Does not properly present the changes made directly to the render target or primary surface. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+EndScene() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetDirect3D() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetCurrentViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetCurrentViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-SetRenderTarget() | Only works when setting the surface specified in CreateDevice() | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetRenderTarget() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetRenderTarget() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Begin() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 BeginIndexed() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Vertex() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Index() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 End() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-GetRenderState() | Does not support D3DRENDERSTATE_COLORKEYENABLE, D3DRENDERSTATE_COLORKEYBLENDENABLE, D3DRENDERSTATE_LINEPATTERN, D3DRENDERSTATE_ZVISIBLE, D3DRENDERSTATE_STIPPLEDALPHA, D3DRENDERSTATE_EXTENTS | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-SetRenderState() | Does not support D3DRENDERSTATE_COLORKEYENABLE, D3DRENDERSTATE_COLORKEYBLENDENABLE, D3DRENDERSTATE_LINEPATTERN, D3DRENDERSTATE_ZVISIBLE, D3DRENDERSTATE_STIPPLEDALPHA, D3DRENDERSTATE_EXTENTS | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetRenderState() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+SetRenderState() | Does not support D3DRENDERSTATE_FLUSHBATCH, D3DRENDERSTATE_COLORKEYBLENDENABLE, D3DRENDERSTATE_LINEPATTERN, D3DRENDERSTATE_ZVISIBLE, D3DRENDERSTATE_STIPPLE, D3DRENDERSTATE_EXTENTS, among others | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetLightState() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetLightState() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetTransform() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -203,9 +202,9 @@ DrawIndexedPrimitiveVB() | | ![#22863a](https://via.placeholder.com/15/22863a/00
 ComputeSphereVisibility() | Just returns all visible | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetTexture() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetTexture() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-GetTextureStageState() | Does not support D3DTSS_SRGBTEXTURE, D3DTSS_ELEMENTINDEX, D3DTSS_DMAPOFFSET | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+GetTextureStageState() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetTextureStageState() | Does not support D3DTSS_SRGBTEXTURE, D3DTSS_ELEMENTINDEX, D3DTSS_DMAPOFFSET | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-ValidateDevice() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+ValidateDevice() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Clear() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -216,10 +215,10 @@ GetLight() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) F
 BeginStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 EndStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 PreLoad() | Just returns OK. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
-ApplyStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-CaptureStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-DeleteStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-CreateStateBlock() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+ApplyStateBlock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CaptureStateBlock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+DeleteStateBlock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+CreateStateBlock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Load() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 LightEnable() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetLightEnable() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -237,8 +236,8 @@ GetViewport() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+
 SetViewport() | 'Scale homogeneous' Not Implemented | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 TransformVertices() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 LightElements() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-SetBackground() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
-GetBackground() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+SetBackground() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+GetBackground() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 SetBackgroundDepth() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 GetBackgroundDepth() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Clear() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -268,7 +267,7 @@ Unload() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Ful
 Function | Notes | -Support-
 -- | -- | --
 Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-SetMaterial() | D3DTEXTUREHANDLE and RampSize Not Implemented | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
+SetMaterial() | RampSize Not Implemented | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 GetMaterial() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetHandle() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Reserve() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -305,5 +304,5 @@ Lock() | Does not support DDLOCK_WRITEONLY | ![#ffcc01](https://via.placeholder.
 Unlock() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 ProcessVertices() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 GetVertexBufferDesc() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Optimize() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
+Optimize() | Just returns ok, as may not be needed for Direct3D9 | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 ProcessVerticesStrided() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
