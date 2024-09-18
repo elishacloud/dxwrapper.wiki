@@ -41,7 +41,7 @@ If you run into issues try the following things:
   * enabling `DdrawAutoFrameSkip`.
 
 ## Table Key
-Note | --Status--
+Note | Status----
 -- | --
 | The game is fully functional. | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 | The game is functional but has some issues. | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
@@ -52,7 +52,7 @@ _Note: Below are the status of games and whether they work with the `Dd7to9` Dir
 
 ## Supported 2D Games (DirectDraw)
 
-Game | Notes | -Support-
+Game | Notes | Support--
 -- | -- | --
 Abe's Oddysee | Recommended to enable `DdrawRemoveInterlacing` to remove interlacing | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 Age of Empires | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
@@ -200,7 +200,7 @@ Zeus and Poseidon | Requires setting `DdrawOverrideBitMode` to 16 for windowed m
 
 ## Supported 3D Games (Direct3D)
 
-Game | Notes | -Support-
+Game | Notes | Support----
 -- | -- | --
 Age of Wonders | | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 Age of Wonders 2 | | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
