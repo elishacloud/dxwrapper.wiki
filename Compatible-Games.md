@@ -2,13 +2,13 @@
 
 _This list is out of date.  It works with many more games than are listed here, I just don't have time to test or update this list._
 
-In theory this wrapper should work with most games, though it may not be able to fix all compatibility issues.  Below is a list of some of the games I have tested so far.  Most work flawlessly, some still have issues I need to resolve.  I am planning to create a page for each game explaining how I got them working and include a simple download for anyone who wants to run these games on Windows 10/11.
-
-Note: even though this is project is targeted at getting games to work on Windows 10/11 this may also work for games on Windows 8 as well.  If anyone has Windows 8 and wants to try it drop me a note and let me know what your results are.
+In theory this wrapper should work with most older games, though it may not be able to fix all compatibility issues.  Below is a list of some of the games I have tested so far.  Most work flawlessly, some still have issues I need to resolve.  I have created a page for several of these games explaining how I got them working and include a simple download for anyone who wants to run these games on Windows 10/11.
 
 A number of these games have been fixed in later updates of Windows 10/11 so [DxWrapper](https://github.com/elishacloud/dxwrapper/) may not be needed for all of these games.
 
-_Note: Also check the supported game list under [Dd7to9](DirectDraw-to-Direct3D9-Conversion)._
+Please check the supported game list under [Dd7to9](DirectDraw-to-Direct3D9-Conversion) for all the games that work with Dd7to9.
+
+Here is a list of games that work with dxwrapper, but may or may not work with Dd7to9:
 
  - Alien Nations
  - Atlantis: The Lost Tales
