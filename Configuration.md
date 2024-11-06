@@ -116,6 +116,14 @@ This enables DirectInput8 wrapper.  It also allows the options in the [dinput8](
 
 This enables a wrapper that has same options to tweak some function calls of games using Microsoft DirectSound (part of DirectX).  It also allows the options in the [dsound](#dsound) section to be available for use and can "work around" some driver and application limitations and bugs.  It can also enhance the sound quality in many ways, for example by enabling 3D sound with games that disables this functionality by default.  This can be set to '0' for off or '1' for on.
 
+**`WinVersionLie`**
+
+Allows overriding the Windows version information reported to the application. Some applications may work differently or refuse to run at all if they detect specific Windows versions.  This can be set to '95', 'nt4', '98', '2000' or 'xp' for overwriting the windows version; any other value will turn this option off.
+
+**`WinVersionLieSP`**
+
+Allows overriding the Windows Service Pack version information reported to the application. This requires the `WinVersionLie` option to be enabled. This can be set to '1', '2', '3', '4' or '5' for overwriting the windows version; any other value will turn this option off.
+
 **`HandleExceptions`**
 
 This option will allow DxWrapper to set its own exception handler that tries (often successfully) to fix several common exceptions, such as the divide by zero exception in old games that were trying to calculate the CPU speed.  This can be set to '0' for off or '1' for on.
@@ -134,9 +142,9 @@ This enables version 2.0 of the [DDrawCompat](https://github.com/narzoul/DDrawCo
 
 This enables version 2.1 of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  Some games may work better with older versions of the library.  This can be set to `0` for off or `1` for on.
 
-**`DDrawCompat31`**
+**`DDrawCompat32`**
 
-This enables version 3.1 of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  This can be set to `0` for off or `1` for on.
+This enables version 3.2 of the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  This can be set to `0` for off or `1` for on.
 
 **`DDrawCompatDisableGDIHook`**
 
@@ -177,11 +185,24 @@ This function will skip the drawing of frames if to try and make games run smoot
 
 **`DdrawEmulateSurface`**
 
-By default Dd7to9 will only emulate surfaces that are not supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+By default Dd7to9 will only emulate surfaces that aren't supported by Direct3D9, such as 24-bit surfaces or the Device Context to a surface with an alpha channel.  However, if you enable this option than all supported surfaces will be emulated.  This helps in a few cases where games use Device Context and the text is messed up or if the game tries to use surface memory after the surface is released.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawEmulateLock`**
+
+By default Dd7to9 will only normally just call the Direct3D9 lock/unlock functions.  However, if you enable this option than system memory will be created to use to emulate the surface lock.  This helps fix cases where games crash when attempting to access the memory of an unlocked surface.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawForceMipMapAutoGen`**
+
+Older Direct3D version don't have the ability to auto generate the MipMap surfaces.  However, enabling this option will force Direct3D9 auto generate MipMaps for all MipMap surfaces.  This helps fix cases where games show black for MipMap textures and it may help improve performance in some cases.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawFixByteAlignment`**
 
 Fixes display issues in some ddraw games (like Tropico) that ignore the pitch sent by ddraw.  This requires either the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawEnableByteAlignment`**
+
+Dxwrapper used to force 32-bit or 64-bit byte alignment for all surfaces.  However, this byte alignment is now only enabled when this option is enabled.  This option may improve performance in some cases and may help fix crashes or other issues caused when non-aligned surfaces cannot be created.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
 
 **`DdrawRemoveScanlines`**
 
@@ -208,7 +229,7 @@ Attempts to removes interlacing in some older games during the in game videos.  
 
 Sample games that use interlacing:
 
- * WarGames
+ * Abes Oddysee
 
 **`DdrawReadFromGDI`**
 
@@ -218,10 +239,6 @@ This option will cause dxwrapper to read from GDI before each Blt(), Lock() or G
 
 This option will Blt directly from the DirectX surface to GDI rather than using the normal Present() function.  This is a hack specifically for certain windowed games that use a mixture of GDI and DirectDraw on the same screen.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
-**`DdrawCreateDeviceEarly`**
-
-In most cases dxwrapper will wait and only create the Direct3D9 device after the game calls `SetDisplayMode`.  However, this causes issues with some games, such as Commandos.  So enabling `DdrawCreateDeviceEarly` will cause dxwrapper to create Direct3D9 as soon as the game sends a valid window handle to the game by calling SetCooperativeLevel.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
-
 **`DdrawDisableDirect3DCaps`**
 
 This option prevents the game from detecting the Direct3D functions in dxwrapper and can cause the game to fail over to software rendering.  This can be useful as some games, like Moto Racer 2, are not yet supported in 3D mode by dxwrapper.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
@@ -230,17 +247,25 @@ This option prevents the game from detecting the Direct3D functions in dxwrapper
 
 This will limit the number of display mode options returned to the game.  Some older games cannot handle a large number of display mode options.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
+**`DdrawCustomWidth`**
+
+This option will present a custom resolution to game when limit display mode is set, allowing you to choose this resolution in the game menu when applicable.  This requires `Dd7to9`, `DdrawLimitDisplayModeCount` and `DdrawCustomHeight` options to be enabled.  Set to the desired width for the game.
+
+**`DdrawCustomHeight`**
+
+This option will present a custom resolution to game when limit display mode is set, allowing you to choose this resolution in the game menu when applicable.  This requires `Dd7to9`, `DdrawLimitDisplayModeCount` and `DdrawCustomWidth` options to be enabled.  Set to the desired width for the game.
+
 **`DdrawUseNativeResolution`**
 
 This will stretch the game to fill the current resolution of the monitor.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawOverrideWidth`**
 
-This will stretch the game to fill the resolution specified.  This requires `Dd7to9` and `DdrawOverrideHeight` options to be enabled.  Set `DdrawOverrideWidth` to the desired width for the game.
+This will stretch the game to fill the resolution specified.  This requires `Dd7to9` and `DdrawOverrideHeight` options to be enabled.  Set to the desired width for the game.
 
 **`DdrawOverrideHeight`**
 
-This will stretch the game to fill the resolution specified.  This requires `Dd7to9` and `DdrawOverrideWidth` options to be enabled.  Set `DdrawOverrideHeight` to the desired height for the game.
+This will stretch the game to fill the resolution specified.  This requires `Dd7to9` and `DdrawOverrideWidth` options to be enabled.  Set to the desired height for the game.
 
 **`DdrawIntegerScalingClamp`**
 
@@ -344,9 +369,25 @@ This is intended to be use alongside the `FullScreen` setting.  In most cases Dx
 
 ## dinput8
 
+**`DeviceLookupCacheTime`**
+
+Some games will attempt to enumerate all devices for each display frame causing stuttering or other performance issues in the game.  This option will allow you to cache the enumeration results and give it back to the game, preventing extra calls to DirectInput. This requires either the game to use DirectInput8 or for the `Dinputto8` option to be enabled.  This value is in seconds and can be set to any positive integer value to turn in on.  Set it to '0' for off.
+
 **`FilterNonActiveInput`**
 
 This attempts to prevent the game from receiving input when the game window is not in focus.  This requires either the game to use DirectInput8 or for the `Dinputto8` option to be enabled.  This can be set to '0' for off or '1' for on.
+
+**`FixHighFrequencyMouse`**
+
+High frequency mice, may return many results for each request from a game.  However, some games only look at the last result and drop the other results causing the mouse movement to be stuttered or to only move for drastic mouse movements.  This options merges all the results and presents only a single result to the game allowing the game to see all movements in a combined view.  This requires either the game to use DirectInput8 or for the `Dinputto8` option to be enabled.  This can be set to '0' for off or '1' for on.
+
+**`MouseMovementFactor`**
+
+This allows you to slow down or speed up the mouse movement for a game.  This requires either the game to use DirectInput8 or for the `Dinputto8` option to be enabled.  This value is in seconds and can be set to any positive decimal value to turn in on.  Values larger than 1 speed up the mouse movement and values lower than 1 slowdown the mouse movement.  For example if you want to reduce the mouse speed by one third you can set this value to '0.66'.  Set it to '0' for off.
+
+**`MouseMovementPadding`**
+
+Some games will ignore mouse movements unless it hits some threshold (sometimes called dead zone).  This option will artificially add some movement to each mouse move to bypass or remove this threshold, removing the dead zone.  This requires either the game to use DirectInput8 or for the `Dinputto8` option to be enabled.  This value can be set to any positive integer value to turn in on.  Recommended to set this to either '1' or '2'.  Set it to '0' for off.
 
 ## dsound
 
