@@ -6,7 +6,7 @@ _Supported on Windows 10/11_
 
 I am using the version of _Creatures 2: The Albian Years_ from [GOG](https://www.gog.com/game/creatures_the_albian_years).
 
-_Patch updated: October 3rd, 2023_
+_Patch updated: November 7th, 2024_
 
 ### Problem
 
