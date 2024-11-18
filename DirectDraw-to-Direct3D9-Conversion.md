@@ -273,7 +273,7 @@ Star Wars X-Wing Alliance | | ![#afafaf](https://via.placeholder.com/15/afafaf/0
 StarTopia | | ![#afafaf](https://via.placeholder.com/15/afafaf/000000?text=+) Unknown
 SWAT 3: Tactical Game of the Year Edition | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 The Longest Journey | | ![#afafaf](https://via.placeholder.com/15/afafaf/000000?text=+) Unknown
-The Nations Gold | | ![#afafaf](https://via.placeholder.com/15/afafaf/000000?text=+) Unknown
+The Nations Gold | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 The Settlers IV Gold | | ![#ffcc01](https://via.placeholder.com/15/ffcc01/000000?text=+) Partial
 The Summoner | | ![#afafaf](https://via.placeholder.com/15/afafaf/000000?text=+) Unknown
 Tom Clancy's Rainbow Six | | ![#afafaf](https://via.placeholder.com/15/afafaf/000000?text=+) Unknown
