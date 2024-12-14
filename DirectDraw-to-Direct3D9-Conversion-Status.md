@@ -259,7 +259,7 @@ Initialize() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+)
 GetHandle() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
 PaletteChanged() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 Load() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
-Unload() | | ![#22863a](https://via.placeholder.com/15/22863a/000000?text=+) Full
+Unload() | | ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) None
 
 
 ## IDirect3DMaterial
