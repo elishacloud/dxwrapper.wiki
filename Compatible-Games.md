@@ -62,6 +62,7 @@ Here is a list of games that work with dxwrapper, but may or may not work with D
  - RollerCoaster Tycoon 3 Platinum
  - SimCity 4 Deluxe Edition
  - [SimCity Classic](https://github.com/elishacloud/dxwrapper/wiki/SimCity-Classic)
+ - Spider-Man (2001)
  - Splinter Cell
  - [Star Trek: Armada](https://github.com/elishacloud/dxwrapper/wiki/Star-Trek-Armada-1)
  - Star Trek: Starfleet Command
