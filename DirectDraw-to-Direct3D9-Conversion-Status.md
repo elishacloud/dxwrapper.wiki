@@ -50,13 +50,13 @@ EvaluateMode() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15
 Function | Notes | -Support-
 -- | -- | --
 AddAttachedSurface() | This function is emulated.  Does not supporting adding MipMaps through this function. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-AddOverlayDirtyRect() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+AddOverlayDirtyRect() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 Blt() | Partially emulated. Does not support non-Windows raster operations, depth fill, zBuffer, alpha flags. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 BltBatch() | Same as Blt() | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 BltFast() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DeleteAttachedSurface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EnumAttachedSurfaces() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-EnumOverlayZOrders() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+EnumOverlayZOrders() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 Flip() | This function is emulated. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetAttachedSurface() | This function is emulated. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetBltStatus() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -80,8 +80,8 @@ SetOverlayPosition() | Just stored the position value | ![#ffcc01](https://place
 SetPalette() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Unlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 UpdateOverlay() | Uses Blt to emulate this.  Does not support DDOVER_AUTOFLIP, alpha flags, BOB, interleaving, scale factors, dirty rect or refreashing overlay | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-UpdateOverlayDisplay() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-UpdateOverlayZOrder() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+UpdateOverlayDisplay() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+UpdateOverlayZOrder() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 GetDDInterface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 PageLock() | Does nothing since it is not needed for `Blt()` in dxwrapper. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 PageUnlock() | Does nothing since it is not needed for `Blt()` in dxwrapper. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
@@ -94,7 +94,7 @@ ChangeUniquenessValue() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.
 SetPriority() | Priority can be set, but is not used. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetPriority() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetLOD() | LOD can be set, but is not used. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-GetLOD() | Not getting the correct LOD | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+GetLOD() | Not always getting the correct LOD | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 
 ## IDirectDrawClipper
 
@@ -131,7 +131,7 @@ SetColorControls() | Color can be set, but is not used. | ![#ffcc01](https://pla
 Function | Notes | -Support-
 -- | -- | --
 GetGammaRamp() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetGammaRamp() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+SetGammaRamp() | Using a shader for gamma support. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 
 # Direct3D Interfaces
@@ -149,7 +149,7 @@ FindDevice() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 CreateDevice() | Does not properly handle the CLSID sent in to this function. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 CreateVertexBuffer() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EnumZBufferFormats() | Does not properly handle IID_IDirect3DRampDevice. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-EvictManagedTextures() | Dos not fully evict all managed surfaces. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+EvictManagedTextures() | Just returns OK, as texture eviction happens automatically in Direct3D9. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 
 ## IDirect3DDevice
@@ -163,7 +163,7 @@ CreateExecuteBuffer() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.pn
 GetStats() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 Execute() | Does not support D3DOP_PROCESSVERTICES and D3DOP_SPAN.  Partial support for D3DOP_SETSTATUS and D3DOP_BRANCHFORWARD | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 AddViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-DeleteViewport() | Does not properly handle a case where the viewport is the current one. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+DeleteViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 NextViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Pick() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 GetPickRecords() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
@@ -214,7 +214,7 @@ SetLight() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetLight() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 BeginStateBlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EndStateBlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-PreLoad() | Just returns OK. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+PreLoad() | Just returns OK, as texture as there is no need to preload textures in Direct3D9. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 ApplyStateBlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 CaptureStateBlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DeleteStateBlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -259,7 +259,7 @@ Initialize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetHandle() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 PaletteChanged() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 Load() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Unload() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Unload() | Just returns OK, as texture unloading happens automatically in Direct3D9. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 
 ## IDirect3DMaterial
