@@ -257,7 +257,7 @@ Function | Notes | -Support-
 -- | -- | --
 Initialize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetHandle() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-PaletteChanged() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+PaletteChanged() | Just returns OK, as there is no need to notify a texture about the palette change as it happens automatically with the current implementation. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Load() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Unload() | Just returns OK, as texture unloading happens automatically in Direct3D9. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
