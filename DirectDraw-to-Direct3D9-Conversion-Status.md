@@ -159,19 +159,19 @@ Function | Notes | -Support-
 Initialize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetCaps() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SwapTextureHandles() | This function is emulated. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-CreateExecuteBuffer() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+CreateExecuteBuffer() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetStats() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Execute() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Execute() | Does not support D3DOP_PROCESSVERTICES and D3DOP_SPAN.  Partial support for D3DOP_SETSTATUS and D3DOP_BRANCHFORWARD | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 AddViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DeleteViewport() | Does not properly handle a case where the viewport is the current one. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 NextViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Pick() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 GetPickRecords() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 EnumTextureFormats() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-CreateMatrix() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-SetMatrix() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-GetMatrix() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-DeleteMatrix() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+CreateMatrix() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+SetMatrix() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+GetMatrix() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+DeleteMatrix() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 BeginScene() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EndScene() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetDirect3D() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -288,12 +288,12 @@ GetLight() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Function | Notes | -Support-
 -- | -- | --
 Initialize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Lock() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Unlock() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-SetExecuteData() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-GetExecuteData() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Validate() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Optimize() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Lock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Unlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+SetExecuteData() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+GetExecuteData() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Validate() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Optimize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 
 ## IDirect3DVertexBuffer
