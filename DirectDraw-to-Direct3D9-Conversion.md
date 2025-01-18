@@ -52,7 +52,7 @@ _Note: Below are the status of games and whether they work with the `Dd7to9` Dir
 
 ## Supported 2D Games (DirectDraw)
 
-Game | Notes | Support--
+Game | Notes | Support----
 -- | -- | --
 Abe's Oddysee | Recommended to enable `DdrawRemoveInterlacing` to remove interlacing | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Age of Empires | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -202,7 +202,7 @@ Zoo Tycoon | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 ## Supported 3D Games (Direct3D)
 
-Game | Notes | Support----
+Game | Notes | Support------
 -- | -- | --
 Age of Wonders | | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 Age of Wonders 2 | | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
