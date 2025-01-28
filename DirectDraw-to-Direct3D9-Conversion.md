@@ -64,7 +64,7 @@ American Conquest: Fight Back | May require using `dsound.dll` as the stub | ![#
 Amerzone | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Anno 1602: Creation of a New World | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Arcanum Of Steamworks and Magick Obscura | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Atlantis: The Lost Tales (DirectDraw1) | Recommended to enable `SingleProcAffinity` to fix potential thread dead lock issues | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Atlantis: The Lost Tales (DirectDraw1) | Recommended to enabling `ForceVsyncMode` and `SingleProcAffinity` to fix potential thread dead lock issues | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Atlantis 2: Beyond Atlantis | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Atlantis 3: The New World | Recommended to enable `SingleProcAffinity` to fix potential thread dead lock issues | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Bad Mojo | Uses GDI for most of the game | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
@@ -79,7 +79,7 @@ Close Combat 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Close Combat 3 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Close Combat 4 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Close Combat 5 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Command & Conquer Gold | Recommended to enable `SingleProcAffinity` to fix potential thread dead lock issues | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Command & Conquer Gold | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Command & Conquer: Tiberian Sun | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Command & Conquer: Red Alert | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Command & Conquer: Red Alert 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -109,6 +109,7 @@ Geneforge Saga 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Fu
 Geneforge Saga 3 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Geneforge Saga 4 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 God of Nea | Requires setting `DdrawOverrideBitMode` to 16 | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Heroes of Might & Magic 2 | Recommended to enable `SingleProcAffinity` to fix potential thread dead lock issues | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Heroes of Might & Magic 3 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Heroes of Might & Magic 4 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Icewind Dale: Complete | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -133,7 +134,7 @@ Mega Man X4 | Requires `FullscreenWindowMode` | ![#22863a](https://placehold.co/
 Metal Gear Solid | Requires disabling Direct3D | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Monster Truck Madness 2 | Requires software rendering, need to click through a black screen when starting a race | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 Moto Racer | Recommended to set `LimitPerFrameFPS` to 29.97 to slow down menu animation | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Moto Racer 2 | Requires `DdrawDisableDirect3DCaps` to be set to run in software rendering | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Moto Racer 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Myst III: Exile | Requires playing in software mode | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Nethergate Resurrection | Requires enabling `FullscreenWindowMode` to prevent the background from getting cut off on some of the menus | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 NOX | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -216,7 +217,7 @@ Black & White | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Blood 2: The Chosen | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Codemaster's Colin McRae Rally 1 | | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 Codemaster's Colin McRae Rally 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Codename Outbreak | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Codename Outbreak | Requires `DdrawIntroVideoFix` for intro videos | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Conquest: Frontier Wars | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Combat Mission: Beyond Overlord | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Croc 2 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
@@ -253,13 +254,13 @@ Midtown Madness | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Ful
 Might and Magic VIII: Day of the Destroyer | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Might and Magic IX | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Monster Truck Madness 2 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
-Moto Racer | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Moto Racer 2 | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Moto Racer | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Moto Racer 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Myst III Exile | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Populous: The Beginning | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Raymond 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Redline | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
-Return to Krondor | Intro videos don't play in full 3D mode | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Return to Krondor | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Revenant | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 Sacred Gold | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 SCP Containment Breach | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -267,7 +268,7 @@ Shogo | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Simon the Sorcerer 3D | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Silent Hunter II | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Speed Busters | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
-Star Trek Armada 1 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Star Trek Armada 1 | Requires enabling `DdrawReadFromGDI` and `DdrawWriteToGDI` for menu animations to work | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Star Trek Starfleet Academy | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Star Trek Starfleet Command | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Star Wars Rebellion | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
