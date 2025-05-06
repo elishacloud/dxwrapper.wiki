@@ -6,7 +6,7 @@ _Playable on Windows 10/11_
 
 I am using the version of _Gangsters Organized Crime_ from [GOG](https://www.gog.com/game/gangsters_organized_crime).
 
-_Patch updated: January 3rd, 2025_
+_Patch updated: May 6th, 2025_
 
 ### Problem
 
@@ -33,8 +33,9 @@ If you run into issues also check the compatibility settings. I am running with 
 
 Here is the [Download](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/Gangsters%20Organized%20Crime/gangsters-fix.zip) for the patch to fix _Gangsters Organized Crime_ on Windows 10.
 
-This download contains 3 files:
+This download contains 4 files:
 
+* ddraw.dll
 * dsound.dll
 * dxwrapper.dll
 * dxwrapper.ini
