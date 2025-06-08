@@ -8,7 +8,7 @@ _Supported on Windows 10/11_
 
 I am using the retail CD version of WarGames.
 
-_Patch updated: December 4rd, 2024_
+_Patch updated: June 7th, 2025_
 
 ![Playing WarGames](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames-playing.png)
 
