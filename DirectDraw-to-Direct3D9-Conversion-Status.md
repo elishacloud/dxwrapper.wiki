@@ -36,7 +36,7 @@ RestoreDisplayMode() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png
 SetCooperativeLevel() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetDisplayMode() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 WaitForVerticalBlank() | Loops until vertical blink. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-GetAvailableVidMem() | Does not always properly get the available memory in all cases. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+GetAvailableVidMem() | Does not correctly get the available video memory. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetSurfaceFromDC() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 RestoreAllSurfaces() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 TestCooperativeLevel() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -65,7 +65,7 @@ GetClipper() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetColorKey() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetDC() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetFlipStatus() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-GetOverlayPosition() | | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+GetOverlayPosition() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetPalette() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetPixelFormat() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetSurfaceDesc() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -83,8 +83,8 @@ UpdateOverlay() | Uses Blt to emulate this.  Does not support DDOVER_AUTOFLIP, a
 UpdateOverlayDisplay() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 UpdateOverlayZOrder() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 GetDDInterface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-PageLock() | Does nothing since it is not needed for `Blt()` in dxwrapper. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-PageUnlock() | Does nothing since it is not needed for `Blt()` in dxwrapper. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+PageLock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+PageUnlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetSurfaceDesc() | Only supports `DDSD_LPSURFACE` flag. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 SetPrivateData() | Private Data may be deleted prematurely in some cases. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetPrivateData() | Private Data may be deleted prematurely in some cases. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
@@ -100,12 +100,12 @@ GetLOD() | Not always getting the correct LOD | ![#ffcc01](https://placehold.co/
 
 Function | Notes | -Support-
 -- | -- | --
-GetClipList() | Ignores the RECT sent in. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+GetClipList() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetHWnd() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Initialize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-IsClipListChanged() | Emulated and does not report the true state of the cliplist. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-SetClipList() | ClipList can be set, but is not used. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-SetHWnd() | HWnd can be set, but is not fully used. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+IsClipListChanged() | Emulated and does not always report the true state of the cliplist. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+SetClipList() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+SetHWnd() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 
 ## IDirectDrawPalette
@@ -148,7 +148,7 @@ CreateViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Fu
 FindDevice() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 CreateDevice() | Does not properly handle the CLSID sent in to this function. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 CreateVertexBuffer() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-EnumZBufferFormats() | Does not properly handle IID_IDirect3DRampDevice. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+EnumZBufferFormats() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EvictManagedTextures() | Just returns OK, as texture eviction happens automatically in Direct3D9. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 
@@ -195,11 +195,11 @@ DrawPrimitive() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Ful
 DrawIndexedPrimitive() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetClipStatus() | Just stored the status, does nothing with it.  Does not support D3DCLIPSTATUS_EXTENTS2 or D3DCLIPSTATUS_EXTENTS3 | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetClipStatus() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-DrawPrimitiveStrided() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-DrawIndexedPrimitiveStrided() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+DrawPrimitiveStrided() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+DrawIndexedPrimitiveStrided() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DrawPrimitiveVB() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DrawIndexedPrimitiveVB() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-ComputeSphereVisibility() | Just returns all visible | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+ComputeSphereVisibility() | Just returns OK, indicating that all is visible. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetTexture() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetTexture() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetTextureStageState() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -234,8 +234,8 @@ Function | Notes | -Support-
 Initialize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetViewport() | 'Scale homogeneous' Not Implemented | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-TransformVertices() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-LightElements() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+TransformVertices() | 'D3DTRANSFORM_CLIPPED' Not Implemented | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+LightElements() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetBackground() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetBackground() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetBackgroundDepth() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
@@ -305,4 +305,4 @@ Unlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 ProcessVertices() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetVertexBufferDesc() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Optimize() | Just returns ok, as may not be needed for Direct3D9 | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-ProcessVerticesStrided() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+ProcessVerticesStrided() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
