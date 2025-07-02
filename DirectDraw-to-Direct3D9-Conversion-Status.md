@@ -49,9 +49,9 @@ EvaluateMode() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15
 
 Function | Notes | -Support-
 -- | -- | --
-AddAttachedSurface() | This function is emulated.  Does not supporting adding MipMaps through this function. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+AddAttachedSurface() | This function is emulated.  Does not support adding MipMaps through this function. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 AddOverlayDirtyRect() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Blt() | Partially emulated. Does not support non-Windows raster operations, depth fill, zBuffer, alpha flags. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+Blt() | Partially emulated. Does not support non-Windows raster operations and alpha flags. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 BltBatch() | Same as Blt() | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 BltFast() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DeleteAttachedSurface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -74,9 +74,9 @@ IsLost() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Lock() | May have issues with concurrent locks to the same surface | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 ReleaseDC() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Restore() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetClipper() | Clipper is being set, but does not do anything yet. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+SetClipper() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetColorKey() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetOverlayPosition() | Just stored the position value | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+SetOverlayPosition() | Just stores the position value | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 SetPalette() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Unlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 UpdateOverlay() | Uses Blt to emulate this.  Does not support DDOVER_AUTOFLIP, alpha flags, BOB, interleaving, scale factors, dirty rect or refreashing overlay | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
@@ -85,7 +85,7 @@ UpdateOverlayZOrder() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.pn
 GetDDInterface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 PageLock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 PageUnlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetSurfaceDesc() | Only supports `DDSD_LPSURFACE` flag. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+SetSurfaceDesc() | Doesn't support updating all surface flags. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 SetPrivateData() | Private Data may be deleted prematurely in some cases. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetPrivateData() | Private Data may be deleted prematurely in some cases. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 FreePrivateData() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -233,7 +233,7 @@ Function | Notes | -Support-
 -- | -- | --
 Initialize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetViewport() | 'Scale homogeneous' Not Implemented | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+SetViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 TransformVertices() | 'D3DTRANSFORM_CLIPPED' Not Implemented | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 LightElements() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetBackground() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -300,7 +300,7 @@ Optimize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 Function | Notes | -Support-
 -- | -- | --
-Lock() | Does not support DDLOCK_WRITEONLY | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+Lock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Unlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 ProcessVertices() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetVertexBufferDesc() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
