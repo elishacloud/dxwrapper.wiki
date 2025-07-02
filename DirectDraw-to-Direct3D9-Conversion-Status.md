@@ -57,7 +57,7 @@ BltFast() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DeleteAttachedSurface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EnumAttachedSurfaces() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EnumOverlayZOrders() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Flip() | This function is emulated. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Flip() | This function is emulated.  Doesn't support DDFLIP_EVEN, DDFLIP_ODD and interval flipping. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetAttachedSurface() | This function is emulated. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetBltStatus() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetCaps() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
