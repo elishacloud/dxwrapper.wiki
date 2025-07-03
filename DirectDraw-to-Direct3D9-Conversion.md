@@ -23,13 +23,15 @@ If you run into issues try the following things:
 * If the game crashes after alt+tab, try:
   * enabling the `DdrawEmulateSurface`.  This preserves the surface memory to fix bugs in some older games.
 * If the game crashes, try:
-  * enabling the `DdrawEmulateSurface`.  This preserves the surface memory to fix bugs in some older games.
+  * enabling the `DdrawEmulateLock`.  This emulates surface locks and preserves the locked memory to prevent older games from crashing it they attempt to access the memory even after unlocking it.
   * enabling the `SingleProcAffinity`.  Some games are not properly synchronized to run on multiple CPU cores, or simply don't properly handle powerful CPUs.
-  * enabling `DdrawDisableDirect3DCaps`.  Some games will auto-switch to Direct3D and disabling the caps can allow them to use software rendering, which is needed for some games.
-  * setting `DdrawLimitDisplayModeCount` to a value between 32 and 145.  Some older games cannot handle a large number of display mode options.
+  * enabling`DdrawLimitDisplayModeCount`.  Some older games cannot handle the large number of display mode options that exist in modern GPUs.
+  * enabling `DdrawLimitTextureFormats`.  Some older games cannot handle the large number of texture formats that exist in modern GPUs.
+  * setting `DdrawExtraEmulationSize` to a number between 4000 and 10000.  Some games will try and read data beyond the size of the actual surface.
+  * enabling `DdrawKeepAllInterfaceCache`.  Some older games try to access interfaces that are released.  This option takes more memory but ensures that released interfaces don't get deleted but are reused.
   * enabling the `HandleExceptions`.  This option tries to fix several common exceptions, such as the divide by zero exception in old games that were trying to calculate the CPU speed.
   * running the game with administrator rights.  Some older games require admin rights to function properly.
-  * making sure you are using the software rendering and **not** 3D rendering, if the game supports it.  Currently this only works with the 2D APIs.  Some games only support 3D rendering and won't work with this feature.
+Some games only support 3D rendering and won't work with this feature.
 * If the game graphics looks messed up, try:
   * setting `DdrawOverrideBitMode` to a value of 16.  Some older games the display mode to be set to 16-bit colors.
   * enabling `DdrawDisableDirect3DCaps`.  Some games will auto-switch to Direct3D and disabling the caps can allow them to use software rendering, which is needed for some games.
@@ -67,7 +69,7 @@ Arcanum Of Steamworks and Magick Obscura | | ![#22863a](https://placehold.co/15x
 Atlantis: The Lost Tales (DirectDraw1) | Recommended to enabling `ForceVsyncMode` and `SingleProcAffinity` to fix potential thread dead lock issues | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Atlantis 2: Beyond Atlantis | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Atlantis 3: The New World | Recommended to enable `SingleProcAffinity` to fix potential thread dead lock issues | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Bad Mojo | Uses GDI for most of the game | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Bad Mojo | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Baldurs Gate 1+2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Balls of Steel | Recommended to use winmm.dll as the stub and to set `WinVersionLie` to `95` | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Blood II: The Chosen | Requires using software renderer (If there are issues select "S3 Virge" video card under Advanced settings) | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -225,12 +227,12 @@ Dark Reign 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Darkstone | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Descent 3 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Deus Ex Game Of The Year | Recommended to use `DdrawLimitDisplayModeCount`, switching from fullscreen to windowed mode crashes | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Diablo 2 | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Diablo 2 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Disciples 2: Gold Elves | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Divine Divinity | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Dungeon Keeper 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Earth 2150 Trilogy: Escape from the Blue Planet | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
-Empire Earth Gold | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Empire Earth Gold | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Empire Earth: The Art of Conquest | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Enemy Engaged: Comanche vs Hokum | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Etherlords | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
@@ -261,7 +263,7 @@ Populous: The Beginning | | ![#22863a](https://placehold.co/15x15/22863a/22863a.
 Raymond 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Redline | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Return to Krondor | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Revenant | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+Revenant | Requires disabling in-game "fast surface locks". | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 Sacred Gold | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 SCP Containment Breach | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Shogo | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
