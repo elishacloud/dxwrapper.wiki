@@ -88,6 +88,10 @@ This enables ReShade's [d3d8to9](https://github.com/crosire/d3d8to9) module that
 
 Note: once `D3d8to9` is enabled for a Direct3d 8 game the settings for this game can be controlled via [d3d9](#d3d9) section options.  For example you can use the `AntiAliasing` option on a Direct3d 8 game even though this option is a d3d9 option because the game has been converted to Direct3D 9 (which is d3d9).
 
+**`Dd9to9Ex`**
+
+This option converts Direct3D9 to Direct3D9Ex.  This allows games to take advantage of some of the extra features in Direct3D9Ex, including better window mode support and better alt+tab support.  This option can work along side `Dd7to9` and `D3d8to9`.  This can be set to '0' for off or '1' for on.
+
 **`DDrawCompat`**
 
 This enables the [DDrawCompat](https://github.com/narzoul/DDrawCompat/) library.  This can be enabled when wrapping any dll, however most of its functions will only work if the game uses `ddraw.dll`.  This can be set to `0` for off or `1` for on.
@@ -115,6 +119,10 @@ This enables DirectInput8 wrapper.  It also allows the options in the [dinput8](
 **`EnableDsoundWrapper`**
 
 This enables a wrapper that has same options to tweak some function calls of games using Microsoft DirectSound (part of DirectX).  It also allows the options in the [dsound](#dsound) section to be available for use and can "work around" some driver and application limitations and bugs.  It can also enhance the sound quality in many ways, for example by enabling 3D sound with games that disables this functionality by default.  This can be set to '0' for off or '1' for on.
+
+**`EnableOpenDialogHook`**
+
+This option intercepts calls to the open and save dialog boxes to allow modifying the calls to fix some issues that happen in some games that attempt to open a dialog box.  See [here for an example](https://github.com/narzoul/DDrawCompat/issues/410#issuecomment-2526213356).  This can be set to '0' for off or '1' for on.
 
 **`WinVersionLie`**
 
@@ -156,14 +164,6 @@ This disables the single process affinity feature of the [DDrawCompat](https://g
 
 ## ddraw
 
-**`ConvertToDirectDraw7`**
-
-This converts all IDirectDraw functions to their equivalent IDirectDraw 7 functions.  This requires the `EnableDdrawWrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
-
-**`ConvertToDirect3D7`**
-
-This converts all IDirect3D 1-6 functions to their equivalent IDirect3D 7 functions.  This requires the `EnableDdrawWrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
-
 **`DdrawOverrideBitMode`**
 
 This overrides the default bit mode.  This requires either `Dd7to9` or `EnableDdrawWrapper` option to be enabled.
@@ -176,6 +176,10 @@ The following values are defined:
 | 16-bit | 2 or 16 |
 | 24-bit | 3 or 24 |
 | 32-bit | 4 or 32 |
+
+**`DdrawUseDirect3D9Caps`**
+
+Overwrites the default DirectDraw caps and uses the caps from `Dd7to9` instead.  See [here for an example](https://github.com/elishacloud/dxwrapper/issues/328#issuecomment-2601299029).  This can be set to `0` for off or `1` for on.
 
 ## Dd7to9
 
