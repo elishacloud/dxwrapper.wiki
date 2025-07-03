@@ -20,11 +20,13 @@ To use this feature you can do the following:
 If you run into issues try the following things:
 * If the movies/videos are not showing up or just displaying as black, try:
   * enabling `FullscreenWindowMode`.  Some older games use a mixture of GDI and ddraw.  With Direct3D 9 a surface can only be shared with GDI when using windowed mode.
+* If the game is has black textures after alt+tab, try:
+  * enabling `D3d9to9Ex`.  Direct3D9Ex has a better way of handling lost surfaces.
 * If the game crashes after alt+tab, try:
-  * enabling the `DdrawEmulateSurface`.  This preserves the surface memory to fix bugs in some older games.
+  * enabling `DdrawEmulateSurface`.  This preserves the surface memory to fix bugs in some older games.
 * If the game crashes, try:
-  * enabling the `DdrawEmulateLock`.  This emulates surface locks and preserves the locked memory to prevent older games from crashing it they attempt to access the memory even after unlocking it.
-  * enabling the `SingleProcAffinity`.  Some games are not properly synchronized to run on multiple CPU cores, or simply don't properly handle powerful CPUs.
+  * enabling `DdrawEmulateLock`.  This emulates surface locks and preserves the locked memory to prevent older games from crashing it they attempt to access the memory even after unlocking it.
+  * enabling `SingleProcAffinity`.  Some games are not properly synchronized to run on multiple CPU cores, or simply don't properly handle powerful CPUs.
   * enabling`DdrawLimitDisplayModeCount`.  Some older games cannot handle the large number of display mode options that exist in modern GPUs.
   * enabling `DdrawLimitTextureFormats`.  Some older games cannot handle the large number of texture formats that exist in modern GPUs.
   * setting `DdrawExtraEmulationSize` to a number between 4000 and 10000.  Some games will try and read data beyond the size of the actual surface.
