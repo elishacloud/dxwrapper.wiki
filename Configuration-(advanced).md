@@ -81,6 +81,10 @@ See the [Configuration](Configuration) page for details.
 
 See the [Configuration](Configuration) page for details.
 
+**`D3d9to9Ex`**
+
+See the [Configuration](Configuration) page for details.
+
 **`DDrawCompat`**
 
 See the [Configuration](Configuration) page for details.
@@ -114,6 +118,22 @@ See the [Configuration](Configuration) page for details.
 **`EnableDsoundWrapper`**
 
 See the [Configuration](Configuration) page for details.
+
+**`EnableOpenDialogHook`**
+
+See the [Configuration](Configuration) page for details.
+
+**`WinVersionLie`**
+
+See the [Configuration](Configuration) page for details.
+
+**`WinVersionLieSP`**
+
+See the [Configuration](Configuration) page for details.
+
+**`FixPerfCounterUptime`**
+
+This option will patch performance counter to fake uptime so that games see uptime as less than 1 day in order to fix shuttering and performance issues that happen when the device has long-uptime.  This can be set to '0' for off or '1' for on.
 
 **`ForceTermination`**
 
@@ -181,15 +201,11 @@ See the [Configuration](Configuration) page for details.
 
 ## ddraw
 
-**`ConvertToDirectDraw7`**
-
-See the [Configuration](Configuration) page for details.
-
-**`ConvertToDirect3D7`**
-
-See the [Configuration](Configuration) page for details.
-
 **`DdrawOverrideBitMode`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawUseDirect3D9Caps`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -209,11 +225,39 @@ This will hook DirectShow and attempts to disable DirectShow APIs to bypass Dire
 
 See the [Configuration](Configuration) page for details.
 
+**`DdrawFillSurfaceColor`**
+
+This option will fill all surfaces on creation with a random color to allow you to see surfaces that the game may keep blank.  This requires the `Dd7to9` option to be enabled.  This can be set to '0' for off or '1' for on.
+
 **`DdrawEmulateSurface`**
 
 See the [Configuration](Configuration) page for details.
 
+**`DdrawEmulateLock`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawExtraEmulationSize`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawForceMipMapAutoGen`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawFlipFillColor`**
+
+This will set the fill color when clearing the surface during a flip.  This requires the `Dd7to9` option to be enabled.  This can be set to '0' for off or '1' for on.
+
 **`DdrawFixByteAlignment`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawEnableByteAlignment`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawIntroVideoFix`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -237,15 +281,27 @@ See the [Configuration](Configuration) page for details.
 
 This will hook the mouse cursor and attempts to keep the mouse cursor inside the game window.  This can be useful if you have multiple monitors and the game crashes if you move our mouse to the other screen accidentally.  This requires the `Dd7to9` option to be enabled.  This can be set to '0' for off or '1' for on.
 
-**`DdrawCreateDeviceEarly`**
-
-See the [Configuration](Configuration) page for details.
-
 **`DdrawDisableDirect3DCaps`**
 
 See the [Configuration](Configuration) page for details.
 
+**`DdrawKeepAllInterfaceCache`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawLimitTextureFormats`**
+
+See the [Configuration](Configuration) page for details.
+
 **`DdrawLimitDisplayModeCount`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawCustomWidth`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawCustomHeight`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -268,14 +324,6 @@ See the [Configuration](Configuration) page for details.
 **`DdrawOverrideHeight`**
 
 See the [Configuration](Configuration) page for details.
-
-**`DdrawOverridePrimaryWidth`**
-
-This will override the primary surface width of the game.  This requires `Dd7to9` to be enabled.  Set `DdrawOverridePrimaryWidth` to the desired height for the game.
-
-**`DdrawOverridePrimaryHeight`**
-
-This will override the primary surface height of the game.  This requires `Dd7to9` to be enabled.  Set `DdrawOverridePrimaryHeight` to the desired height for the game.
 
 **`DdrawOverrideStencilFormat`**
 
@@ -305,6 +353,22 @@ This will cache the clip plane settings in DirectX9 and resets it before drawing
 
 By default this option does not exist in the ini configuration file and dxwrapper will automatically cache clip plane settings.  You only need to add this option to the ini file if you want to prevent dxwrapper from caching clip plane settings.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled. This option can be set to `0` or `1`.
 
+_Note: this option is enabled by default if the option doesn't exist in the ini config file._
+
+**`EnvironmentCubeMapFix`**
+
+See the [Configuration](Configuration) page for details.
+
+**`LimitStateBlocks`**
+
+This option monitors state block usage and releases older state blocks once the state block count is too high.  Some games will create state blocks each frame and never releases them, causing a memory leak.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+_Note: this option is enabled by default for older games (`Dd7to9` and `D3d8to9`) if the option doesn't exist in the ini config file._
+
+**`ForceSingleBeginEndScene`**
+
+This option monitors BeginScene and EndScene pairs and will skip extra calls to these functions, ensuring that only a single BeginScene / EndScene pair is called for each Present according to the Direct3D9 specs.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
 **`EnableVSync`**
 
 See the [Configuration](Configuration) page for details.
@@ -313,7 +377,23 @@ See the [Configuration](Configuration) page for details.
 
 See the [Configuration](Configuration) page for details.
 
+**`ShowFPSCounter`**
+
+See the [Configuration](Configuration) page for details.
+
 **`OverrideRefreshRate`**
+
+See the [Configuration](Configuration) page for details.
+
+**`LimitDisplayModeCount`**
+
+See the [Configuration](Configuration) page for details.
+
+**`CustomDisplayWidth`**
+
+See the [Configuration](Configuration) page for details.
+
+**`CustomDisplayHeight`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -328,6 +408,12 @@ See the [Configuration](Configuration) page for details.
 **`WindowModeBorder`**
 
 See the [Configuration](Configuration) page for details.
+
+**`WindowModeGammaShader`**
+
+This option enables the use of a shader to set the gamma rather than using the gamma control. This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+_Note: this option is enabled by default if the option doesn't exist in the ini config file._
 
 **`SetInitialWindowPosition`**
 
@@ -354,6 +440,32 @@ See the [Configuration](Configuration) page for details.
 See the [Configuration](Configuration) page for details.
 
 **`ForceSystemMemVertexCache`**
+
+See the [Configuration](Configuration) page for details.
+
+**`SetPOW2Caps`**
+
+This option will set the D3DPTEXTURECAPS_POW2 or D3DPTEXTURECAPS_NONPOW2CONDITIONAL texture caps.  Some games look for these caps in order fer certain functionality to work. This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.
+
+| Display Location | Value |
+| ------------- | ------------- |
+| Set both | 1 |
+| Set only conditional | 2 |
+| Set only POW2 | 3 |
+| Set neither | 4 |
+
+
+_Note: this option is enabled by default if the option doesn't exist in the ini config file._
+
+**`EnableImgui`**
+
+See the [Configuration](Configuration) page for details.
+
+**`SetSwapEffectShim`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DisableMaxWindowedMode`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -405,7 +517,23 @@ List of window classes to ignore for fullscreen.  This is useful if you want dxw
 
 ## dinput8
 
+**`DeviceLookupCacheTime`**
+
+See the [Configuration](Configuration) page for details.
+
 **`FilterNonActiveInput`**
+
+See the [Configuration](Configuration) page for details.
+
+**`FixHighFrequencyMouse`**
+
+See the [Configuration](Configuration) page for details.
+
+**`MouseMovementFactor`**
+
+See the [Configuration](Configuration) page for details.
+
+**`MouseMovementPadding`**
 
 See the [Configuration](Configuration) page for details.
 
@@ -527,10 +655,6 @@ This enables a DirectDraw application compatibility option.  This option can be 
 
 This enables a DirectDraw application compatibility option.  This option can be set to `0` or `1`.
 
-**`DisableMaxWindowedMode`**
-
-This disables Maximum Windowed Mode in DirctDraw, Direct3D8 and Direct3D9.  This option can be set to `0` or `1`.
-
 ## WriteMemory
 
 **`VerificationAddress`**
@@ -549,9 +673,13 @@ The amount of time to wiat before restoring the memory back after the hot patch.
 
 This is the address where the `BytesToWrite` will be written to.  This option requires `VerificationAddress` and `VerificationBytes` to be enabled.  You can include multiple `AddressPointer` lines if you want to update multiple memory addresses.
 
+**`PatternString`**
+
+This uses a pattern ([HookingPattern](https://github.com/ThirteenAG/Hooking.Patterns)) the address where the `BytesToWrite` will be written to.  You can include multiple `AddressPointer` lines if you want to update multiple memory addresses.
+
 **`BytesToWrite`**
 
-The actual bytes to write to the game's memory for the hotpatch.  You can include multiple `AddressPointer` lines if you want to update multiple memory addresses.  You need to pair each `BytesToWrite` with each `AddressPointer`.
+The actual bytes to write to the game's memory for the hotpatch.  You can include multiple `AddressPointer` lines if you want to update multiple memory addresses.  You need to pair each `BytesToWrite` with each `AddressPointer` or `PatternString`.
 
 For example:
 
@@ -562,16 +690,28 @@ AddressPointer             = 0x0051BDF6
 BytesToWrite               = 0x4A9080
 ```
 
+Another example:
+
+```ini
+PatternString              = 0F 85 ? ? ? ? 83 3D ? ? ? ? 06 0F 8D
+BytesToWrite               = 0x90E9
+PatternString              = 74 0A B8 01 00 00 00 E9 ? 00 00 00 C6 85
+BytesToWrite               = 0x9090
+```
+
 # Sample
 
 Below is a sample configuration for DxWrapper:
 
 ```ini
 ;; Config file for DirectX DLL Wrapper
+;;
+;; For details, see: https://github.com/elishacloud/dxwrapper/wiki/Configuration
+;;
 [General]
 RealDllPath                = AUTO
 WrapperMode                = AUTO
-LoadCustomDllPath          = sample.dll
+LoadCustomDllPath          = 
 ExcludeProcess             = 
 IncludeProcess             = 
 RunProcess                 = powershell.exe "Mount-DiskImage 'sample.iso'"
@@ -585,6 +725,7 @@ LoadFromScriptsOnly        = 0
 [Compatibility]
 Dd7to9                     = 1
 D3d8to9                    = 0
+D3d9to9Ex                  = 0
 DDrawCompat                = 0
 Dinputto8                  = 0
 DisableGameUX              = 0
@@ -592,32 +733,42 @@ EnableDdrawWrapper         = 0
 EnableD3d9Wrapper          = 0
 EnableDinput8Wrapper       = 0
 EnableDsoundWrapper        = 0
+EnableOpenDialogHook       = 0
+WinVersionLie              = off
+WinVersionLieSP            = 0
 HandleExceptions           = 0
 SingleProcAffinity         = 0
 
 [DDrawCompat]
 DDrawCompat20              = 0
 DDrawCompat21              = 0
-DDrawCompat31              = 0
+DDrawCompat32              = 0
 DDrawCompatDisableGDIHook  = 0
 DDrawCompatNoProcAffinity  = 0
 
 [ddraw]
-ConvertToDirectDraw7       = 0
-ConvertToDirect3D7         = 0
 DdrawOverrideBitMode       = 0
+DdrawUseDirect3D9Caps      = 0
 
 [Dd7to9]
 DdrawAutoFrameSkip         = 0
 DdrawEmulateSurface        = 0
+DdrawEmulateLock           = 0
+DdrawExtraEmulationSize    = 0
+DdrawKeepAllInterfaceCache = 0
+DdrawForceMipMapAutoGen    = 0
 DdrawFixByteAlignment      = 0
+DdrawEnableByteAlignment   = 0
+DdrawIntroVideoFix         = 0
 DdrawRemoveScanlines       = 0
 DdrawRemoveInterlacing     = 0
 DdrawReadFromGDI           = 0
 DdrawWriteToGDI            = 0
-DdrawCreateDeviceEarly     = 0
 DdrawDisableDirect3DCaps   = 0
+DdrawLimitTextureFormats   = 0
 DdrawLimitDisplayModeCount = 0
+DdrawCustomWidth           = 0
+DdrawCustomHeight          = 0
 DdrawUseNativeResolution   = 0
 DdrawOverrideWidth         = 0
 DdrawOverrideHeight        = 0
@@ -627,9 +778,14 @@ DdrawMaintainAspectRatio   = 0
 [d3d9]
 AnisotropicFiltering       = 0
 AntiAliasing               = 0
+EnvironmentCubeMapFix      = 0
 EnableVSync                = 0
 ForceVsyncMode             = 0
+ShowFPSCounter             = 0
 OverrideRefreshRate        = 0
+LimitDisplayModeCount      = 0
+CustomDisplayWidth         = 0
+CustomDisplayHeight        = 0
 LimitPerFrameFPS           = 0
 EnableWindowMode           = 0
 WindowModeBorder           = 0
@@ -640,6 +796,8 @@ FullscreenWindowMode       = 0
 ForceExclusiveFullscreen   = 0
 ForceMixedVertexProcessing = 0
 ForceSystemMemVertexCache  = 0
+SetSwapEffectShim          = 0
+DisableMaxWindowedMode     = 0
 ForceDirect3D9On12         = 0
 GraphicsHybridAdapter      = 0
 
@@ -649,7 +807,11 @@ ForceWindowResize          = 0
 WaitForWindowChanges       = 0
 
 [dinput8]
+DeviceLookupCacheTime      = 0
 FilterNonActiveInput       = 0
+FixHighFrequencyMouse      = 0
+MouseMovementFactor        = 0
+MouseMovementPadding       = 0
 
 [dsound]
 Num2DBuffers               = 0
