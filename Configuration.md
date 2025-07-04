@@ -195,6 +195,10 @@ By default Dd7to9 will only emulate surfaces that aren't supported by Direct3D9,
 
 By default Dd7to9 will only normally just call the Direct3D9 lock/unlock functions.  However, if you enable this option than system memory will be created to use to emulate the surface lock.  This helps fix cases where games crash when attempting to access the memory of an unlocked surface.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
+**`DdrawExtraEmulationSize`**
+
+By default when dxwrapper emulates a surface or the emulates the lock it will created the emulated data about 200 lines larger that required to do the emulation because it is common for older games to read or write beyond the bottom of the surface.  This option allows you to increase the size even larger.  Whatever number is set for this option that is how much larger the surface will be.  If this is set to 1000 then it will cause 1000 more lines to be created for each emulated surface or lock.  The max value allowed for this option is 10000.
+
 **`DdrawForceMipMapAutoGen`**
 
 Older Direct3D version don't have the ability to auto generate the MipMap surfaces.  However, enabling this option will force Direct3D9 auto generate MipMaps for all MipMap surfaces.  This helps fix cases where games show black for MipMap textures and it may help improve performance in some cases.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
