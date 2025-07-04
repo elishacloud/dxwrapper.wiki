@@ -516,7 +516,7 @@ Below is a sample configuration for DxWrapper:
 [General]
 RealDllPath                = AUTO
 WrapperMode                = AUTO
-LoadCustomDllPath          = sample.dll
+LoadCustomDllPath          = 
 ExcludeProcess             = 
 IncludeProcess             = 
 RunProcess                 = powershell.exe "Mount-DiskImage 'sample.iso'"
@@ -530,6 +530,7 @@ LoadFromScriptsOnly        = 0
 [Compatibility]
 Dd7to9                     = 1
 D3d8to9                    = 0
+D3d9to9Ex                  = 0
 DDrawCompat                = 0
 Dinputto8                  = 0
 DisableGameUX              = 0
@@ -537,32 +538,42 @@ EnableDdrawWrapper         = 0
 EnableD3d9Wrapper          = 0
 EnableDinput8Wrapper       = 0
 EnableDsoundWrapper        = 0
+EnableOpenDialogHook       = 0
+WinVersionLie              = off
+WinVersionLieSP            = 0
 HandleExceptions           = 0
 SingleProcAffinity         = 0
 
 [DDrawCompat]
 DDrawCompat20              = 0
 DDrawCompat21              = 0
-DDrawCompat31              = 0
+DDrawCompat32              = 0
 DDrawCompatDisableGDIHook  = 0
 DDrawCompatNoProcAffinity  = 0
 
 [ddraw]
-ConvertToDirectDraw7       = 0
-ConvertToDirect3D7         = 0
 DdrawOverrideBitMode       = 0
+DdrawUseDirect3D9Caps      = 0
 
 [Dd7to9]
 DdrawAutoFrameSkip         = 0
 DdrawEmulateSurface        = 0
+DdrawEmulateLock           = 0
+DdrawExtraEmulationSize    = 0
+DdrawKeepAllInterfaceCache = 0
+DdrawForceMipMapAutoGen    = 0
 DdrawFixByteAlignment      = 0
+DdrawEnableByteAlignment   = 0
+DdrawIntroVideoFix         = 0
 DdrawRemoveScanlines       = 0
 DdrawRemoveInterlacing     = 0
 DdrawReadFromGDI           = 0
 DdrawWriteToGDI            = 0
-DdrawCreateDeviceEarly     = 0
 DdrawDisableDirect3DCaps   = 0
+DdrawLimitTextureFormats   = 0
 DdrawLimitDisplayModeCount = 0
+DdrawCustomWidth           = 0
+DdrawCustomHeight          = 0
 DdrawUseNativeResolution   = 0
 DdrawOverrideWidth         = 0
 DdrawOverrideHeight        = 0
@@ -572,9 +583,14 @@ DdrawMaintainAspectRatio   = 0
 [d3d9]
 AnisotropicFiltering       = 0
 AntiAliasing               = 0
+EnvironmentCubeMapFix      = 0
 EnableVSync                = 0
 ForceVsyncMode             = 0
+ShowFPSCounter             = 0
 OverrideRefreshRate        = 0
+LimitDisplayModeCount      = 0
+CustomDisplayWidth         = 0
+CustomDisplayHeight        = 0
 LimitPerFrameFPS           = 0
 EnableWindowMode           = 0
 WindowModeBorder           = 0
@@ -585,6 +601,8 @@ FullscreenWindowMode       = 0
 ForceExclusiveFullscreen   = 0
 ForceMixedVertexProcessing = 0
 ForceSystemMemVertexCache  = 0
+SetSwapEffectShim          = 0
+DisableMaxWindowedMode     = 0
 ForceDirect3D9On12         = 0
 GraphicsHybridAdapter      = 0
 
@@ -594,7 +612,11 @@ ForceWindowResize          = 0
 WaitForWindowChanges       = 0
 
 [dinput8]
+DeviceLookupCacheTime      = 0
 FilterNonActiveInput       = 0
+FixHighFrequencyMouse      = 0
+MouseMovementFactor        = 0
+MouseMovementPadding       = 0
 
 [dsound]
 Num2DBuffers               = 0
