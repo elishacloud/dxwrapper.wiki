@@ -30,7 +30,7 @@ Below are basic settings for DxWrapper:
 
 By default when DxWrapper is wrapping a dll it will load the Windows System dll.  However, if you need DxWrapper to load a different dll you can list that dll here.  A use case for this would be if you want to use DxWrapper alongside some other wrapper like dgVoodoo or an existing game dll with the same name.
 
-Note: this option only works if you either rename DxWrapper to match the name of the file you are wrapping (such as d3d8.dll or ddraw.dll) or if you are using this setting on the stub dll.  To use this setting on the stub dll you will need to create a new ini file that matches the name of the stub dll and add this setting into that ini file.
+_Note: this option only works if you either rename DxWrapper to match the name of the file you are wrapping (such as d3d8.dll or ddraw.dll) or if you are using this setting on the stub dll.  To use this setting on the stub dll you will need to create a new ini file that matches the name of the stub dll and add this setting into that ini file._
 
 **`WrapperMode`**
 
@@ -50,7 +50,7 @@ By default DxWrapper will load into all games in a specified folder that load th
 
 By default DxWrapper will load into all games in a specified folder that load the wrapped dll.  However, in some circumstances you may want to DxWrapper to load only into one specific process.  You can use this option to tell DxWrapper to only load into that one specific process name.
 
-Note: Another way to do this is to rename the ini file.  If you add the process name to the ini file name only that process will load this ini file.  This can be useful if you have multiple processes in a single folder and you want different settings for each process.  If for example you have a process named `game.exe` then you can rename `dxwrapper.ini` to `dxwrapper-game.ini`.  This will tell dxwrapper that these settings should only work on the process `game.exe`.
+_Note: Another way to do this is to rename the ini file.  If you add the process name to the ini file name only that process will load this ini file.  This can be useful if you have multiple processes in a single folder and you want different settings for each process.  If for example you have a process named `game.exe` then you can rename `dxwrapper.ini` to `dxwrapper-game.ini`.  This will tell dxwrapper that these settings should only work on the process `game.exe`._
 
 **`RunProcess`**
 
@@ -80,13 +80,13 @@ If this option is enabled then DxWrapper will only load ASI files in the `script
 
 This option improves compatibility in games using DirectX 1-7 by [converting them into Direct3D 9](https://github.com/elishacloud/dxwrapper/wiki/DirectDraw-to-Direct3D9-Conversion).  This is useful for games that use ddraw for their rendering engine.  It supports all 7 versions of ddraw 2D APIs and a number of the 3D APIs.  This can be set to '0' for off or '1' for on.
 
-Note: once `Dd7to9` is enabled for a ddraw game the settings for this game can be controlled via all three of the [ddraw](#ddraw), [Dd7to9](#dd7to9) and [d3d9](#d3d9) section options.  For example you can use the `FullscreenWindowMode` option on a ddraw game even though this option is a d3d9 option because the game has been converted to Direct3D9 (which is d3d9).
+_Note: once `Dd7to9` is enabled for a ddraw game the settings for this game can be controlled via all three of the [ddraw](#ddraw), [Dd7to9](#dd7to9) and [d3d9](#d3d9) section options.  For example you can use the `FullscreenWindowMode` option on a ddraw game even though this option is a d3d9 option because the game has been converted to Direct3D9 (which is d3d9)._
 
 **`D3d8to9`**
 
 This enables ReShade's [d3d8to9](https://github.com/crosire/d3d8to9) module that is intended to improve compatibility and stability in games using Direct3D 8 by converting all API calls to equivalent Direct3D 9 ones. It also opens those games up to the new possibilities from proven tools and wrappers written for Direct3D 9.  This can be set to `0` for off or `1` for on.
 
-Note: once `D3d8to9` is enabled for a Direct3d 8 game the settings for this game can be controlled via [d3d9](#d3d9) section options.  For example you can use the `AntiAliasing` option on a Direct3d 8 game even though this option is a d3d9 option because the game has been converted to Direct3D 9 (which is d3d9).
+_Note: once `D3d8to9` is enabled for a Direct3d 8 game the settings for this game can be controlled via [d3d9](#d3d9) section options.  For example you can use the `AntiAliasing` option on a Direct3d 8 game even though this option is a d3d9 option because the game has been converted to Direct3D 9 (which is d3d9)._
 
 **`Dd9to9Ex`**
 
@@ -169,7 +169,7 @@ This disables the single process affinity feature of the [DDrawCompat](https://g
 This overrides the default bit mode.  This requires either `Dd7to9` or `EnableDdrawWrapper` option to be enabled.
 
 The following values are defined:
-          
+
 | Bit Mode | Value |
 | ------------- | ------------- |
 | 8-bit | 1 or 8 |
@@ -197,11 +197,15 @@ By default Dd7to9 will only normally just call the Direct3D9 lock/unlock functio
 
 **`DdrawExtraEmulationSize`**
 
-By default when dxwrapper emulates a surface or the emulates the lock it will created the emulated data about 200 lines larger that required to do the emulation because it is common for older games to read or write beyond the bottom of the surface.  This option allows you to increase the size even larger.  Whatever number is set for this option that is how much larger the surface will be.  If this is set to 1000 then it will cause 1000 more lines to be created for each emulated surface or lock.  The max value allowed for this option is 10000.  This option requires either `DdrawEmulateSurface` or `DdrawEmulateLock` to be enabled.
+By default when dxwrapper emulates a surface or the emulates the lock it will created the emulated data about 200 lines larger that required to do the emulation because it is common for older games to read or write beyond the bottom of the surface.  This option allows you to increase the size even larger.  Whatever number is set for this option that is how much larger the surface will be.  If this is set to 1000 then it will cause 1000 more lines to be created for each emulated surface or lock.  The max value allowed for this option is 10000.  This option requires `Dd7to9` and either `DdrawEmulateSurface` or `DdrawEmulateLock` to be enabled.
 
-Note: this option only affects system memory surfaces.  See [here for an example](https://github.com/narzoul/DDrawCompat/issues/446#issuecomment-2780873125).
+_Note: this option only affects system memory surfaces.  See [here for an example](https://github.com/narzoul/DDrawCompat/issues/446#issuecomment-2780873125)._
 
-Note 2: setting this option to `1` makes the value set to 4000.  But all other numbers are honored, meaning `2` sets it to 2, `3` sets it to 3, etc.
+_Note 2: setting this option to `1` makes the value set to 4000.  But all other numbers are honored, meaning `2` sets it to 2, `3` sets it to 3, etc._
+
+**`DdrawKeepAllInterfaceCache`**
+
+Some games will attempt to access interfaces that have previously been released.  This option will cache each interface after release and then reuse the interface's address to prevent any created interface from ever permanently being deleted allowing games to access released interfaces without crashing.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawForceMipMapAutoGen`**
 
@@ -215,6 +219,13 @@ Fixes display issues in some ddraw games (like Tropico) that ignore the pitch se
 
 Dxwrapper used to force 32-bit or 64-bit byte alignment for all surfaces.  However, this byte alignment is now only enabled when this option is enabled.  This option may improve performance in some cases and may help fix crashes or other issues caused when non-aligned surfaces cannot be created.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
+**`DdrawIntroVideoFix`**
+
+This option makes some changes to how SetCooperativeLevel() detects fullscreen vs windowed mode so that the intro will run in fullscreen windowed mode to fix some issues with specific games' intro videos that doesn't work right without running in fullscreen windowed mode.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+Sample games that require DdrawIntroVideoFix:
+
+ * Codename Outbreak
 
 **`DdrawRemoveScanlines`**
 
@@ -236,7 +247,6 @@ Sample games that use scanlines:
 
 **`DdrawRemoveInterlacing`**
 
-
 Attempts to removes interlacing in some older games during the in game videos.  This works by detecting single lines being drawn to the screen and drawing all of them before presenting to the screen.  Enabling this will cause one frame of delay to the game.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 Sample games that use interlacing:
@@ -254,6 +264,10 @@ This option will Blt directly from the DirectX surface to GDI rather than using 
 **`DdrawDisableDirect3DCaps`**
 
 This option prevents the game from detecting the Direct3D functions in dxwrapper and can cause the game to fail over to software rendering.  This can be useful as some games, like Moto Racer 2, are not yet supported in 3D mode by dxwrapper.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawLimitTextureFormats`**
+
+This will limit the number of texture formats returned to the game.  Some older games cannot handle a large number of texture formats.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawLimitDisplayModeCount`**
 
@@ -297,21 +311,50 @@ This will force the built-in Direct3D9 Anisotropic Filtering to be enabled.  Cur
 
 This will force the built-in Direct3D9 AntiAliasing to be enabled.  This requires either the game to use Direct3D9 or for the `Dd7to9` or `D3d8to9` options to be enabled.  1 = highest your video card can support. 2, 4, 8, or 16 = specific AA settings you want to configure.
 
-Note: this can cause unwanted artifacts or missing surfaces on some games that don't support AntiAliasing.
+_Note: this can cause unwanted artifacts or missing surfaces on some games that don't support AntiAliasing._
+
+**`EnvironmentCubeMapFix`**
+
+This option attempts to detect when the game is using a cubed environment map and no texture and sets a blank all white texture.  If fixes some games that have missing cubed environment map, see [here for an example](https://github.com/elishacloud/dxwrapper/issues/136#issuecomment-2614071861). This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`EnableVSync`**
 
 This will force v-sync to be enabled.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
-Note: v-sync can cause some games to run sluggishly or have a slow response time.  To resolve this try using `EnableWindowMode` or `FullscreenWindowMode` instead. Windowed mode and fullscreen windowed mode can also remove screen tearing.
+_Note: v-sync can cause some games to run sluggishly or have a slow response time.  To resolve this try using `EnableWindowMode` or `FullscreenWindowMode` instead. Windowed mode and fullscreen windowed mode can also remove screen tearing._
 
 **`ForceVsyncMode`**
 
 This will force whatever the `EnableVSync` setting is set to.  If `EnableVSync` is disabled and `ForceVsyncMode` is enabled then it will force v-sync to be disabled.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
+**`ShowFPSCounter`**
+
+Displays an FPS counter on the corner of the game window.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+| Display Location | Value |
+| ------------- | ------------- |
+| Upper-left | 1 |
+| Upper-right | 2 |
+| Bottom-right | 3 |
+| Bottom-left | 4 |
+
 **`OverrideRefreshRate`**
 
 This will set the game refresh rate to the one specified.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  Set `OverrideRefreshRate` to the desired refresh rate for the game.
+
+**`LimitDisplayModeCount`**
+
+This will limit the number of display mode options returned to the game.  Some older games cannot handle a large number of display mode options.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
+
+_Note: this will give a slightly different list of supported displays compared to `DdrawLimitDisplayModeCount`.  While `DdrawLimitDisplayModeCount` is focused on supporting legacy display modes, `LimitDisplayModeCount` filters some older display modes and exposes more modern modes._
+
+**`CustomDisplayWidth`**
+
+This option will present a custom resolution to game when limit display mode is set, allowing you to choose this resolution in the game menu when applicable.  This requires `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options, and `LimitDisplayModeCount` and `CustomDisplayHeight` options to be enabled.  Set to the desired width for the game.
+
+**`CustomDisplayHeight`**
+
+This option will present a custom resolution to game when limit display mode is set, allowing you to choose this resolution in the game menu when applicable.  This requires `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options, and `LimitDisplayModeCount` and `CustomDisplayWidth` options to be enabled.  Set to the desired width for the game.
 
 **`LimitPerFrameFPS`**
 
@@ -321,7 +364,7 @@ This will measure the total time each frame takes and add a delay to the frame i
 
 This will force the game into windowed.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
-Note: this option does not work on all games, specifically some games made using DirectDraw have issues with this mode.
+_Note: this option does not work on all games, specifically some games made using DirectDraw have issues with this mode._
 
 **`WindowModeBorder`**
 
@@ -347,7 +390,7 @@ This will force the game into fullscreen windowed mode.  This requires either th
 
 This will force the game into exclusive fullscreen mode.  This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.  This can be set to `0` for off or `1` for on.
 
-Note: if the game is using a resolution that is not supported by your video card or your monitor then it may cause the game to crash or exit.
+_Note: if the game is using a resolution that is not supported by your video card or your monitor then it may cause the game to crash or exit._
 
 **`ForceMixedVertexProcessing`**
 
