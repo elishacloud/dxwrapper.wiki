@@ -197,11 +197,11 @@ By default Dd7to9 will only normally just call the Direct3D9 lock/unlock functio
 
 **`DdrawExtraEmulationSize`**
 
-By default when dxwrapper emulates a surface or the emulates the lock it will created the emulated data about 200 lines larger that required to do the emulation because it is common for older games to read or write beyond the bottom of the surface.  This option allows you to increase the size even larger.  Whatever number is set for this option that is how much larger the surface will be.  If this is set to 1000 then it will cause 1000 more lines to be created for each emulated surface or lock.  The max value allowed for this option is 10000.
+By default when dxwrapper emulates a surface or the emulates the lock it will created the emulated data about 200 lines larger that required to do the emulation because it is common for older games to read or write beyond the bottom of the surface.  This option allows you to increase the size even larger.  Whatever number is set for this option that is how much larger the surface will be.  If this is set to 1000 then it will cause 1000 more lines to be created for each emulated surface or lock.  The max value allowed for this option is 10000.  This option requires either `DdrawEmulateSurface` or `DdrawEmulateLock` to be enabled.
 
 Note: this option only affects system memory surfaces.  See [here for an example](https://github.com/narzoul/DDrawCompat/issues/446#issuecomment-2780873125).
 
-Note 2: setting this option to `1` makes the value set to 4000.  But all other numbers are honored.
+Note 2: setting this option to `1` makes the value set to 4000.  But all other numbers are honored, meaning `2` sets it to 2, `3` sets it to 3, etc.
 
 **`DdrawForceMipMapAutoGen`**
 
