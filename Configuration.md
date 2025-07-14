@@ -88,7 +88,7 @@ This enables ReShade's [d3d8to9](https://github.com/crosire/d3d8to9) module that
 
 _Note: once `D3d8to9` is enabled for a Direct3d 8 game the settings for this game can be controlled via [d3d9](#d3d9) section options.  For example you can use the `AntiAliasing` option on a Direct3d 8 game even though this option is a d3d9 option because the game has been converted to Direct3D 9 (which is d3d9)._
 
-**`Dd9to9Ex`**
+**`D3d9to9Ex`**
 
 This option converts Direct3D9 to Direct3D9Ex.  This allows games to take advantage of some of the extra features in Direct3D9Ex, including better window mode support and better alt+tab support.  This option can work along side `Dd7to9` and `D3d8to9`.  This can be set to '0' for off or '1' for on.
 
