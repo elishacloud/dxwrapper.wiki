@@ -228,10 +228,12 @@ Croc 2 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Dark Reign 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Darkstone | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Descent 3 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
-Deus Ex Game Of The Year | Recommended to use `DdrawLimitDisplayModeCount`, switching from fullscreen to windowed mode crashes | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Deus Ex Game Of The Year | Recommended to use `DdrawLimitDisplayModeCount` | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Diablo 2 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Disciples 2: Gold Elves | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Discord Times | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Divine Divinity | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
+Dungeon Keeper | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Dungeon Keeper 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Earth 2150 Trilogy: Escape from the Blue Planet | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Empire Earth Gold | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
@@ -242,7 +244,9 @@ Etherlords II | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unkno
 Europa 1400: Gold Edition | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Evolva | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Evil Islands | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
-FA-18E Super Hornet | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+FA-18E Super Hornet | Alt+Tab doesn't work right. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Fallout Tactics | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+FIFA 99 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Gorky 17 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Gothic | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Gothic 2 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
@@ -252,7 +256,7 @@ Hogs of War | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 King's Quest 8 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Knight Rider | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Knight Rider 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-Legacy of Kain: Soul Reaver | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
+Legacy of Kain: Soul Reaver | Missing textures in some places. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 MechWarrior 4 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Midtown Madness | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Might and Magic VIII: Day of the Destroyer | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
@@ -264,11 +268,14 @@ Myst III Exile | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unkn
 Populous: The Beginning | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Raymond 2 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Redline | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
-Return to Krondor | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Return to Krondor | Intro missing when playing in 3D mode.  Crashes after exiting the game. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+Requiem: Avenging Angel | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Revenant | Requires disabling in-game "fast surface locks". | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 Sacred Gold | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 SCP Containment Breach | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Shogo | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
+SimCity 4 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+SimCity 3000 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Simon the Sorcerer 3D | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Silent Hunter II | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Speed Busters | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
@@ -282,12 +289,13 @@ StarTopia | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 SWAT 3: Tactical Game of the Year Edition | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 The Longest Journey | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 The Nations Gold | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-The Settlers IV Gold | | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+The Settlers IV Gold | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 The Summoner | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Tom Clancy's Rainbow Six | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Tomb Raider 3 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Tomb Raider 4 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
 Tomb Raider 5 | | ![#afafaf](https://placehold.co/15x15/afafaf/afafaf.png) Unknown
+Tropico | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Twisted Metal 2 | Recommend setting `LimitPerFrameFPS` to 59.94 to slow down the game | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Ultima IX Ascension | | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 Unreal Gold | Recommended to use `DdrawLimitDisplayModeCount` | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
