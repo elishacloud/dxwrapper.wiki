@@ -134,7 +134,7 @@ Allows overriding the Windows Service Pack version information reported to the a
 
 **`FixPerfCounterUptime`**
 
-Modifies the return values from several Windows function APIs to fake the uptime to be less than 24 hours to prevent issues in games when uptime is too large.  This also fakes the CPU frequency in case it is too high for some games.  This can be set to '0' for off or '1' for on.
+This option will patch performance counter to fake uptime so that games see uptime as less than 1 day in order to fix shuttering and performance issues that happen when the device has long-uptime.  This also fakes the CPU frequency in case it is too high for some games.  This can be set to '0' for off or '1' for on.
 
 **`HandleExceptions`**
 
