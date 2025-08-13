@@ -135,7 +135,7 @@ See the [Configuration](Configuration) page for details.
 
 **`FixPerfCounterUptime`**
 
-This option will patch performance counter to fake uptime so that games see uptime as less than 1 day in order to fix shuttering and performance issues that happen when the device has long-uptime.  This can be set to '0' for off or '1' for on.
+See the [Configuration](Configuration) page for details.
 
 **`ForceTermination`**
 
@@ -243,6 +243,22 @@ See the [Configuration](Configuration) page for details.
 
 See the [Configuration](Configuration) page for details.
 
+**`DdrawKeepAllInterfaceCache`**
+
+See the [Configuration](Configuration) page for details.
+
+**`DdrawDisableDirect3DCaps`**
+
+This option prevents the game from detecting the Direct3D functions in dxwrapper and can cause the game to fail over to software rendering.  This can be useful as some games, like Moto Racer 2, are not yet supported in 3D mode by dxwrapper.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`DdrawAlternatePixelCenter`**
+
+Value not used yet...
+
+**`DdrawClampVertexZDepth`**
+
+See the [Configuration](Configuration) page for details.
+
 **`DdrawForceMipMapAutoGen`**
 
 See the [Configuration](Configuration) page for details.
@@ -282,14 +298,6 @@ See the [Configuration](Configuration) page for details.
 **`DdrawEnableMouseHook`**
 
 This will hook the mouse cursor and attempts to keep the mouse cursor inside the game window.  This can be useful if you have multiple monitors and the game crashes if you move our mouse to the other screen accidentally.  This requires the `Dd7to9` option to be enabled.  This can be set to '0' for off or '1' for on.
-
-**`DdrawDisableDirect3DCaps`**
-
-See the [Configuration](Configuration) page for details.
-
-**`DdrawKeepAllInterfaceCache`**
-
-See the [Configuration](Configuration) page for details.
 
 **`DdrawLimitTextureFormats`**
 
