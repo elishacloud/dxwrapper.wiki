@@ -68,7 +68,7 @@ This will disable all logging for DxWrapper.  It is recommended to keep logging 
 
 **`LoadPlugins`**
 
-Built from ThirteenAG's [Ultimate-ASI-Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).  If this option will load custom libraries with the file extension .asi into the game process.  It loads ASI files in game root directory, `scripts` and `plugins` folders.
+If this option will load custom libraries with the file extension .asi into the game process.  It loads ASI files in game root directory, `scripts` and `plugins` folders.
 
 **`LoadFromScriptsOnly`**
 
@@ -132,6 +132,10 @@ Allows overriding the Windows version information reported to the application. S
 
 Allows overriding the Windows Service Pack version information reported to the application. This requires the `WinVersionLie` option to be enabled. This can be set to '1', '2', '3', '4' or '5' for overwriting the windows version; any other value will turn this option off.
 
+**`FixPerfCounterUptime`**
+
+Modifies the return values from several Windows function APIs to fake the uptime to be less than 24 hours to prevent issues in games when uptime is too large.  This also fakes the CPU frequency in case it is too high for some games.  This can be set to '0' for off or '1' for on.
+
 **`HandleExceptions`**
 
 This option will allow DxWrapper to set its own exception handler that tries (often successfully) to fix several common exceptions, such as the divide by zero exception in old games that were trying to calculate the CPU speed.  This can be set to '0' for off or '1' for on.
@@ -181,6 +185,10 @@ The following values are defined:
 
 Overwrites the default DirectDraw caps and uses the caps from `Dd7to9` instead.  See [here for an example](https://github.com/elishacloud/dxwrapper/issues/328#issuecomment-2601299029).  This can be set to `0` for off or `1` for on.
 
+Sample games that may need to use Direct3D9 Caps:
+
+ * Gangsters: Organized Crime
+
 ## Dd7to9
 
 **`DdrawAutoFrameSkip`**
@@ -213,7 +221,11 @@ Older Direct3D version don't have the ability to auto generate the MipMap surfac
 
 **`DdrawFixByteAlignment`**
 
-Fixes display issues in some ddraw games (like Tropico) that ignore the pitch sent by ddraw.  This requires either the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+Fixes display issues in some ddraw games that ignore the pitch sent by ddraw.  This requires either the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+Sample games that require byte alignment fixes:
+
+ * Populous: The Beginning
 
 **`DdrawEnableByteAlignment`**
 
@@ -260,10 +272,6 @@ This option will cause dxwrapper to read from GDI before each Blt(), Lock() or G
 **`DdrawWriteToGDI`**
 
 This option will Blt directly from the DirectX surface to GDI rather than using the normal Present() function.  This is a hack specifically for certain windowed games that use a mixture of GDI and DirectDraw on the same screen.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
-
-**`DdrawDisableDirect3DCaps`**
-
-This option prevents the game from detecting the Direct3D functions in dxwrapper and can cause the game to fail over to software rendering.  This can be useful as some games, like Moto Racer 2, are not yet supported in 3D mode by dxwrapper.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
 **`DdrawLimitTextureFormats`**
 
@@ -399,6 +407,16 @@ This will force the game to use mixed mode vertex processing rather than softwar
 **`ForceSystemMemVertexCache`**
 
 This will force vertex buffers to use system memory.  This requires the `EnableD3d9Wrapper` option to be enabled.  This can be set to `0` for off or `1` for on.
+
+**`SetSwapEffectShim`**
+
+Sets the Direct3D9 swap effect.  The default for DirectDraw (`Dd7to9`) and Direct3D8 (`D3d8to9`) is `0`.  However, this can also be set to `1`, which is he default for Direct3D9 in Windows 10 and newer.
+
+_Note: this option only works with DirectDraw and Direct3D8 interfaces.  It will have no effect on games that natively use Direct3D9._
+
+**`DisableMaxWindowedMode`**
+
+This disables Maximum Windowed Mode in DirctDraw, Direct3D8 and Direct3D9. This can be set to `0` for off or `1` for on.
 
 **`ForceDirect3D9On12`**
 
@@ -541,6 +559,7 @@ EnableDsoundWrapper        = 0
 EnableOpenDialogHook       = 0
 WinVersionLie              = off
 WinVersionLieSP            = 0
+FixPerfCounterUptime       = 0
 HandleExceptions           = 0
 SingleProcAffinity         = 0
 
@@ -562,6 +581,7 @@ DdrawEmulateLock           = 0
 DdrawExtraEmulationSize    = 0
 DdrawKeepAllInterfaceCache = 0
 DdrawForceMipMapAutoGen    = 0
+DdrawClampVertexZDepth     = 0
 DdrawFixByteAlignment      = 0
 DdrawEnableByteAlignment   = 0
 DdrawIntroVideoFix         = 0
@@ -569,7 +589,6 @@ DdrawRemoveScanlines       = 0
 DdrawRemoveInterlacing     = 0
 DdrawReadFromGDI           = 0
 DdrawWriteToGDI            = 0
-DdrawDisableDirect3DCaps   = 0
 DdrawLimitTextureFormats   = 0
 DdrawLimitDisplayModeCount = 0
 DdrawCustomWidth           = 0
