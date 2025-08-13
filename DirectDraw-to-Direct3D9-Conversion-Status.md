@@ -23,11 +23,11 @@ CreateSurface() | Does not support: CubeMaps, zPixels, BumpDUDV, BumpLuminance, 
 DuplicateSurface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EnumDisplayModes() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EnumSurfaces() | Does not support: DDENUMSURFACES_DOESEXIST, DDENUMSURFACES_MATCH, DDENUMSURFACES_CANBECREATED | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-FlipToGDISurface() | Does not properly flip to GDI surface. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+FlipToGDISurface() | Just returns OK. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetCaps() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetDisplayMode() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetFourCCCodes() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-GetGDISurface() | Does not properly get the GDI surface. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+GetGDISurface() | Just returns primary surface. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 GetMonitorFrequency() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetScanLine() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetVerticalBlankStatus() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -41,8 +41,8 @@ GetSurfaceFromDC() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f0
 RestoreAllSurfaces() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 TestCooperativeLevel() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetDeviceIdentifier() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-StartModeTest() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-EvaluateMode() | Not implemented. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+StartModeTest() | Only used for debugging. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+EvaluateMode() | Only used for debugging. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 
 
 ## IDirectDrawSurface
@@ -58,7 +58,7 @@ DeleteAttachedSurface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.
 EnumAttachedSurfaces() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 EnumOverlayZOrders() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 Flip() | This function is emulated.  Doesn't support DDFLIP_EVEN, DDFLIP_ODD and interval flipping. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-GetAttachedSurface() | This function is emulated. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+GetAttachedSurface() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetBltStatus() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetCaps() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetClipper() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -76,7 +76,7 @@ ReleaseDC() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Restore() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetClipper() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetColorKey() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetOverlayPosition() | Just stores the position value | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+SetOverlayPosition() | Just stores the position value. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 SetPalette() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Unlock() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 UpdateOverlay() | Uses Blt to emulate this.  Does not support DDOVER_AUTOFLIP, alpha flags, BOB, interleaving, scale factors, dirty rect or refreashing overlay | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
@@ -123,7 +123,7 @@ SetEntries() | Does not support DDPCAPS_PRIMARYSURFACELEFT or DDPCAPS_ALPHA | ![
 Function | Notes | -Support-
 -- | -- | --
 GetColorControls() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetColorControls() | Color can be set, but is not used. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+SetColorControls() | Color can be set, but is not used.  _Note: ColorControls don't work in native Windows 10._ | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 
 
 ## IDirectDrawGammaControl
@@ -158,7 +158,7 @@ Function | Notes | -Support-
 -- | -- | --
 Initialize() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetCaps() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SwapTextureHandles() | This function is emulated. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+SwapTextureHandles() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 CreateExecuteBuffer() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetStats() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
 Execute() | Does not support D3DOP_PROCESSVERTICES and D3DOP_SPAN.  Partial support for D3DOP_SETSTATUS and D3DOP_BRANCHFORWARD | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
@@ -193,8 +193,8 @@ GetTransform() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 MultiplyTransform() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DrawPrimitive() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DrawIndexedPrimitive() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetClipStatus() | Just stored the status, does nothing with it.  Does not support D3DCLIPSTATUS_EXTENTS2 or D3DCLIPSTATUS_EXTENTS3 | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-GetClipStatus() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+SetClipStatus() | Just stores the status, does nothing with it. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+GetClipStatus() | Just returns stored status not real status. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 DrawPrimitiveStrided() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DrawIndexedPrimitiveStrided() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DrawPrimitiveVB() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
@@ -238,16 +238,16 @@ TransformVertices() | 'D3DTRANSFORM_CLIPPED' Not Implemented | ![#ffcc01](https:
 LightElements() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetBackground() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetBackground() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
-SetBackgroundDepth() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-GetBackgroundDepth() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+SetBackgroundDepth() | Just sets background depth to 1.0f not actual value stored in depth buffer. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+GetBackgroundDepth() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Clear() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 AddLight() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DeleteLight() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 NextLight() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetViewport2() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SetViewport2() | 'clip volume' Not Implemented | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
-SetBackgroundDepth2() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-GetBackgroundDepth2() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
+SetBackgroundDepth2() | Just sets background depth to 1.0f not actual value stored in depth buffer. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+GetBackgroundDepth2() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Clear2() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 
 
