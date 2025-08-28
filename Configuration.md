@@ -219,6 +219,10 @@ Some games will attempt to access interfaces that have previously been released.
 
 Older Direct3D version don't have the ability to auto generate the MipMap surfaces.  However, enabling this option will force Direct3D9 auto generate MipMaps for all MipMap surfaces.  This helps fix cases where games show black for MipMap textures and it may help improve performance in some cases.  This requires the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
 
+**`DdrawClampVertexZDepth`**
+
+Sets the Z value in all transformed vertices to 1.0f if the value is greater than 1.0f. In other words, it clamps the value at 1.0f max. This is needed because if Z goes above 1.0f it can cause the object to disappear.  This can be set to `0` for off or `1` for on.
+
 **`DdrawFixByteAlignment`**
 
 Fixes display issues in some ddraw games that ignore the pitch sent by ddraw.  This requires either the `Dd7to9` option to be enabled.  This can be set to `0` for off or `1` for on.
