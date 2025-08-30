@@ -455,7 +455,7 @@ See the [Configuration](Configuration) page for details.
 
 **`SetPOW2Caps`**
 
-This option will set the D3DPTEXTURECAPS_POW2 or D3DPTEXTURECAPS_NONPOW2CONDITIONAL texture caps.  Some games look for these caps in order fer certain functionality to work. This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.
+This option will set the D3DPTEXTURECAPS_POW2 or D3DPTEXTURECAPS_NONPOW2CONDITIONAL texture caps.  Some games look for these caps in order fer certain functionality to work. See [here for an example](https://github.com/elishacloud/dxwrapper/issues/387).This requires either the `EnableD3d9Wrapper`, `Dd7to9` or `D3d8to9` options to be enabled.
 
 | Display Location | Value |
 | ------------- | ------------- |
