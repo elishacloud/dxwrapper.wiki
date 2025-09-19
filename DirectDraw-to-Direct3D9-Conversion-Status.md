@@ -161,7 +161,7 @@ GetCaps() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SwapTextureHandles() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 CreateExecuteBuffer() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetStats() | | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Execute() | Does not support D3DOP_PROCESSVERTICES and D3DOP_SPAN.  Partial support for D3DOP_SETSTATUS and D3DOP_BRANCHFORWARD | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
+Execute() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 AddViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DeleteViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 NextViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
