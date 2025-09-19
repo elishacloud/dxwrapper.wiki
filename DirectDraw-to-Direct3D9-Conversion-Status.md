@@ -161,7 +161,7 @@ GetCaps() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 SwapTextureHandles() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 CreateExecuteBuffer() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 GetStats() | Only used for debugging. | ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) None
-Execute() | dwStatus just returns 0, meaning nothing is clipped. | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Execute() | dwStatus just returns 0, meaning nothing is clipped. | ![#ffcc01](https://placehold.co/15x15/ffcc01/ffcc01.png) Partial
 AddViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 DeleteViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 NextViewport() | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
