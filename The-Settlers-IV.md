@@ -2,11 +2,11 @@
 
 ### Status
 
-_Supported on Windows 10_
+_Supported on Windows 10/11_
 
 I am using the version of _The Settlers IV_ from [GOG](https://www.gog.com/game/the_settlers_4_gold_edition).
 
-_Patch updated: October 1st, 2019_
+_Patch updated: September 22nd, 2025_
 
 ### Problem
 
@@ -28,7 +28,7 @@ After looking at each DirectDraw function call that the game called, before it e
 
 ### Installation
 
-In order to install the Windows 10 patch for _The Settlers IV_ you can follow these steps:
+In order to install the Windows 10/11 patch for _The Settlers IV_ you can follow these steps:
 
  1. Download the fix below.
  2. Unzip the files to your _The Settlers IV_ installation 'Exe' folder (where the `S4_Main.exe` file exists).
