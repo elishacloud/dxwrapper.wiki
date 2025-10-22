@@ -8,7 +8,7 @@ _Supported on Windows 10/11_
 
 I am using the retail CD version of WarGames.
 
-_Patch updated: June 7th, 2025_
+_Patch updated: October 22nd, 2025_
 
 ![Playing WarGames](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames-playing.png)
 
@@ -35,6 +35,8 @@ After some quick debugging I found out that if you force a jump (JMP vs. JNZ) at
 Once I was able to bypass the CD check I ran the game and all of the movies disappeared.  So I copied the 'briefres', 'data' and 'video' folders from the CD to the WarGames game folder.  After that the game ran flawlessly on Windows 10/11.
 
 Note: please only use this no-CD patch if you own the WarGames game legally.  I am against piracy of any form!
+
+_Update dxwrapper.ini settings based on [text](https://github.com/elishacloud/dxwrapper/issues/119#issuecomment-3429939135)._
 
 ### Installation
 
