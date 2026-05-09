@@ -144,6 +144,7 @@ Nethergate Resurrection | Requires enabling `FullscreenWindowMode` to prevent th
 NOX | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Outlaws + A Handful of Missions | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Pacific General | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
+Planescape Torment | Requires enabling `HandleExceptions` | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Patrician 3 | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Pax Imperia Eminent Domain | | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
 Pharaoh Gold | Requires setting `DdrawOverrideBitMode` to 16 for windowed mode | ![#22863a](https://placehold.co/15x15/22863a/22863a.png) Full
