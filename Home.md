@@ -8,6 +8,9 @@ To configure DxWrapper you just need to edit the ini file to enable the settings
 ### Logging
 The log file will be created in the same folder where the game executable is located.  It will be named 'dxwrapper' with the name of the game executable appended to it.  So if you are running the file `game.exe` then the log file will be called `dxwrapper-game.log`.
 
+### Enabling DXVK with dxwrapper
+See the wiki here:  [How to enable DXVK with dxwrapper](//github.com/elishacloud/dxwrapper/wiki/How-to-enable-DXVK-with-dxwrapper)
+
 ### Windows 10/11 Compatibility List for Games
 So far I have tested a few hundred games on Windows 10/11 with the tool.  Many of these games have some issues on Windows 10/11 or won't run at all.
 
