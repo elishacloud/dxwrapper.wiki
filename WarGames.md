@@ -8,7 +8,7 @@ _Supported on Windows 10/11_
 
 I am using the retail CD version of WarGames.
 
-_Patch updated: October 22nd, 2025_
+_Patch updated: December 23nd, 2026_
 
 ![Playing WarGames](https://github.com/elishacloud/wiki-attachments/raw/master/dxwrapper/Games/WarGames/WarGames-playing.png)
 
@@ -45,9 +45,9 @@ In order to install the Windows 10/11 patch for WarGames you can follow these st
  2. Unzip the files to your WarGames installation folder (where the `wargames.exe` file exists).
  3. (Optional) To enable the no-cd hotpatch remove the semicolon in front of each line under the `[HotPatch]` section of the ini file.
  4. (Optional) To enable the no-cd hotpatch copy `briefres`, `data`, `maps` and `video` folders from CD to WarGames game folder, overwrite the directories if they already exist.
- 5. Start the game, select the "Software Rasterizer" option and enjoy!
+ 5. Start the game and enjoy!
 
-_Note: you need to select the "Software Rasterizer" option otherwise the game will crash._
+_Note: if the game crashes you can either select the "Software Rasterizer" option or enabling the `D3d9to9Ex` option may eliminate the crash._
 
 ![Rendering System](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/WarGames/WarGames-RenderingSystem.png)
 
