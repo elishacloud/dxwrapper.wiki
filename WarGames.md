@@ -47,7 +47,7 @@ In order to install the Windows 10/11 patch for WarGames you can follow these st
  4. (Optional) To enable the no-cd hotpatch copy `briefres`, `data`, `maps` and `video` folders from CD to WarGames game folder, overwrite the directories if they already exist.
  5. Start the game and enjoy!
 
-_Note: if the game crashes you can try either selecting the "Software Rasterizer" option or enabling the `D3d9to9Ex` in the dxwrapper.ini file._
+_Note: if the game crashes you can try either selecting the "Software Rasterizer" option or enabling `D3d9to9Ex` in the dxwrapper.ini file._
 
 ![Rendering System](https://raw.githubusercontent.com/elishacloud/wiki-attachments/master/dxwrapper/Games/WarGames/WarGames-RenderingSystem.png)
 
